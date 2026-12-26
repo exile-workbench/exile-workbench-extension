@@ -1,0 +1,12 @@
+{
+  "extends": "../../packages/config/tsconfig/app.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "lib": ["es2024", "dom", "dom.iterable"],
+    "types": ["node", "wxt/vite-builder-env"]
+  },
+  "include": ["src/**/*.ts", "test/**/*.ts", "build/**/*.ts", "wxt.config.ts"]
+}

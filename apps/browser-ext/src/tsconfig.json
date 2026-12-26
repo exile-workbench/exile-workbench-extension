@@ -1,0 +1,14 @@
+{
+  "//": "The extension's runtime code without Node's types (review W7): a Node global in src fails here. The two WXT entry files are left to ../tsconfig.json, because wxt's define-background and define-content-script types import vite, which pulls @types/node in.",
+  "extends": "../../../packages/config/tsconfig/app.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "lib": ["es2024", "dom", "dom.iterable"],
+    "types": []
+  },
+  "include": ["**/*.ts"],
+  "exclude": ["**/*.test.ts", "entrypoints/background.ts", "entrypoints/trade.content.ts"]
+}

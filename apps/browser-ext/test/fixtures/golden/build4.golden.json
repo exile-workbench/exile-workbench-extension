@@ -1,0 +1,2757 @@
+{
+  "provenance": "captured on 09.12.2026 by the old extension's code from apps/browser-ext/test/fixtures/pobbin/build4.pob.txt; how: apps/browser-ext/test/fixtures/golden/CAPTURE.md",
+  "build": "build4.pob.txt",
+  "league": "Standard",
+  "settings": {
+    "clickBind": "mouse1",
+    "listingMode": "securable",
+    "listedRecency": "any",
+    "searchMode": "and",
+    "useItemValues": true,
+    "matchCorrupted": true,
+    "matchInfluence": true,
+    "matchFractured": false,
+    "rarityNonUnique": true,
+    "magicBaseType": "flasks",
+    "minLinks": true,
+    "minItemLevel": false,
+    "minQuality": false,
+    "autoExpandFilters": true
+  },
+  "entries": [
+    {
+      "target": {
+        "kind": "slot",
+        "setIndex": 0,
+        "set": "1",
+        "slot": "Belt",
+        "selects": [
+          {
+            "selected": "1",
+            "options": [
+              "1"
+            ]
+          }
+        ]
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22implicit.stat_3527617737%22%2C%22value%22%3A%7B%22min%22%3A1%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3527617737%22%2C%22value%22%3A%7B%22min%22%3A1%7D%7D%2C%7B%22id%22%3A%22explicit.stat_1482572705%22%2C%22value%22%3A%7B%22min%22%3A95%7D%7D%5D%7D%5D%2C%22name%22%3A%22Darkness%20Enthroned%22%2C%22type%22%3A%22Stygian%20Vise%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "stats": [
+            {
+              "type": "and",
+              "filters": [
+                {
+                  "id": "implicit.stat_3527617737",
+                  "value": {
+                    "min": 1
+                  }
+                },
+                {
+                  "id": "explicit.stat_3527617737",
+                  "value": {
+                    "min": 1
+                  }
+                },
+                {
+                  "id": "explicit.stat_1482572705",
+                  "value": {
+                    "min": 95
+                  }
+                }
+              ]
+            }
+          ],
+          "name": "Darkness Enthroned",
+          "type": "Stygian Vise"
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Darkness Enthroned",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "slot",
+        "setIndex": 0,
+        "set": "1",
+        "slot": "Flask 1",
+        "selects": [
+          {
+            "selected": "1",
+            "options": [
+              "1"
+            ]
+          }
+        ]
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_173226756%22%2C%22value%22%3A%7B%22min%22%3A43%7D%7D%2C%7B%22id%22%3A%22explicit.stat_182714578%22%2C%22value%22%3A%7B%22min%22%3A11%7D%7D%5D%7D%5D%2C%22type%22%3A%22Divine%20Life%20Flask%22%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22nonunique%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "stats": [
+            {
+              "type": "and",
+              "filters": [
+                {
+                  "id": "explicit.stat_173226756",
+                  "value": {
+                    "min": 43
+                  }
+                },
+                {
+                  "id": "explicit.stat_182714578",
+                  "value": {
+                    "min": 11
+                  }
+                }
+              ]
+            }
+          ],
+          "type": "Divine Life Flask",
+          "filters": {
+            "type_filters": {
+              "filters": {
+                "rarity": {
+                  "option": "nonunique"
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Undiluted Divine Life Flask of Alleviation",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "slot",
+        "setIndex": 0,
+        "set": "1",
+        "slot": "Flask 2",
+        "selects": [
+          {
+            "selected": "1",
+            "options": [
+              "1"
+            ]
+          }
+        ]
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22enchant.stat_1932727102%22%7D%2C%7B%22id%22%3A%22explicit.stat_1582728645%22%2C%22value%22%3A%7B%22min%22%3A2%7D%7D%2C%7B%22id%22%3A%22explicit.stat_1693613464%22%2C%22value%22%3A%7B%22min%22%3A55%7D%7D%5D%7D%5D%2C%22type%22%3A%22Quicksilver%20Flask%22%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22nonunique%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "stats": [
+            {
+              "type": "and",
+              "filters": [
+                {
+                  "id": "enchant.stat_1932727102"
+                },
+                {
+                  "id": "explicit.stat_1582728645",
+                  "value": {
+                    "min": 2
+                  }
+                },
+                {
+                  "id": "explicit.stat_1693613464",
+                  "value": {
+                    "min": 55
+                  }
+                }
+              ]
+            }
+          ],
+          "type": "Quicksilver Flask",
+          "filters": {
+            "type_filters": {
+              "filters": {
+                "rarity": {
+                  "option": "nonunique"
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Masochist's Quicksilver Flask of the Pangolin",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "slot",
+        "setIndex": 0,
+        "set": "1",
+        "slot": "Flask 3",
+        "selects": [
+          {
+            "selected": "1",
+            "options": [
+              "1"
+            ]
+          }
+        ]
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22enchant.stat_1932727102%22%7D%2C%7B%22id%22%3A%22explicit.stat_388617051%22%2C%22value%22%3A%7B%22min%22%3A-26%7D%7D%2C%7B%22id%22%3A%22explicit.stat_4265534424%22%2C%22value%22%3A%7B%22min%22%3A63%7D%7D%5D%7D%5D%2C%22type%22%3A%22Amethyst%20Flask%22%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22nonunique%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "stats": [
+            {
+              "type": "and",
+              "filters": [
+                {
+                  "id": "enchant.stat_1932727102"
+                },
+                {
+                  "id": "explicit.stat_388617051",
+                  "value": {
+                    "min": -26
+                  }
+                },
+                {
+                  "id": "explicit.stat_4265534424",
+                  "value": {
+                    "min": 63
+                  }
+                }
+              ]
+            }
+          ],
+          "type": "Amethyst Flask",
+          "filters": {
+            "type_filters": {
+              "filters": {
+                "rarity": {
+                  "option": "nonunique"
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Chemist's Amethyst Flask of the Owl",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "slot",
+        "setIndex": 0,
+        "set": "1",
+        "slot": "Flask 4",
+        "selects": [
+          {
+            "selected": "1",
+            "options": [
+              "1"
+            ]
+          }
+        ]
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22enchant.stat_1932727102%22%7D%2C%7B%22id%22%3A%22explicit.stat_1582728645%22%2C%22value%22%3A%7B%22min%22%3A2%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3479987487%22%2C%22value%22%3A%7B%22min%22%3A76%7D%7D%5D%7D%5D%2C%22type%22%3A%22Quartz%20Flask%22%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22nonunique%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "stats": [
+            {
+              "type": "and",
+              "filters": [
+                {
+                  "id": "enchant.stat_1932727102"
+                },
+                {
+                  "id": "explicit.stat_1582728645",
+                  "value": {
+                    "min": 2
+                  }
+                },
+                {
+                  "id": "explicit.stat_3479987487",
+                  "value": {
+                    "min": 76
+                  }
+                }
+              ]
+            }
+          ],
+          "type": "Quartz Flask",
+          "filters": {
+            "type_filters": {
+              "filters": {
+                "rarity": {
+                  "option": "nonunique"
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Masochist's Quartz Flask of Stabilisation",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "slot",
+        "setIndex": 0,
+        "set": "1",
+        "slot": "Weapon 1",
+        "selects": [
+          {
+            "selected": "1",
+            "options": [
+              "1"
+            ]
+          }
+        ]
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22implicit.stat_1589917703%22%2C%22value%22%3A%7B%22min%22%3A30%7D%7D%2C%7B%22id%22%3A%22explicit.stat_2974417149%22%2C%22value%22%3A%7B%22min%22%3A25%7D%7D%2C%7B%22id%22%3A%22explicit.stat_124131830%22%2C%22value%22%3A%7B%22min%22%3A1%7D%7D%2C%7B%22id%22%3A%22explicit.stat_2162097452%22%2C%22value%22%3A%7B%22min%22%3A1%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3759663284%22%2C%22value%22%3A%7B%22min%22%3A33%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3091578504%22%2C%22value%22%3A%7B%22min%22%3A16%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3079007202%22%7D%5D%7D%5D%2C%22type%22%3A%22Convoking%20Wand%22%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22nonunique%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "stats": [
+            {
+              "type": "and",
+              "filters": [
+                {
+                  "id": "implicit.stat_1589917703",
+                  "value": {
+                    "min": 30
+                  }
+                },
+                {
+                  "id": "explicit.stat_2974417149",
+                  "value": {
+                    "min": 25
+                  }
+                },
+                {
+                  "id": "explicit.stat_124131830",
+                  "value": {
+                    "min": 1
+                  }
+                },
+                {
+                  "id": "explicit.stat_2162097452",
+                  "value": {
+                    "min": 1
+                  }
+                },
+                {
+                  "id": "explicit.stat_3759663284",
+                  "value": {
+                    "min": 33
+                  }
+                },
+                {
+                  "id": "explicit.stat_3091578504",
+                  "value": {
+                    "min": 16
+                  }
+                },
+                {
+                  "id": "explicit.stat_3079007202"
+                }
+              ]
+            }
+          ],
+          "type": "Convoking Wand",
+          "filters": {
+            "type_filters": {
+              "filters": {
+                "rarity": {
+                  "option": "nonunique"
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Entropy Song",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "slot",
+        "setIndex": 0,
+        "set": "1",
+        "slot": "Amulet",
+        "selects": [
+          {
+            "selected": "1",
+            "options": [
+              "1"
+            ]
+          }
+        ]
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22enchant.stat_125218179%22%2C%22value%22%3A%7B%22min%22%3A1%7D%7D%2C%7B%22id%22%3A%22explicit.stat_4080418644%22%2C%22value%22%3A%7B%22min%22%3A38%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3032590688%22%2C%22value%22%3A%7B%22min%22%3A8.5%7D%7D%2C%7B%22id%22%3A%22explicit.stat_2106365538%22%2C%22value%22%3A%7B%22min%22%3A30%7D%7D%2C%7B%22id%22%3A%22explicit.stat_1671376347%22%2C%22value%22%3A%7B%22min%22%3A39%7D%7D%2C%7B%22id%22%3A%22explicit.stat_4283407333%22%2C%22value%22%3A%7B%22min%22%3A1%7D%7D%2C%7B%22id%22%3A%22explicit.stat_4220027924%22%2C%22value%22%3A%7B%22min%22%3A20%7D%7D%5D%7D%5D%2C%22type%22%3A%22Carrion%20Queen%20Talisman%22%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22nonunique%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "stats": [
+            {
+              "type": "and",
+              "filters": [
+                {
+                  "id": "enchant.stat_125218179",
+                  "value": {
+                    "min": 1
+                  }
+                },
+                {
+                  "id": "explicit.stat_4080418644",
+                  "value": {
+                    "min": 38
+                  }
+                },
+                {
+                  "id": "explicit.stat_3032590688",
+                  "value": {
+                    "min": 8.5
+                  }
+                },
+                {
+                  "id": "explicit.stat_2106365538",
+                  "value": {
+                    "min": 30
+                  }
+                },
+                {
+                  "id": "explicit.stat_1671376347",
+                  "value": {
+                    "min": 39
+                  }
+                },
+                {
+                  "id": "explicit.stat_4283407333",
+                  "value": {
+                    "min": 1
+                  }
+                },
+                {
+                  "id": "explicit.stat_4220027924",
+                  "value": {
+                    "min": 20
+                  }
+                }
+              ]
+            }
+          ],
+          "type": "Carrion Queen Talisman",
+          "filters": {
+            "type_filters": {
+              "filters": {
+                "rarity": {
+                  "option": "nonunique"
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Dusk Clasp",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "slot",
+        "setIndex": 0,
+        "set": "1",
+        "slot": "Helmet",
+        "selects": [
+          {
+            "selected": "1",
+            "options": [
+              "1"
+            ]
+          }
+        ]
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_4052037485%22%2C%22value%22%3A%7B%22min%22%3A90%7D%7D%2C%7B%22id%22%3A%22explicit.stat_2162097452%22%2C%22value%22%3A%7B%22min%22%3A1%7D%7D%2C%7B%22id%22%3A%22explicit.stat_2923486259%22%2C%22value%22%3A%7B%22min%22%3A27%7D%7D%2C%7B%22id%22%3A%22explicit.stat_1263695895%22%2C%22value%22%3A%7B%22min%22%3A-50%7D%7D%2C%7B%22id%22%3A%22explicit.stat_56473917%7C4%22%7D%5D%7D%5D%2C%22name%22%3A%22The%20Dark%20Monarch%22%2C%22type%22%3A%22Lich's%20Circlet%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "stats": [
+            {
+              "type": "and",
+              "filters": [
+                {
+                  "id": "explicit.stat_4052037485",
+                  "value": {
+                    "min": 90
+                  }
+                },
+                {
+                  "id": "explicit.stat_2162097452",
+                  "value": {
+                    "min": 1
+                  }
+                },
+                {
+                  "id": "explicit.stat_2923486259",
+                  "value": {
+                    "min": 27
+                  }
+                },
+                {
+                  "id": "explicit.stat_1263695895",
+                  "value": {
+                    "min": -50
+                  }
+                },
+                {
+                  "id": "explicit.stat_56473917|4"
+                }
+              ]
+            }
+          ],
+          "name": "The Dark Monarch",
+          "type": "Lich's Circlet"
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "The Dark Monarch",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "slot",
+        "setIndex": 0,
+        "set": "1",
+        "slot": "Weapon 2",
+        "selects": [
+          {
+            "selected": "1",
+            "options": [
+              "1"
+            ]
+          }
+        ]
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_4015621042%22%2C%22value%22%3A%7B%22min%22%3A186%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3035514623%22%2C%22value%22%3A%7B%22min%22%3A86%7D%7D%2C%7B%22id%22%3A%22explicit.stat_125218179%22%2C%22value%22%3A%7B%22min%22%3A1%7D%7D%2C%7B%22id%22%3A%22explicit.stat_446027070%22%2C%22value%22%3A%7B%22min%22%3A100%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3462113315%22%7D%2C%7B%22id%22%3A%22explicit.stat_495095219%22%2C%22value%22%3A%7B%22min%22%3A73%7D%7D%5D%7D%5D%2C%22name%22%3A%22Bitterbind%20Point%22%2C%22type%22%3A%22Titanium%20Spirit%20Shield%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "stats": [
+            {
+              "type": "and",
+              "filters": [
+                {
+                  "id": "explicit.stat_4015621042",
+                  "value": {
+                    "min": 186
+                  }
+                },
+                {
+                  "id": "explicit.stat_3035514623",
+                  "value": {
+                    "min": 86
+                  }
+                },
+                {
+                  "id": "explicit.stat_125218179",
+                  "value": {
+                    "min": 1
+                  }
+                },
+                {
+                  "id": "explicit.stat_446027070",
+                  "value": {
+                    "min": 100
+                  }
+                },
+                {
+                  "id": "explicit.stat_3462113315"
+                },
+                {
+                  "id": "explicit.stat_495095219",
+                  "value": {
+                    "min": 73
+                  }
+                }
+              ]
+            }
+          ],
+          "name": "Bitterbind Point",
+          "type": "Titanium Spirit Shield"
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Bitterbind Point",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "slot",
+        "setIndex": 0,
+        "set": "1",
+        "slot": "Body Armour",
+        "selects": [
+          {
+            "selected": "1",
+            "options": [
+              "1"
+            ]
+          }
+        ]
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22implicit.stat_3342989455%22%2C%22value%22%3A%7B%22min%22%3A10%7D%7D%2C%7B%22id%22%3A%22implicit.stat_569299859%22%2C%22value%22%3A%7B%22min%22%3A1%7D%7D%2C%7B%22id%22%3A%22explicit.stat_1062208444%22%2C%22value%22%3A%7B%22min%22%3A120%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3372524247%22%2C%22value%22%3A%7B%22min%22%3A48%7D%7D%2C%7B%22id%22%3A%22explicit.stat_1671376347%22%2C%22value%22%3A%7B%22min%22%3A43%7D%7D%2C%7B%22id%22%3A%22explicit.stat_2923486259%22%2C%22value%22%3A%7B%22min%22%3A20%7D%7D%2C%7B%22id%22%3A%22explicit.stat_2511217560%22%2C%22value%22%3A%7B%22min%22%3A10%7D%7D%2C%7B%22id%22%3A%22explicit.stat_125218179%22%2C%22value%22%3A%7B%22min%22%3A1%7D%7D%5D%7D%5D%2C%22type%22%3A%22Royal%20Plate%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22searing_item%22%3A%7B%22option%22%3A%22true%22%7D%2C%22tangled_item%22%3A%7B%22option%22%3A%22true%22%7D%7D%7D%2C%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22nonunique%22%7D%7D%7D%2C%22socket_filters%22%3A%7B%22filters%22%3A%7B%22links%22%3A%7B%22min%22%3A6%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "stats": [
+            {
+              "type": "and",
+              "filters": [
+                {
+                  "id": "implicit.stat_3342989455",
+                  "value": {
+                    "min": 10
+                  }
+                },
+                {
+                  "id": "implicit.stat_569299859",
+                  "value": {
+                    "min": 1
+                  }
+                },
+                {
+                  "id": "explicit.stat_1062208444",
+                  "value": {
+                    "min": 120
+                  }
+                },
+                {
+                  "id": "explicit.stat_3372524247",
+                  "value": {
+                    "min": 48
+                  }
+                },
+                {
+                  "id": "explicit.stat_1671376347",
+                  "value": {
+                    "min": 43
+                  }
+                },
+                {
+                  "id": "explicit.stat_2923486259",
+                  "value": {
+                    "min": 20
+                  }
+                },
+                {
+                  "id": "explicit.stat_2511217560",
+                  "value": {
+                    "min": 10
+                  }
+                },
+                {
+                  "id": "explicit.stat_125218179",
+                  "value": {
+                    "min": 1
+                  }
+                }
+              ]
+            }
+          ],
+          "type": "Royal Plate",
+          "filters": {
+            "misc_filters": {
+              "filters": {
+                "searing_item": {
+                  "option": "true"
+                },
+                "tangled_item": {
+                  "option": "true"
+                }
+              }
+            },
+            "type_filters": {
+              "filters": {
+                "rarity": {
+                  "option": "nonunique"
+                }
+              }
+            },
+            "socket_filters": {
+              "filters": {
+                "links": {
+                  "min": 6
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Plague Sanctuary",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "slot",
+        "setIndex": 0,
+        "set": "1",
+        "slot": "Gloves",
+        "selects": [
+          {
+            "selected": "1",
+            "options": [
+              "1"
+            ]
+          }
+        ]
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22implicit.stat_1589917703%22%2C%22value%22%3A%7B%22min%22%3A16%7D%7D%2C%7B%22id%22%3A%22explicit.stat_803737631%22%2C%22value%22%3A%7B%22min%22%3A167%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3321629045%22%2C%22value%22%3A%7B%22min%22%3A33%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3917489142%22%2C%22value%22%3A%7B%22min%22%3A9%7D%7D%2C%7B%22id%22%3A%22explicit.stat_2923486259%22%2C%22value%22%3A%7B%22min%22%3A22%7D%7D%2C%7B%22id%22%3A%22explicit.stat_2511217560%22%2C%22value%22%3A%7B%22min%22%3A15%7D%7D%2C%7B%22id%22%3A%22explicit.stat_1589917703%22%2C%22value%22%3A%7B%22min%22%3A13%7D%7D%2C%7B%22id%22%3A%22explicit.stat_4220027924%22%2C%22value%22%3A%7B%22min%22%3A39%7D%7D%5D%7D%5D%2C%22type%22%3A%22Martyr%20Gloves%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22searing_item%22%3A%7B%22option%22%3A%22true%22%7D%7D%7D%2C%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22nonunique%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "stats": [
+            {
+              "type": "and",
+              "filters": [
+                {
+                  "id": "implicit.stat_1589917703",
+                  "value": {
+                    "min": 16
+                  }
+                },
+                {
+                  "id": "explicit.stat_803737631",
+                  "value": {
+                    "min": 167
+                  }
+                },
+                {
+                  "id": "explicit.stat_3321629045",
+                  "value": {
+                    "min": 33
+                  }
+                },
+                {
+                  "id": "explicit.stat_3917489142",
+                  "value": {
+                    "min": 9
+                  }
+                },
+                {
+                  "id": "explicit.stat_2923486259",
+                  "value": {
+                    "min": 22
+                  }
+                },
+                {
+                  "id": "explicit.stat_2511217560",
+                  "value": {
+                    "min": 15
+                  }
+                },
+                {
+                  "id": "explicit.stat_1589917703",
+                  "value": {
+                    "min": 13
+                  }
+                },
+                {
+                  "id": "explicit.stat_4220027924",
+                  "value": {
+                    "min": 39
+                  }
+                }
+              ]
+            }
+          ],
+          "type": "Martyr Gloves",
+          "filters": {
+            "misc_filters": {
+              "filters": {
+                "searing_item": {
+                  "option": "true"
+                }
+              }
+            },
+            "type_filters": {
+              "filters": {
+                "rarity": {
+                  "option": "nonunique"
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Havoc Clutches",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "slot",
+        "setIndex": 0,
+        "set": "1",
+        "slot": "Boots",
+        "selects": [
+          {
+            "selected": "1",
+            "options": [
+              "1"
+            ]
+          }
+        ]
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_4080418644%22%2C%22value%22%3A%7B%22min%22%3A38%7D%7D%2C%7B%22id%22%3A%22explicit.stat_1062208444%22%2C%22value%22%3A%7B%22min%22%3A37%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A121%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3235814433%22%2C%22value%22%3A%7B%22min%22%3A1%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3372524247%22%2C%22value%22%3A%7B%22min%22%3A48%7D%7D%2C%7B%22id%22%3A%22explicit.stat_2250533757%22%2C%22value%22%3A%7B%22min%22%3A20%7D%7D%2C%7B%22id%22%3A%22pseudo.pseudo_has_elder_influence%22%7D%5D%7D%5D%2C%22type%22%3A%22Leviathan%20Greaves%22%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22nonunique%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "stats": [
+            {
+              "type": "and",
+              "filters": [
+                {
+                  "id": "explicit.stat_4080418644",
+                  "value": {
+                    "min": 38
+                  }
+                },
+                {
+                  "id": "explicit.stat_1062208444",
+                  "value": {
+                    "min": 37
+                  }
+                },
+                {
+                  "id": "explicit.stat_3299347043",
+                  "value": {
+                    "min": 121
+                  }
+                },
+                {
+                  "id": "explicit.stat_3235814433",
+                  "value": {
+                    "min": 1
+                  }
+                },
+                {
+                  "id": "explicit.stat_3372524247",
+                  "value": {
+                    "min": 48
+                  }
+                },
+                {
+                  "id": "explicit.stat_2250533757",
+                  "value": {
+                    "min": 20
+                  }
+                },
+                {
+                  "id": "pseudo.pseudo_has_elder_influence"
+                }
+              ]
+            }
+          ],
+          "type": "Leviathan Greaves",
+          "filters": {
+            "type_filters": {
+              "filters": {
+                "rarity": {
+                  "option": "nonunique"
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Tempest Sole",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "slot",
+        "setIndex": 0,
+        "set": "1",
+        "slot": "Ring 1",
+        "selects": [
+          {
+            "selected": "1",
+            "options": [
+              "1"
+            ]
+          }
+        ]
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22implicit.stat_1423639565%22%2C%22value%22%3A%7B%22min%22%3A13%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3032590688%22%2C%22value%22%3A%7B%22min%22%3A1.5%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A88%7D%7D%2C%7B%22id%22%3A%22explicit.stat_1050105434%22%2C%22value%22%3A%7B%22min%22%3A38%7D%7D%2C%7B%22id%22%3A%22explicit.stat_2901986750%22%2C%22value%22%3A%7B%22min%22%3A9%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3091578504%22%2C%22value%22%3A%7B%22min%22%3A10%7D%7D%2C%7B%22id%22%3A%22explicit.stat_4220027924%22%2C%22value%22%3A%7B%22min%22%3A36%7D%7D%5D%7D%5D%2C%22type%22%3A%22Bone%20Ring%22%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22nonunique%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "stats": [
+            {
+              "type": "and",
+              "filters": [
+                {
+                  "id": "implicit.stat_1423639565",
+                  "value": {
+                    "min": 13
+                  }
+                },
+                {
+                  "id": "explicit.stat_3032590688",
+                  "value": {
+                    "min": 1.5
+                  }
+                },
+                {
+                  "id": "explicit.stat_3299347043",
+                  "value": {
+                    "min": 88
+                  }
+                },
+                {
+                  "id": "explicit.stat_1050105434",
+                  "value": {
+                    "min": 38
+                  }
+                },
+                {
+                  "id": "explicit.stat_2901986750",
+                  "value": {
+                    "min": 9
+                  }
+                },
+                {
+                  "id": "explicit.stat_3091578504",
+                  "value": {
+                    "min": 10
+                  }
+                },
+                {
+                  "id": "explicit.stat_4220027924",
+                  "value": {
+                    "min": 36
+                  }
+                }
+              ]
+            }
+          ],
+          "type": "Bone Ring",
+          "filters": {
+            "type_filters": {
+              "filters": {
+                "rarity": {
+                  "option": "nonunique"
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Behemoth Knuckle",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "slot",
+        "setIndex": 0,
+        "set": "1",
+        "slot": "Ring 2",
+        "selects": [
+          {
+            "selected": "1",
+            "options": [
+              "1"
+            ]
+          }
+        ]
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22implicit.stat_1423639565%22%2C%22value%22%3A%7B%22min%22%3A13%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3261801346%22%2C%22value%22%3A%7B%22min%22%3A58%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A79%7D%7D%2C%7B%22id%22%3A%22explicit.stat_1050105434%22%2C%22value%22%3A%7B%22min%22%3A21%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3372524247%22%2C%22value%22%3A%7B%22min%22%3A44%7D%7D%2C%7B%22id%22%3A%22explicit.stat_770672621%22%2C%22value%22%3A%7B%22min%22%3A29%7D%7D%5D%7D%5D%2C%22type%22%3A%22Bone%20Ring%22%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22nonunique%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "stats": [
+            {
+              "type": "and",
+              "filters": [
+                {
+                  "id": "implicit.stat_1423639565",
+                  "value": {
+                    "min": 13
+                  }
+                },
+                {
+                  "id": "explicit.stat_3261801346",
+                  "value": {
+                    "min": 58
+                  }
+                },
+                {
+                  "id": "explicit.stat_3299347043",
+                  "value": {
+                    "min": 79
+                  }
+                },
+                {
+                  "id": "explicit.stat_1050105434",
+                  "value": {
+                    "min": 21
+                  }
+                },
+                {
+                  "id": "explicit.stat_3372524247",
+                  "value": {
+                    "min": 44
+                  }
+                },
+                {
+                  "id": "explicit.stat_770672621",
+                  "value": {
+                    "min": 29
+                  }
+                }
+              ]
+            }
+          ],
+          "type": "Bone Ring",
+          "filters": {
+            "type_filters": {
+              "filters": {
+                "rarity": {
+                  "option": "nonunique"
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Glyph Knot",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "slot",
+        "setIndex": 0,
+        "set": "1",
+        "slot": "Flask 5",
+        "selects": [
+          {
+            "selected": "1",
+            "options": [
+              "1"
+            ]
+          }
+        ]
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22enchant.stat_3287581721%22%7D%2C%7B%22id%22%3A%22explicit.stat_2519106214%22%2C%22value%22%3A%7B%22min%22%3A11%7D%7D%2C%7B%22id%22%3A%22explicit.stat_215754572%22%2C%22value%22%3A%7B%22min%22%3A4%7D%7D%5D%7D%5D%2C%22name%22%3A%22Rumi's%20Concoction%22%2C%22type%22%3A%22Granite%20Flask%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "stats": [
+            {
+              "type": "and",
+              "filters": [
+                {
+                  "id": "enchant.stat_3287581721"
+                },
+                {
+                  "id": "explicit.stat_2519106214",
+                  "value": {
+                    "min": 11
+                  }
+                },
+                {
+                  "id": "explicit.stat_215754572",
+                  "value": {
+                    "min": 4
+                  }
+                }
+              ]
+            }
+          ],
+          "name": "Rumi's Concoction",
+          "type": "Granite Flask"
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Rumi's Concoction",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "slot",
+        "setIndex": 0,
+        "set": "1",
+        "slot": "Belt Abyssal Socket 1",
+        "selects": [
+          {
+            "selected": "1",
+            "options": [
+              "1"
+            ]
+          }
+        ]
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_1379411836%22%2C%22value%22%3A%7B%22min%22%3A8%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A29%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3375935924%22%2C%22value%22%3A%7B%22min%22%3A4%7D%7D%2C%7B%22id%22%3A%22explicit.stat_4000101551%22%2C%22value%22%3A%7B%22min%22%3A6%7D%7D%2C%7B%22id%22%3A%22explicit.stat_2770782267%22%2C%22value%22%3A%7B%22min%22%3A0.45%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3152982863%22%2C%22value%22%3A%7B%22min%22%3A25.5%7D%7D%5D%7D%5D%2C%22type%22%3A%22Ghastly%20Eye%20Jewel%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22true%22%7D%7D%7D%2C%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22nonunique%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "stats": [
+            {
+              "type": "and",
+              "filters": [
+                {
+                  "id": "explicit.stat_1379411836",
+                  "value": {
+                    "min": 8
+                  }
+                },
+                {
+                  "id": "explicit.stat_3299347043",
+                  "value": {
+                    "min": 29
+                  }
+                },
+                {
+                  "id": "explicit.stat_3375935924",
+                  "value": {
+                    "min": 4
+                  }
+                },
+                {
+                  "id": "explicit.stat_4000101551",
+                  "value": {
+                    "min": 6
+                  }
+                },
+                {
+                  "id": "explicit.stat_2770782267",
+                  "value": {
+                    "min": 0.45
+                  }
+                },
+                {
+                  "id": "explicit.stat_3152982863",
+                  "value": {
+                    "min": 25.5
+                  }
+                }
+              ]
+            }
+          ],
+          "type": "Ghastly Eye Jewel",
+          "filters": {
+            "misc_filters": {
+              "filters": {
+                "corrupted": {
+                  "option": "true"
+                }
+              }
+            },
+            "type_filters": {
+              "filters": {
+                "rarity": {
+                  "option": "nonunique"
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Whispering Orb",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "slot",
+        "setIndex": 0,
+        "set": "1",
+        "slot": "Belt Abyssal Socket 2",
+        "selects": [
+          {
+            "selected": "1",
+            "options": [
+              "1"
+            ]
+          }
+        ]
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A29%7D%7D%2C%7B%22id%22%3A%22explicit.stat_1514829491%22%2C%22value%22%3A%7B%22min%22%3A44%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3375935924%22%2C%22value%22%3A%7B%22min%22%3A5%7D%7D%2C%7B%22id%22%3A%22explicit.stat_4000101551%22%2C%22value%22%3A%7B%22min%22%3A4%7D%7D%2C%7B%22id%22%3A%22explicit.stat_2770782267%22%2C%22value%22%3A%7B%22min%22%3A0.36%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3152982863%22%2C%22value%22%3A%7B%22min%22%3A15%7D%7D%5D%7D%5D%2C%22type%22%3A%22Ghastly%20Eye%20Jewel%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22true%22%7D%7D%7D%2C%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22nonunique%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "stats": [
+            {
+              "type": "and",
+              "filters": [
+                {
+                  "id": "explicit.stat_3299347043",
+                  "value": {
+                    "min": 29
+                  }
+                },
+                {
+                  "id": "explicit.stat_1514829491",
+                  "value": {
+                    "min": 44
+                  }
+                },
+                {
+                  "id": "explicit.stat_3375935924",
+                  "value": {
+                    "min": 5
+                  }
+                },
+                {
+                  "id": "explicit.stat_4000101551",
+                  "value": {
+                    "min": 4
+                  }
+                },
+                {
+                  "id": "explicit.stat_2770782267",
+                  "value": {
+                    "min": 0.36
+                  }
+                },
+                {
+                  "id": "explicit.stat_3152982863",
+                  "value": {
+                    "min": 15
+                  }
+                }
+              ]
+            }
+          ],
+          "type": "Ghastly Eye Jewel",
+          "filters": {
+            "misc_filters": {
+              "filters": {
+                "corrupted": {
+                  "option": "true"
+                }
+              }
+            },
+            "type_filters": {
+              "filters": {
+                "rarity": {
+                  "option": "nonunique"
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Ancient Gaze",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "slot",
+        "setIndex": 0,
+        "set": "1",
+        "slot": "Weapon 1 Swap",
+        "selects": [
+          {
+            "selected": "1",
+            "options": [
+              "1"
+            ]
+          }
+        ]
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22implicit.stat_3964634628%22%2C%22value%22%3A%7B%22min%22%3A2.5%7D%7D%2C%7B%22id%22%3A%22explicit.stat_2254480358%22%2C%22value%22%3A%7B%22min%22%3A1%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3759663284%22%2C%22value%22%3A%7B%22min%22%3A15%7D%7D%5D%7D%5D%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22nonunique%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "stats": [
+            {
+              "type": "and",
+              "filters": [
+                {
+                  "id": "implicit.stat_3964634628",
+                  "value": {
+                    "min": 2.5
+                  }
+                },
+                {
+                  "id": "explicit.stat_2254480358",
+                  "value": {
+                    "min": 1
+                  }
+                },
+                {
+                  "id": "explicit.stat_3759663284",
+                  "value": {
+                    "min": 15
+                  }
+                }
+              ]
+            }
+          ],
+          "filters": {
+            "type_filters": {
+              "filters": {
+                "rarity": {
+                  "option": "nonunique"
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Frost Singer's Goat's Horn of Darting",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "slot",
+        "setIndex": 0,
+        "set": "1",
+        "slot": "Weapon 2 Swap",
+        "selects": [
+          {
+            "selected": "1",
+            "options": [
+              "1"
+            ]
+          }
+        ]
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22implicit.stat_3964634628%22%2C%22value%22%3A%7B%22min%22%3A2%7D%7D%2C%7B%22id%22%3A%22explicit.stat_2831165374%22%2C%22value%22%3A%7B%22min%22%3A11.5%7D%7D%2C%7B%22id%22%3A%22explicit.stat_737908626%22%2C%22value%22%3A%7B%22min%22%3A47%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3759663284%22%2C%22value%22%3A%7B%22min%22%3A20%7D%7D%2C%7B%22id%22%3A%22explicit.stat_1335054179%22%2C%22value%22%3A%7B%22min%22%3A20%7D%7D%5D%7D%5D%2C%22type%22%3A%22Goat's%20Horn%22%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22nonunique%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "stats": [
+            {
+              "type": "and",
+              "filters": [
+                {
+                  "id": "implicit.stat_3964634628",
+                  "value": {
+                    "min": 2
+                  }
+                },
+                {
+                  "id": "explicit.stat_2831165374",
+                  "value": {
+                    "min": 11.5
+                  }
+                },
+                {
+                  "id": "explicit.stat_737908626",
+                  "value": {
+                    "min": 47
+                  }
+                },
+                {
+                  "id": "explicit.stat_3759663284",
+                  "value": {
+                    "min": 20
+                  }
+                },
+                {
+                  "id": "explicit.stat_1335054179",
+                  "value": {
+                    "min": 20
+                  }
+                }
+              ]
+            }
+          ],
+          "type": "Goat's Horn",
+          "filters": {
+            "type_filters": {
+              "filters": {
+                "rarity": {
+                  "option": "nonunique"
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Doom Chant",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "socket",
+        "specIndex": 0,
+        "spec": "<Default>",
+        "socketIndex": 2,
+        "selects": [
+          {
+            "selected": "<Default>",
+            "options": [
+              "<Default>"
+            ]
+          }
+        ]
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22enchant.stat_3086156145%22%2C%22value%22%3A%7B%22min%22%3A12%7D%7D%2C%7B%22id%22%3A%22enchant.stat_4079888060%22%2C%22value%22%3A%7B%22min%22%3A2%7D%7D%2C%7B%22id%22%3A%22enchant.stat_3948993189%7C17%22%7D%2C%7B%22id%22%3A%22explicit.stat_4036575250%22%2C%22value%22%3A%7B%22min%22%3A3%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3819827377%22%2C%22value%22%3A%7B%22min%22%3A6%7D%7D%2C%7B%22id%22%3A%22explicit.stat_2310019673%22%2C%22value%22%3A%7B%22min%22%3A3%7D%7D%2C%7B%22id%22%3A%22explicit.stat_2618549697%22%2C%22value%22%3A%7B%22min%22%3A35%7D%7D%5D%7D%5D%2C%22type%22%3A%22Large%20Cluster%20Jewel%22%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22nonunique%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "stats": [
+            {
+              "type": "and",
+              "filters": [
+                {
+                  "id": "enchant.stat_3086156145",
+                  "value": {
+                    "min": 12
+                  }
+                },
+                {
+                  "id": "enchant.stat_4079888060",
+                  "value": {
+                    "min": 2
+                  }
+                },
+                {
+                  "id": "enchant.stat_3948993189|17"
+                },
+                {
+                  "id": "explicit.stat_4036575250",
+                  "value": {
+                    "min": 3
+                  }
+                },
+                {
+                  "id": "explicit.stat_3819827377",
+                  "value": {
+                    "min": 6
+                  }
+                },
+                {
+                  "id": "explicit.stat_2310019673",
+                  "value": {
+                    "min": 3
+                  }
+                },
+                {
+                  "id": "explicit.stat_2618549697",
+                  "value": {
+                    "min": 35
+                  }
+                }
+              ]
+            }
+          ],
+          "type": "Large Cluster Jewel",
+          "filters": {
+            "type_filters": {
+              "filters": {
+                "rarity": {
+                  "option": "nonunique"
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Vivid Glisten",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "socket",
+        "specIndex": 0,
+        "spec": "<Default>",
+        "socketIndex": 3,
+        "selects": [
+          {
+            "selected": "<Default>",
+            "options": [
+              "<Default>"
+            ]
+          }
+        ]
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22enchant.stat_3086156145%22%2C%22value%22%3A%7B%22min%22%3A2%7D%7D%2C%7B%22id%22%3A%22enchant.stat_3948993189%7C42%22%7D%2C%7B%22id%22%3A%22explicit.stat_2250780084%22%2C%22value%22%3A%7B%22min%22%3A6%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3819827377%22%2C%22value%22%3A%7B%22min%22%3A13%7D%7D%2C%7B%22id%22%3A%22explicit.stat_2043284086%22%7D%5D%7D%5D%2C%22type%22%3A%22Small%20Cluster%20Jewel%22%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22nonunique%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "stats": [
+            {
+              "type": "and",
+              "filters": [
+                {
+                  "id": "enchant.stat_3086156145",
+                  "value": {
+                    "min": 2
+                  }
+                },
+                {
+                  "id": "enchant.stat_3948993189|42"
+                },
+                {
+                  "id": "explicit.stat_2250780084",
+                  "value": {
+                    "min": 6
+                  }
+                },
+                {
+                  "id": "explicit.stat_3819827377",
+                  "value": {
+                    "min": 13
+                  }
+                },
+                {
+                  "id": "explicit.stat_2043284086"
+                }
+              ]
+            }
+          ],
+          "type": "Small Cluster Jewel",
+          "filters": {
+            "type_filters": {
+              "filters": {
+                "rarity": {
+                  "option": "nonunique"
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Hypnotic Essence",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "socket",
+        "specIndex": 0,
+        "spec": "<Default>",
+        "socketIndex": 4,
+        "selects": [
+          {
+            "selected": "<Default>",
+            "options": [
+              "<Default>"
+            ]
+          }
+        ]
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_3811191316%22%2C%22value%22%3A%7B%22min%22%3A8%7D%7D%2C%7B%22id%22%3A%22explicit.stat_2390273715%22%2C%22value%22%3A%7B%22min%22%3A50%7D%7D%5D%7D%5D%2C%22name%22%3A%22Unending%20Hunger%22%2C%22type%22%3A%22Cobalt%20Jewel%22%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "stats": [
+            {
+              "type": "and",
+              "filters": [
+                {
+                  "id": "explicit.stat_3811191316",
+                  "value": {
+                    "min": 8
+                  }
+                },
+                {
+                  "id": "explicit.stat_2390273715",
+                  "value": {
+                    "min": 50
+                  }
+                }
+              ]
+            }
+          ],
+          "name": "Unending Hunger",
+          "type": "Cobalt Jewel"
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Unending Hunger",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "socket",
+        "specIndex": 0,
+        "spec": "<Default>",
+        "socketIndex": 5,
+        "selects": [
+          {
+            "selected": "<Default>",
+            "options": [
+              "<Default>"
+            ]
+          }
+        ]
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_2144192055%22%2C%22value%22%3A%7B%22min%22%3A69%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3375935924%22%2C%22value%22%3A%7B%22min%22%3A6%7D%7D%2C%7B%22id%22%3A%22explicit.stat_4000101551%22%2C%22value%22%3A%7B%22min%22%3A4%7D%7D%2C%7B%22id%22%3A%22explicit.stat_2930653471%22%2C%22value%22%3A%7B%22min%22%3A16.5%7D%7D%2C%7B%22id%22%3A%22explicit.stat_2431643207%22%2C%22value%22%3A%7B%22min%22%3A3%7D%7D%5D%7D%5D%2C%22type%22%3A%22Ghastly%20Eye%20Jewel%22%2C%22filters%22%3A%7B%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22nonunique%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "stats": [
+            {
+              "type": "and",
+              "filters": [
+                {
+                  "id": "explicit.stat_2144192055",
+                  "value": {
+                    "min": 69
+                  }
+                },
+                {
+                  "id": "explicit.stat_3375935924",
+                  "value": {
+                    "min": 6
+                  }
+                },
+                {
+                  "id": "explicit.stat_4000101551",
+                  "value": {
+                    "min": 4
+                  }
+                },
+                {
+                  "id": "explicit.stat_2930653471",
+                  "value": {
+                    "min": 16.5
+                  }
+                },
+                {
+                  "id": "explicit.stat_2431643207",
+                  "value": {
+                    "min": 3
+                  }
+                }
+              ]
+            }
+          ],
+          "type": "Ghastly Eye Jewel",
+          "filters": {
+            "type_filters": {
+              "filters": {
+                "rarity": {
+                  "option": "nonunique"
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Grim Glare",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "socket",
+        "specIndex": 0,
+        "spec": "<Default>",
+        "socketIndex": 6,
+        "selects": [
+          {
+            "selected": "<Default>",
+            "options": [
+              "<Default>"
+            ]
+          }
+        ]
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%7B%22id%22%3A%22explicit.stat_1379411836%22%2C%22value%22%3A%7B%22min%22%3A7%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3299347043%22%2C%22value%22%3A%7B%22min%22%3A27%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3375935924%22%2C%22value%22%3A%7B%22min%22%3A4%7D%7D%2C%7B%22id%22%3A%22explicit.stat_4000101551%22%2C%22value%22%3A%7B%22min%22%3A5%7D%7D%2C%7B%22id%22%3A%22explicit.stat_2911442053%22%2C%22value%22%3A%7B%22min%22%3A3%7D%7D%2C%7B%22id%22%3A%22explicit.stat_3152982863%22%2C%22value%22%3A%7B%22min%22%3A26%7D%7D%5D%7D%5D%2C%22type%22%3A%22Ghastly%20Eye%20Jewel%22%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22corrupted%22%3A%7B%22option%22%3A%22true%22%7D%7D%7D%2C%22type_filters%22%3A%7B%22filters%22%3A%7B%22rarity%22%3A%7B%22option%22%3A%22nonunique%22%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "stats": [
+            {
+              "type": "and",
+              "filters": [
+                {
+                  "id": "explicit.stat_1379411836",
+                  "value": {
+                    "min": 7
+                  }
+                },
+                {
+                  "id": "explicit.stat_3299347043",
+                  "value": {
+                    "min": 27
+                  }
+                },
+                {
+                  "id": "explicit.stat_3375935924",
+                  "value": {
+                    "min": 4
+                  }
+                },
+                {
+                  "id": "explicit.stat_4000101551",
+                  "value": {
+                    "min": 5
+                  }
+                },
+                {
+                  "id": "explicit.stat_2911442053",
+                  "value": {
+                    "min": 3
+                  }
+                },
+                {
+                  "id": "explicit.stat_3152982863",
+                  "value": {
+                    "min": 26
+                  }
+                }
+              ]
+            }
+          ],
+          "type": "Ghastly Eye Jewel",
+          "filters": {
+            "misc_filters": {
+              "filters": {
+                "corrupted": {
+                  "option": "true"
+                }
+              }
+            },
+            "type_filters": {
+              "filters": {
+                "rarity": {
+                  "option": "nonunique"
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Morbid Sphere",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "gem",
+        "skillSetIndex": 0,
+        "skillSet": "1",
+        "gemIndex": 0,
+        "gemCount": 24
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Shield%20Charge%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22gem_level%22%3A%7B%22min%22%3A20%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "type": "Shield Charge",
+          "stats": [
+            {
+              "type": "and",
+              "filters": []
+            }
+          ],
+          "filters": {
+            "misc_filters": {
+              "filters": {
+                "gem_level": {
+                  "min": 20
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Shield Charge",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "gem",
+        "skillSetIndex": 0,
+        "skillSet": "1",
+        "gemIndex": 1,
+        "gemCount": 24
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Faster%20Attacks%20Support%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22gem_level%22%3A%7B%22min%22%3A9%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "type": "Faster Attacks Support",
+          "stats": [
+            {
+              "type": "and",
+              "filters": []
+            }
+          ],
+          "filters": {
+            "misc_filters": {
+              "filters": {
+                "gem_level": {
+                  "min": 9
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Faster Attacks Support",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "gem",
+        "skillSetIndex": 0,
+        "skillSet": "1",
+        "gemIndex": 2,
+        "gemCount": 24
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Convocation%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22gem_level%22%3A%7B%22min%22%3A1%7D%2C%22quality%22%3A%7B%22min%22%3A20%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "type": "Convocation",
+          "stats": [
+            {
+              "type": "and",
+              "filters": []
+            }
+          ],
+          "filters": {
+            "misc_filters": {
+              "filters": {
+                "gem_level": {
+                  "min": 1
+                },
+                "quality": {
+                  "min": 20
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Convocation",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "gem",
+        "skillSetIndex": 0,
+        "skillSet": "1",
+        "gemIndex": 3,
+        "gemCount": 24
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Zealotry%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22gem_level%22%3A%7B%22min%22%3A20%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "type": "Zealotry",
+          "stats": [
+            {
+              "type": "and",
+              "filters": []
+            }
+          ],
+          "filters": {
+            "misc_filters": {
+              "filters": {
+                "gem_level": {
+                  "min": 20
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Zealotry",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "gem",
+        "skillSetIndex": 0,
+        "skillSet": "1",
+        "gemIndex": 4,
+        "gemCount": 24
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Generosity%20Support%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22gem_level%22%3A%7B%22min%22%3A20%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "type": "Generosity Support",
+          "stats": [
+            {
+              "type": "and",
+              "filters": []
+            }
+          ],
+          "filters": {
+            "misc_filters": {
+              "filters": {
+                "gem_level": {
+                  "min": 20
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Generosity Support",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "gem",
+        "skillSetIndex": 0,
+        "skillSet": "1",
+        "gemIndex": 5,
+        "gemCount": 24
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Purity%20of%20Elements%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22gem_level%22%3A%7B%22min%22%3A20%7D%2C%22quality%22%3A%7B%22min%22%3A12%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "type": "Purity of Elements",
+          "stats": [
+            {
+              "type": "and",
+              "filters": []
+            }
+          ],
+          "filters": {
+            "misc_filters": {
+              "filters": {
+                "gem_level": {
+                  "min": 20
+                },
+                "quality": {
+                  "min": 12
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Purity of Elements",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "gem",
+        "skillSetIndex": 0,
+        "skillSet": "1",
+        "gemIndex": 6,
+        "gemCount": 24
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Stormblast%20Mine%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22gem_level%22%3A%7B%22min%22%3A1%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "type": "Stormblast Mine",
+          "stats": [
+            {
+              "type": "and",
+              "filters": []
+            }
+          ],
+          "filters": {
+            "misc_filters": {
+              "filters": {
+                "gem_level": {
+                  "min": 1
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Stormblast Mine",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "gem",
+        "skillSetIndex": 0,
+        "skillSet": "1",
+        "gemIndex": 7,
+        "gemCount": 24
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Raise%20Spectre%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22gem_level%22%3A%7B%22min%22%3A21%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "type": "Raise Spectre",
+          "stats": [
+            {
+              "type": "and",
+              "filters": []
+            }
+          ],
+          "filters": {
+            "misc_filters": {
+              "filters": {
+                "gem_level": {
+                  "min": 21
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Raise Spectre",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "gem",
+        "skillSetIndex": 0,
+        "skillSet": "1",
+        "gemIndex": 8,
+        "gemCount": 24
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Spell%20Echo%20Support%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22gem_level%22%3A%7B%22min%22%3A20%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "type": "Spell Echo Support",
+          "stats": [
+            {
+              "type": "and",
+              "filters": []
+            }
+          ],
+          "filters": {
+            "misc_filters": {
+              "filters": {
+                "gem_level": {
+                  "min": 20
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Spell Echo Support",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "gem",
+        "skillSetIndex": 0,
+        "skillSet": "1",
+        "gemIndex": 9,
+        "gemCount": 24
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Minion%20Damage%20Support%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22gem_level%22%3A%7B%22min%22%3A20%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "type": "Minion Damage Support",
+          "stats": [
+            {
+              "type": "and",
+              "filters": []
+            }
+          ],
+          "filters": {
+            "misc_filters": {
+              "filters": {
+                "gem_level": {
+                  "min": 20
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Minion Damage Support",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "gem",
+        "skillSetIndex": 0,
+        "skillSet": "1",
+        "gemIndex": 10,
+        "gemCount": 24
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Greater%20Volley%20Support%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22gem_level%22%3A%7B%22min%22%3A20%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "type": "Greater Volley Support",
+          "stats": [
+            {
+              "type": "and",
+              "filters": []
+            }
+          ],
+          "filters": {
+            "misc_filters": {
+              "filters": {
+                "gem_level": {
+                  "min": 20
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Greater Volley Support",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "gem",
+        "skillSetIndex": 0,
+        "skillSet": "1",
+        "gemIndex": 11,
+        "gemCount": 24
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Cold%20Penetration%20Support%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22gem_level%22%3A%7B%22min%22%3A20%7D%2C%22quality%22%3A%7B%22min%22%3A20%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "type": "Cold Penetration Support",
+          "stats": [
+            {
+              "type": "and",
+              "filters": []
+            }
+          ],
+          "filters": {
+            "misc_filters": {
+              "filters": {
+                "gem_level": {
+                  "min": 20
+                },
+                "quality": {
+                  "min": 20
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Cold Penetration Support",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "gem",
+        "skillSetIndex": 0,
+        "skillSet": "1",
+        "gemIndex": 12,
+        "gemCount": 24
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Controlled%20Destruction%20Support%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22gem_level%22%3A%7B%22min%22%3A20%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "type": "Controlled Destruction Support",
+          "stats": [
+            {
+              "type": "and",
+              "filters": []
+            }
+          ],
+          "filters": {
+            "misc_filters": {
+              "filters": {
+                "gem_level": {
+                  "min": 20
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Controlled Destruction Support",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "gem",
+        "skillSetIndex": 0,
+        "skillSet": "1",
+        "gemIndex": 13,
+        "gemCount": 24
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Frostbite%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22gem_level%22%3A%7B%22min%22%3A20%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "type": "Frostbite",
+          "stats": [
+            {
+              "type": "and",
+              "filters": []
+            }
+          ],
+          "filters": {
+            "misc_filters": {
+              "filters": {
+                "gem_level": {
+                  "min": 20
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Frostbite",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "gem",
+        "skillSetIndex": 0,
+        "skillSet": "1",
+        "gemIndex": 14,
+        "gemCount": 24
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Steelskin%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22gem_level%22%3A%7B%22min%22%3A20%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "type": "Steelskin",
+          "stats": [
+            {
+              "type": "and",
+              "filters": []
+            }
+          ],
+          "filters": {
+            "misc_filters": {
+              "filters": {
+                "gem_level": {
+                  "min": 20
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Steelskin",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "gem",
+        "skillSetIndex": 0,
+        "skillSet": "1",
+        "gemIndex": 15,
+        "gemCount": 24
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Flame%20Dash%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22gem_level%22%3A%7B%22min%22%3A20%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "type": "Flame Dash",
+          "stats": [
+            {
+              "type": "and",
+              "filters": []
+            }
+          ],
+          "filters": {
+            "misc_filters": {
+              "filters": {
+                "gem_level": {
+                  "min": 20
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Flame Dash",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "gem",
+        "skillSetIndex": 0,
+        "skillSet": "1",
+        "gemIndex": 16,
+        "gemCount": 24
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Automation%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22gem_level%22%3A%7B%22min%22%3A20%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "type": "Automation",
+          "stats": [
+            {
+              "type": "and",
+              "filters": []
+            }
+          ],
+          "filters": {
+            "misc_filters": {
+              "filters": {
+                "gem_level": {
+                  "min": 20
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Automation",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "gem",
+        "skillSetIndex": 0,
+        "skillSet": "1",
+        "gemIndex": 17,
+        "gemCount": 24
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Meat%20Shield%20Support%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22gem_level%22%3A%7B%22min%22%3A20%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "type": "Meat Shield Support",
+          "stats": [
+            {
+              "type": "and",
+              "filters": []
+            }
+          ],
+          "filters": {
+            "misc_filters": {
+              "filters": {
+                "gem_level": {
+                  "min": 20
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Meat Shield Support",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "gem",
+        "skillSetIndex": 0,
+        "skillSet": "1",
+        "gemIndex": 18,
+        "gemCount": 24
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Feeding%20Frenzy%20Support%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22gem_level%22%3A%7B%22min%22%3A20%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "type": "Feeding Frenzy Support",
+          "stats": [
+            {
+              "type": "and",
+              "filters": []
+            }
+          ],
+          "filters": {
+            "misc_filters": {
+              "filters": {
+                "gem_level": {
+                  "min": 20
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Feeding Frenzy Support",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "gem",
+        "skillSetIndex": 0,
+        "skillSet": "1",
+        "gemIndex": 19,
+        "gemCount": 24
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Elemental%20Army%20Support%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22gem_level%22%3A%7B%22min%22%3A20%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "type": "Elemental Army Support",
+          "stats": [
+            {
+              "type": "and",
+              "filters": []
+            }
+          ],
+          "filters": {
+            "misc_filters": {
+              "filters": {
+                "gem_level": {
+                  "min": 20
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Elemental Army Support",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "gem",
+        "skillSetIndex": 0,
+        "skillSet": "1",
+        "gemIndex": 20,
+        "gemCount": 24
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Raise%20Spectre%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22gem_level%22%3A%7B%22min%22%3A21%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "type": "Raise Spectre",
+          "stats": [
+            {
+              "type": "and",
+              "filters": []
+            }
+          ],
+          "filters": {
+            "misc_filters": {
+              "filters": {
+                "gem_level": {
+                  "min": 21
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Raise Spectre",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "gem",
+        "skillSetIndex": 0,
+        "skillSet": "1",
+        "gemIndex": 21,
+        "gemCount": 24
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Lifetap%20Support%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22gem_level%22%3A%7B%22min%22%3A20%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "type": "Lifetap Support",
+          "stats": [
+            {
+              "type": "and",
+              "filters": []
+            }
+          ],
+          "filters": {
+            "misc_filters": {
+              "filters": {
+                "gem_level": {
+                  "min": 20
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Lifetap Support",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "gem",
+        "skillSetIndex": 0,
+        "skillSet": "1",
+        "gemIndex": 22,
+        "gemCount": 24
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Desecrate%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22gem_level%22%3A%7B%22min%22%3A1%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "type": "Desecrate",
+          "stats": [
+            {
+              "type": "and",
+              "filters": []
+            }
+          ],
+          "filters": {
+            "misc_filters": {
+              "filters": {
+                "gem_level": {
+                  "min": 1
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Desecrate",
+      "unmatched": []
+    },
+    {
+      "target": {
+        "kind": "gem",
+        "skillSetIndex": 0,
+        "skillSet": "1",
+        "gemIndex": 23,
+        "gemCount": 24
+      },
+      "url": "https://www.pathofexile.com/trade/search/Standard?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22securable%22%7D%2C%22type%22%3A%22Bone%20Offering%22%2C%22stats%22%3A%5B%7B%22type%22%3A%22and%22%2C%22filters%22%3A%5B%5D%7D%5D%2C%22filters%22%3A%7B%22misc_filters%22%3A%7B%22filters%22%3A%7B%22gem_level%22%3A%7B%22min%22%3A20%7D%7D%7D%7D%7D%2C%22sort%22%3A%7B%22price%22%3A%22asc%22%7D%7D",
+      "query": {
+        "query": {
+          "status": {
+            "option": "securable"
+          },
+          "type": "Bone Offering",
+          "stats": [
+            {
+              "type": "and",
+              "filters": []
+            }
+          ],
+          "filters": {
+            "misc_filters": {
+              "filters": {
+                "gem_level": {
+                  "min": 20
+                }
+              }
+            }
+          }
+        },
+        "sort": {
+          "price": "asc"
+        }
+      },
+      "itemName": "Bone Offering",
+      "unmatched": []
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "exile-workbench-extension",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://github.com/exile-workbench/exile-workbench-extension#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/exile-workbench/exile-workbench-extension.git"
+  },
+  "bugs": {
+    "url": "https://github.com/exile-workbench/exile-workbench-extension/issues"
+  },
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "packageManager": "pnpm@12.10.1",
+  "scripts": {
+    "build": "pnpm -C apps/browser-ext run build",
+    "test": "vitest run",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p packages/contracts/tsconfig.json && tsc --noEmit -p packages/game-data/tsconfig.json && tsc --noEmit -p apps/browser-ext/tsconfig.json && tsc --noEmit -p apps/browser-ext/src/tsconfig.json"
+  },
+  "devDependencies": {
+    "@exile-workbench/config": "workspace:*",
+    "@types/node": "catalog:",
+    "eslint": "catalog:",
+    "fast-check": "4.10.2",
+    "typescript": "7.0.2",
+    "vitest": "catalog:",
+    "wxt": "catalog:"
+  }
+}

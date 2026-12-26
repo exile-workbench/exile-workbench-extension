@@ -1,0 +1,5 @@
+# WXT's build output and its generated types (S32 R5).
+.output/
+.wxt/
+# The bundled game data the build writes before wxt build (S33 R20).
+public/data/

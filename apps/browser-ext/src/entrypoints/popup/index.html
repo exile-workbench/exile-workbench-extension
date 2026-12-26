@@ -1,0 +1,277 @@
+<!doctype html>
+<!-- The extension's popup (S32 R16, S33 R10): a static frame filled by main.ts; no inline script (R3). -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Exile Workbench</title>
+    <style>
+      :root {
+        --bg: #ffffff;
+        --text: #1b1d21;
+        --muted: #5b616b;
+        --line: #d9dce1;
+        --accent: #2f5fd0;
+        --accent-text: #ffffff;
+        --error: #b3261e;
+        --error-bg: #fdecea;
+        --track-off: #8a919b;
+        --card: #ffffff;
+        color-scheme: light dark;
+        accent-color: var(--accent);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #1b1d21;
+          --text: #e6e8eb;
+          --muted: #a3a9b2;
+          --line: #3a3e45;
+          --accent: #8fb0ff;
+          --accent-text: #10151f;
+          --error: #ffb4ab;
+          --error-bg: #3b1e1b;
+          --track-off: #5d636c;
+          --card: #262a31;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        width: 320px;
+        background: var(--bg);
+        color: var(--text);
+        font:
+          14px/1.4 system-ui,
+          sans-serif;
+      }
+      main {
+        display: grid;
+        gap: 12px;
+        padding: 16px;
+      }
+      h1 {
+        margin: 0;
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--muted);
+      }
+      #headline {
+        margin: 0;
+        font-size: 18px;
+        font-weight: 600;
+      }
+      #body {
+        display: grid;
+        gap: 12px;
+      }
+      p {
+        margin: 0;
+      }
+      .note {
+        color: var(--muted);
+      }
+      .request {
+        display: grid;
+        gap: 8px;
+        padding: 12px;
+        border-radius: 8px;
+        background: var(--card);
+        box-shadow: 0 2px 8px rgb(0 0 0 / 18%);
+      }
+      .facts {
+        display: grid;
+        grid-template-columns: max-content 1fr;
+        gap: 4px 16px;
+        margin: 0;
+        padding-top: 12px;
+        border-top: 1px solid var(--line);
+      }
+      .facts dt {
+        color: var(--muted);
+      }
+      .facts dd {
+        margin: 0;
+        overflow-wrap: anywhere;
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      button {
+        min-height: 28px;
+        padding: 4px 12px;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        background: transparent;
+        color: var(--text);
+        font: inherit;
+        cursor: pointer;
+      }
+      button.primary {
+        border-color: var(--accent);
+        background: var(--accent);
+        color: var(--accent-text);
+      }
+      button:disabled,
+      input:disabled,
+      select:disabled {
+        cursor: progress;
+        opacity: 0.6;
+      }
+      button:focus-visible,
+      input:focus-visible,
+      select:focus-visible,
+      a:focus-visible,
+      summary:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 2px;
+      }
+      .settings {
+        padding-top: 12px;
+        border-top: 1px solid var(--line);
+      }
+      .settings summary {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        min-height: 28px;
+        font-weight: 600;
+        cursor: pointer;
+        list-style: none;
+      }
+      .settings summary::-webkit-details-marker {
+        display: none;
+      }
+      .settings summary::before {
+        content: '';
+        border-top: 5px solid transparent;
+        border-bottom: 5px solid transparent;
+        border-left: 6px solid currentColor;
+        transition: transform 120ms;
+      }
+      .settings[open] summary::before {
+        transform: rotate(90deg);
+      }
+      .rows {
+        display: grid;
+        gap: 10px;
+        margin-top: 10px;
+      }
+      .setting {
+        display: grid;
+        gap: 4px;
+      }
+      .setting.toggle {
+        grid-template-columns: 1fr auto;
+        align-items: center;
+        gap: 12px;
+        min-height: 28px;
+      }
+      .setting.toggle label {
+        cursor: pointer;
+      }
+      select,
+      input[type='text'] {
+        width: 100%;
+        min-height: 30px;
+        padding: 4px 8px;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        background: var(--card);
+        color: var(--text);
+        font: inherit;
+      }
+      input[type='text'] {
+        padding-inline-start: 12px;
+      }
+      .typed {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 8px;
+      }
+      .leagues,
+      .league {
+        display: grid;
+        gap: 4px;
+      }
+      .leagues {
+        gap: 10px;
+      }
+      a {
+        justify-self: start;
+        color: var(--accent);
+      }
+      .bind-line {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        align-items: center;
+        gap: 12px;
+      }
+      .bind-value {
+        font-weight: 600;
+      }
+      .setting .refused {
+        grid-column: 1 / -1;
+      }
+      .hint {
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .hint.conflict {
+        color: var(--error);
+      }
+      .hint[hidden] {
+        display: none;
+      }
+      input[role='switch'] {
+        appearance: none;
+        flex: none;
+        position: relative;
+        width: 34px;
+        height: 20px;
+        margin: 0;
+        border-radius: 10px;
+        background: var(--track-off);
+        cursor: pointer;
+      }
+      input[role='switch']::before {
+        content: '';
+        position: absolute;
+        top: 2px;
+        left: 2px;
+        width: 16px;
+        height: 16px;
+        border-radius: 50%;
+        background: #ffffff;
+        transition: transform 120ms;
+      }
+      input[role='switch']:checked {
+        background: var(--accent);
+      }
+      input[role='switch']:checked::before {
+        transform: translateX(14px);
+      }
+      #error {
+        padding: 8px 10px;
+        border-radius: 6px;
+        background: var(--error-bg);
+        color: var(--error);
+      }
+      #error[hidden] {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <main id="app" aria-busy="true">
+      <h1>Exile Workbench</h1>
+      <p id="headline" role="status">Loading…</p>
+      <p id="error" role="alert" hidden></p>
+      <div id="body"></div>
+    </main>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
