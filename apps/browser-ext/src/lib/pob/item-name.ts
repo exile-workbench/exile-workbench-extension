@@ -1,4 +1,4 @@
-// S33 R9: the name a search answer shows for the clicked item or gem, as the old extension printed it (`pts: src/background.ts:118`): a gem by its trade type, an item by the name its query searches.
+// The name a search answer shows for the clicked item or gem: a gem by its trade type, an item by the name its query searches.
 import type { PobGem } from '@exile-workbench/contracts/browser-ext';
 import type { Settings } from '../settings/settings.ts';
 import { buildGemQuery } from './gem-query.ts';

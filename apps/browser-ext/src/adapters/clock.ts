@@ -1,4 +1,4 @@
-// The extension's clock adapter (Adapter): monotonic time read and timers set here only, so the page helpers take fakes in tests (S32 R15, R17).
+// The extension's clock adapter (Adapter): monotonic time and timers, so the page helpers take fakes in tests.
 
 export type Clock = {
   readonly now: () => number;

@@ -1,11 +1,11 @@
-// The user's extension settings (S32 data, R14, R16, S33 R2, R13): the one reader of `ew.settings` and `ew.ninjaFilter` in storage.sync, shared by the worker's hello answer, the pobb.in search, the poe.ninja modal's choices and the popup; S33 adds members, so the value is read as a loose record. Exports readSettings, autoExpandOf, writeSettings, readNinjaChoices, writeNinjaChoices.
+// The user's extension settings: the one reader of `ew.settings` and `ew.ninjaFilter` in storage.sync, shared by the worker's hello answer, the pobb.in search, the poe.ninja modal's choices and the popup.
 import type { StoredNinjaChoices } from '@exile-workbench/contracts/browser-ext';
 import { browser } from 'wxt/browser';
 
 const SETTINGS_KEY = 'ew.settings';
 const NINJA_CHOICES_KEY = 'ew.ninjaFilter';
 
-/** `ew.settings` as stored: a record whose members other specs add; absent or not a record reads `{}`. */
+/** `ew.settings` as stored: parsed by its readers; absent or not a record reads `{}`. */
 type Settings = Readonly<Record<string, unknown>>;
 
 const isRecord = (value: unknown): value is Settings =>
@@ -16,10 +16,6 @@ export const readSettings = async (): Promise<Settings> => {
   const stored: unknown = (await browser.storage.sync.get(SETTINGS_KEY))[SETTINGS_KEY];
   return isRecord(stored) ? stored : {};
 };
-
-/** The trade helper's switch: on unless stored as false (`pts: src/lib/settings.ts:100-104`). */
-export const autoExpandOf = (settings: Settings): boolean =>
-  settings['autoExpandFilters'] !== false;
 
 /** Merges `change` onto a fresh read, so another window's write between open and click is kept. */
 export const writeSettings = async (change: Settings): Promise<void> => {

@@ -1,4 +1,4 @@
-// S33 R4, D-S33-6 (Factory: createFallbackDb indexes the list once): the fallback pass for a line the stats table misses: GGG's recorded filter texts as templates, with sign and plural folding tiers, and the line's value aligned to the template's '#' (pts: src/lib/stat-match.ts, src/lib/search.ts:68-128, written new).
+// The fallback pass for a line the stats table misses: GGG's recorded filter texts as templates, with sign and plural folding tiers, and the line's value aligned to the template's '#'.
 import { escapeRegex, optionalPlurals, resolveRanges } from './db.ts';
 import type { FallbackStat, FallbackStats } from '../game-data/tables.ts';
 

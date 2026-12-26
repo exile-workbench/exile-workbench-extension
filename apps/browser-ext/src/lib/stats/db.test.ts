@@ -1,4 +1,4 @@
-// @layer module. S33 R4: the stats-table pass: PoB's range resolution and plural folding on inline text, then matchDb over the real stats table and jewel pools built from vendor/ and the tracked recorded sources (skipped, by name, where a vendor/ submodule is not filled; a missing or changed source fails).
+// @layer module. The stats-table pass: PoB's range resolution and plural folding on inline text, then matchDb over the real stats table and jewel pools built from vendor/ and the tracked recorded sources (skipped, by name, where a vendor/ submodule is not filled; a missing or changed source fails).
 import { parseJsonText } from '@exile-workbench/contracts';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { buildGameDataInMemory, vendorFilled } from '../../../test/game-data.ts';

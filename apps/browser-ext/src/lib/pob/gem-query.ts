@@ -1,4 +1,4 @@
-// S33 R4: a gem's trade query, its trade type with level and quality minimums per the settings (`pts: src/lib/query-build.ts:134-154`, `gem-search.ts:13-15`, written new).
+// A gem's trade query, its trade type with level and quality minimums per the settings.
 import type { PobGem } from '@exile-workbench/contracts/browser-ext';
 import type { Settings } from '../settings/settings.ts';
 import { type FilterGroup, filtersBlock, type TradeQuery, tradeFilters } from './query.ts';

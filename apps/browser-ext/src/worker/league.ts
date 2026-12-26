@@ -1,4 +1,4 @@
-// S33 R8, R14: the PoE1 league the worker's page handlers use: the daemon's `/status` at the stored pairing's origin, and for the poe.ninja page the last leagues the popup kept when the daemon names none. Exports createLeagues.
+// The PoE1 league the worker's page handlers use: the daemon's `/status` at the stored pairing's origin, and for the poe.ninja page the last leagues the popup kept when the daemon names none.
 import type { Game } from '@exile-workbench/contracts';
 import type { StoredLeagues, StoredPairing } from '@exile-workbench/contracts/browser-ext';
 import type { DaemonClient } from './daemon-client.ts';
@@ -13,7 +13,7 @@ export type LeagueDeps = {
 
 export type Leagues = {
   /**
-   * `config.poe1League` (PoE1, the default) or `config.poe2League` (S33 R12) of a daemon that answered (`''` when
+   * `config.poe1League` (PoE1, the default) or `config.poe2League` of a daemon that answered (`''` when
    * unset); null when unpaired or the daemon did not answer. Rejects only when storage is unreadable: the caller
    * answers its own toast.
    */

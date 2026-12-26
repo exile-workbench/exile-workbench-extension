@@ -1,4 +1,4 @@
-// @layer unit. S32 R9, R14, R15, AC8 (the hello answer part): the trade content script sends only hello with its page, takes autoExpandFilters from the worker's answer alone and never reads browser.storage, on WXT's in-memory browser.
+// @layer unit. The trade content script sends only hello with its page, takes autoExpandFilters from the worker's answer alone and never reads browser.storage, on WXT's in-memory browser.
 import type { ExtMessage } from '@exile-workbench/contracts/browser-ext';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { browser } from 'wxt/browser';

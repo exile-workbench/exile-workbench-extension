@@ -1,4 +1,4 @@
-// S33 R1, R6, R9: the pobb.in page's one toast: the worker's answer to a search as text (PoB colour codes stripped, at most six unmatched lines and `+N more`), always set through textContent (`pts: src/content.ts:7-17`, `:114-124`, written new).
+// The pobb.in page's one toast: the worker's answer to a search as text (PoB colour codes stripped, at most six unmatched lines and `+N more`), always set through textContent.
 import { SearchAnswerSchema, type SearchAnswer } from '@exile-workbench/contracts/browser-ext';
 import type { Clock } from '../../adapters/clock.ts';
 import { stripColourCodes } from '../../lib/pob/colour-code.ts';

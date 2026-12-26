@@ -1,4 +1,4 @@
-// S33 R3: a pobb.in `/raw` answer (a PoB code: base64url over zlib over UTF-8 XML) into its XML text, through the platform's DecompressionStream, capped against a decompression bomb, never throwing.
+// A pobb.in `/raw` answer (a PoB code: base64url over zlib over UTF-8 XML) into its XML text, through the platform's DecompressionStream, capped against a decompression bomb, never throwing.
 import type { Result } from '@exile-workbench/contracts';
 
 /** The most inflated bytes a build may take: 4 MiB, ~6 times the largest of the four recorded builds (674 KB). */

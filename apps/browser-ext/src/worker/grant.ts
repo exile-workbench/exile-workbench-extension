@@ -1,13 +1,13 @@
-// S33 R6, R7: the click grant before a trade tab opens; the bank's answer decides whether one inactive tab opens right after the pobb.in tab, and every failure is a toast that never says "budget".
+// The click grant before a trade tab opens; the bank's answer decides whether one inactive tab opens right after the pobb.in tab, and every failure is a toast that never says "budget".
 import type { BankGrantAnswer, BankGrantRequest } from '@exile-workbench/contracts';
 import type { StoredPairing } from '@exile-workbench/contracts/browser-ext';
 import { TRADE_SITE_ORIGIN } from './family.ts';
 import { atPage } from './page-source.ts';
 
-/** R6, D-S33-5: the bank answers a click within 30000 ms of its admission (S2 I4), plus the hop. */
+/** The bank answers a click within 30000 ms of its admission, plus the hop. */
 export const GRANT_TIMEOUT_MS = 35_000;
 
-/** The one body a click sends (R6). */
+/** The one body a click sends. */
 const CLICK_GRANT = {
   family: 'search',
   origin: 'browser-ext',
@@ -15,9 +15,9 @@ const CLICK_GRANT = {
 } as const satisfies BankGrantRequest;
 
 /**
- * What the daemon client's `grant` call (Task 14: `POST <pairing.origin>/bank/grant` with the pairing's token) reports:
+ * What the daemon client's `grant` call (`POST <pairing.origin>/bank/grant` with the pairing's token) reports:
  * `answer` a 200 whose body `BankGrantAnswerSchema` accepted; `down` a network error before any HTTP answer;
- * `refused` any other HTTP answer (a 401 among them, which also removes the pairing, S32 R8) or a 200 the schema
+ * `refused` any other HTTP answer (a 401 among them, which also removes the pairing) or a 200 the schema
  * refused; `timeout` the signal aborted.
  */
 export type GrantOutcome =
@@ -53,7 +53,7 @@ export type GrantDeps = {
   readonly deadline: (ms: number) => AbortSignal;
 };
 
-/** The tab opened, counted by the bank or not (D5), `null` with no program paired, or the toast of why nothing opened. */
+/** The tab opened, counted by the bank or not, `null` with no program paired, or the toast of why nothing opened. */
 export type GrantResult =
   | { readonly kind: 'opened'; readonly counted: boolean | null }
   | { readonly kind: 'failed'; readonly toast: string };
@@ -76,7 +76,7 @@ const NO_BANK = { kind: 'opened', counted: null } as const;
 /** The URL to open and the tab it opens after. */
 type Opening = { readonly url: string; readonly senderTab: SenderTab };
 
-/** R6: N is `waitMs` rounded up to whole seconds; 0 is the daemon stopping (S2 R21). */
+/** N is `waitMs` rounded up to whole seconds; 0 is the daemon stopping. */
 const refusedToast = (waitMs: number): string =>
   waitMs === 0
     ? GRANT_TOAST.stopping
@@ -119,9 +119,9 @@ const openTab = async (
 };
 
 /**
- * R6, R7: asks the bank for one click search, then opens `url` in one inactive tab right after `senderTab` on a
- * grant; unpaired it opens with no bank to count it (uncounted when the program refused the token), a daemon that refused the connection opens it uncounted (D5); every other answer, or no answer
- * within `GRANT_TIMEOUT_MS`, opens nothing.
+ * Asks the bank for one click search, then opens `url` in one inactive tab right after `senderTab` on a grant. Unpaired
+ * it opens with no bank to count it (uncounted when the program refused the token), and a daemon that refused the
+ * connection opens it uncounted; every other answer, or no answer within `GRANT_TIMEOUT_MS`, opens nothing.
  */
 export const grantAndOpen = async (
   url: string,

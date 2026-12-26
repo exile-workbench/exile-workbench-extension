@@ -1,4 +1,4 @@
-// The PoE2 data supplement (S6 R14, amended 13.12.2026): puts our generated EE2-shaped rows under EE2's own items.ndjson and stats.ndjson. An EE2 row, trade id or matcher always wins, so an upstream update retires ours. Exports mergeItems, mergeStats, rowText, jsonOf, readEe2Tables, readSupplement, withSupplement, SUPPLEMENT_FILES.
+// The PoE2 data supplement: puts our generated EE2-shaped rows under EE2's own items.ndjson and stats.ndjson. An EE2 row, trade id or matcher always wins, so an upstream update retires ours.
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseJson, parseJsonText } from '@exile-workbench/contracts';

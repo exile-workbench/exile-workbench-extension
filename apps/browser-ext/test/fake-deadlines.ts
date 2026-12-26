@@ -1,4 +1,4 @@
-// Test helper: a deadline clock moved by hand for the worker's daemon client and grant tests (no real timer). Exports fakeDeadlines.
+// Test helper: a deadline clock moved by hand for the worker's daemon client and grant tests (no real timer).
 
 /**
  * A deadline port whose signals abort (with a `TimeoutError`, as `AbortSignal.timeout`) once `advance` reaches their

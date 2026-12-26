@@ -1,4 +1,4 @@
-// @layer unit. S33 R14, R18, AC13: the worker's poe.ninja side with a recording fetch: the dense read to the paired daemon with the token and the daemon's league, nothing to poe.ninja, every daemon failure a reason, the sender rule, and a regex build that writes the remembered choices.
+// @layer unit. The worker's poe.ninja side with a recording fetch: the dense read to the paired daemon with the token and the daemon's league, nothing to poe.ninja, every daemon failure a reason, the sender rule, and a regex build that writes the remembered choices.
 import { readFixture } from '@exile-workbench/config/testing';
 import type { StoredNinjaChoices } from '@exile-workbench/contracts/browser-ext';
 import { beforeEach, describe, expect, it } from 'vitest';
@@ -141,7 +141,7 @@ describe('ninja prices', () => {
     expect([...unpaired.calls, ...noLeague.calls]).toEqual([]);
   });
 
-  it('a 401 on the dense read removes the stored pairing (S32 R8) and answers unpaired', async () => {
+  it('a 401 on the dense read removes the stored pairing and answers unpaired', async () => {
     const { prices } = worker({ status: 401, body: '' });
 
     expect(await prices.prices(CURRENCY)).toEqual({ kind: 'unavailable', reason: 'unpaired' });

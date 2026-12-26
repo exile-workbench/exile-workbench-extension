@@ -1,4 +1,4 @@
-// S32 R9, R14, S33 R1, R18: the worker's handler of content-script messages; each is parsed strictly and checked against its sender's page before any answer: a hello gets the settings its page needs (never the pairing), a search reaches the pobb.in handler only from a pobb.in tab, the poe.ninja kinds reach their handlers only from a poe.ninja PoE1 economy tab.
+// The worker's handler of content-script messages; each is parsed strictly and checked against its sender's page before any answer: a hello gets the settings its page needs (never the pairing), a search reaches the pobb.in handler only from a pobb.in tab, the poe.ninja kinds reach their handlers only from a poe.ninja PoE1 economy tab.
 import { ExtMessageSchema } from '@exile-workbench/contracts/browser-ext';
 import type {
   ExtMessage,
@@ -53,22 +53,22 @@ type HelloPage = Extract<ExtMessage, { kind: 'hello' }>['page'];
 type Page = HelloPage | 'ninja';
 
 // The page each message may come from: the tab origin (compared whole) and path prefix of its content script's
-// matches (S32 R2, S33 R19).
+// matches.
 const FROM_PAGE = {
   trade: (url) => atPage(url, TRADE_SITE_ORIGIN, ['/trade/']),
   trade2: (url) => atPage(url, TRADE_SITE_ORIGIN, ['/trade2/']),
   pobbin: (url) => atPage(url, 'https://pobb.in', ['/']),
   ninja: fromNinjaPage,
 } as const satisfies Readonly<Record<Page, (url: string | undefined) => boolean>>;
-// S33 R18: the one page each non-hello kind is heard from.
+// The one page each non-hello kind is heard from.
 const KIND_PAGE = {
   search: 'pobbin',
   'ninja-prices': 'ninja',
   'ninja-filter': 'ninja',
 } as const satisfies Readonly<Record<Exclude<ExtMessage['kind'], 'hello'>, Page>>;
 
-// S32 R9: the trade pages get the one switch; the pobb.in page also whether a program is paired and its click binding (canonical and free of a
-// conflict: resolveSettings replaces any other with the default).
+// The trade pages get the one switch; the pobb.in page also whether a program is paired and its click binding
+// (canonical and free of a conflict: resolveSettings replaces any other with the default).
 const readHelloAnswer = async (page: HelloPage): Promise<HelloAnswer> => {
   const settings = resolveSettings(await readSettings());
   return page === 'pobbin'

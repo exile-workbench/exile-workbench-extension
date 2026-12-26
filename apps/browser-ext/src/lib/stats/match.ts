@@ -1,4 +1,4 @@
-// S33 R4: matchMods, an item's mod lines to trade stat filters: the stats table first with multi-line joining, then the fallback list, the rest unmatched; the group each line prefers and value.min from the item's own roll (pts: src/lib/search.ts:282-326, written new).
+// matchMods, an item's mod lines to trade stat filters: the stats table first with multi-line joining, then the fallback list, the rest unmatched; the group each line prefers and value.min from the item's own roll.
 import type { JewelFamily } from '../game-data/tables.ts';
 import { matchDb, mergedFirstId, sameWordingIds, type DbHit, type ItemCategory } from './db.ts';
 import { fallbackValue, fixedStatId, matchFallback, sameTextIds } from './fallback.ts';
@@ -71,12 +71,11 @@ const contextOf = (lines: readonly ModLine[], options: MatchOptions): Context =>
 /**
  * A fixed "Socketed Gems are Supported by Level # <gem>" line the table knows only as GGG's `indexable_support_*` id
  * searches the recorded list's first `stat_*` id of the same group and the same wording. The indexable ids are the
- * "(Random Support Gem)" roll of Forbidden Shako and the like: the old extension found live that
- * `indexable_support_24` returns 3 listings, all Shako rolls, while `stat_749770518` returns 356 for the same
- * Inspiration line on Bitterdream (pts: src/lib/stat-db.ts:38-49, test/stat-db.test.ts:163). The table keeps the
- * indexable id where the list has no `stat_*` twin. On the uniques whose support line IS that random roll it goes the
- * other way: where the table merges a fixed id and an indexable one under one wording (stats.ndjson:8124, :8165, the
- * fixed one first), the line searches the indexable id.
+ * "(Random Support Gem)" roll of Forbidden Shako and the like: on the live site `indexable_support_24` returned 3
+ * listings, all Shako rolls, while `stat_749770518` returned 356 for the same Inspiration line on Bitterdream. The
+ * table keeps the indexable id where the list has no `stat_*` twin. On the uniques whose support line IS that random
+ * roll it goes the other way: where the table merges a fixed id and an indexable one under one wording
+ * (stats.ndjson:8124, :8165, the fixed one first), the line searches the indexable id.
  */
 const fixedSupportId = (id: string, line: string, ctx: SectionContext): string => {
   const dot = id.indexOf('.');
@@ -139,7 +138,7 @@ const fallbackFilter = (text: string, ctx: SectionContext): StatFilter | null =>
   return value === undefined ? { id, line: text } : { id, min: value, line: text };
 };
 
-// One section: the table's hits first, then the fallback's, as the old query listed them.
+// One section: the table's hits first, then the fallback's: the golden files pin this order.
 const matchSection = (texts: readonly string[], ctx: SectionContext, out: Out): void => {
   const missed: string[] = [];
   for (let i = 0; i < texts.length;) {

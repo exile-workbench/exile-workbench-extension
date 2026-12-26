@@ -1,4 +1,4 @@
-// S33 R15, R16: a poe.ninja tab's selection -> stash-search patterns, the one pipeline the page and the tests call. Exact anchored names when they fit the field, else the cheapest-term cover; parts split at the field length, each against the full avoid set (`pts: src/lib/ninja-filter.ts`, `src/lib/stash-regex.ts`, written new).
+// A poe.ninja tab's selection -> stash-search patterns, the one pipeline the page and the tests call. Exact anchored names when they fit the field, else the cheapest-term cover; parts split at the field length, each against the full avoid set.
 import type { ItemDb, NoiseCorpus } from '../game-data/tables.ts';
 import { collectCandidates, coverNames, type Candidates, type Needle } from './cover.ts';
 import { FIELD_LENGTH, gameSearchMatches, UNIVERSAL_LINES } from './game-search.ts';

@@ -1,4 +1,4 @@
-// @layer module. S33 R12, AC11: the PoE2 search pipeline (decode, PoB2 XML, resolve, the PoE1 reader and matcher over PoE2's cut text and EE2's tables, the trade2 query and URL) over the recorded PoE2 pobb.in build, pinned to the hand-reviewed golden (test/fixtures/golden/poe2/REVIEW.md); PoB2's text rules and PoE2's matcher rules by hand-made lines. The golden block skips, by name, where a vendor/ submodule is not filled; a missing or changed tracked recorded source fails.
+// @layer module. The PoE2 search pipeline (decode, PoB2 XML, resolve, the PoE1 reader and matcher over PoE2's cut text and EE2's tables, the trade2 query and URL) over the recorded PoE2 pobb.in build, pinned to the hand-reviewed golden (test/fixtures/golden/poe2/REVIEW.md); PoB2's text rules and PoE2's matcher rules by hand-made lines. The golden block skips, by name, where a vendor/ submodule is not filled; a missing or changed tracked recorded source fails.
 import { readFixture } from '@exile-workbench/config/testing';
 import { parseJsonText } from '@exile-workbench/contracts';
 import type { PobBuild } from '@exile-workbench/contracts/browser-ext';
@@ -190,7 +190,7 @@ describe.runIf(vendored)('PoE2 search', () => {
     });
   });
 
-  // Review T5: mod text, base and slot, and the trade id, each id read by hand off the named line of
+  // Mod text, base and slot, and the trade id, each id read by hand off the named line of
   // vendor/ee2/renderer/public/data/en/stats.ndjson (`implicit.` where the line is the item's implicit).
   it.each([
     ['Ashen Staff', 'Weapon 1', '50% increased Fire Damage', 'explicit.stat_3962278098'], // :373
@@ -296,7 +296,7 @@ describe('PoB2 item text', () => {
     ]);
   });
 
-  // Review T4: PoB2 keeps a unique's flavour in Data/FlavourText.lua, keyed by the unique's name; a pasted item's
+  // PoB2 keeps a unique's flavour in Data/FlavourText.lua, keyed by the unique's name; a pasted item's
   // flavour lands among its explicit lines (Classes/Item.lua BuildRaw writes explicitModLines with no marker).
   it("drops a unique's own flavour lines, as PoB2's flavour table names them, and keeps every other line", () => {
     const text = [

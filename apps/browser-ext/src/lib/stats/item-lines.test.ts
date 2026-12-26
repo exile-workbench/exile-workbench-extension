@@ -1,4 +1,4 @@
-// @layer unit. S33 R4: parseItemText reads PoB's item text into its header, mod lines with tags and roll fractions, and the item flags; inline cases per rule, then every item of the four copied builds.
+// @layer unit. parseItemText reads PoB's item text into its header, mod lines with tags and roll fractions, and the item flags; inline cases per rule, then every item of the four copied builds.
 import { readFixture } from '@exile-workbench/config/testing';
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';

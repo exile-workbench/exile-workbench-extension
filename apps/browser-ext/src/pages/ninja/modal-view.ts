@@ -1,4 +1,4 @@
-// S33 R13: the poe.ninja modal's DOM pieces: one element builder that sets text through textContent only (never innerHTML), the price and unit formatting, and the shadow root's style sheet (light and dark, scoped so the site's CSS and ours never meet).
+// The poe.ninja modal's DOM pieces: one element builder that sets text through textContent only (never innerHTML), the price and unit formatting, and the shadow root's style sheet (light and dark, scoped so the site's CSS and ours never meet).
 import type {
   NinjaFilterAnswer,
   NinjaPricesAnswer,

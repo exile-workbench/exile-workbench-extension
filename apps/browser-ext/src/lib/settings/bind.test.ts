@@ -1,4 +1,4 @@
-// @layer unit. S33 R1, R2, AC2 (the model part): the click binding's canonical string, its conflicts and the trusted-event match, every button and modifier combination.
+// @layer unit. The click binding's canonical string, its conflicts and the trusted-event match, every button and modifier combination.
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
 import {

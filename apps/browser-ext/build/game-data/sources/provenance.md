@@ -11,7 +11,7 @@ until 26.12.2026 the build read three files recorded from poewiki.net (CC BY-NC)
 | File                  | Holds                                                                                            |
 | --------------------- | ------------------------------------------------------------------------------------------------ |
 | `game-items.json`     | each PoE1 base item: its class, its own text, the lines a search term must avoid                 |
-| `stats-fallback.json` | the trade site's stat list, for a mod line APT's stat table misses (D-S33-6)                     |
+| `stats-fallback.json` | the trade site's stat list, for a mod line APT's stat table misses                               |
 | `noise-extra.json`    | 609 names of the trade site's item list no other source has, which a stash search must not match |
 
 ## `game-items.json`
@@ -40,13 +40,12 @@ old unique jewels and maps).
 ## `stats-fallback.json`
 
 The answer of `https://www.pathofexile.com/api/trade/data/stats`, the public list of searchable stats of GGG's trade
-site, as recorded on 08.08.2026. A byte copy of the old extension's `test/fixtures/stats.json`.
+site, as recorded on 08.08.2026.
 
 ## `noise-extra.json`
 
 Derived on 10.12.2026 from the trade site's public item list (`api/trade/data/items`, recorded on 08.08.2026 by the old
-extension): 309 captured beasts, 128 map and 15 chart names, 7 items, 145 map area ids. It is what the old extension's
-word list held and this build did not make, de-duplicated, in UTF-16 order, one JSON string per line. The 145 bare numbers
+extension): 309 captured beasts, 128 map and 15 chart names, 7 items, 145 map area ids. Only what no other source of the build holds, de-duplicated, in UTF-16 order, one JSON string per line. The 145 bare numbers
 stay in: 131 of their 2-12 character pieces (`10021`, `0021`) are in no universal line, so the universal `level: N` lines
 do not cover them. `makeGameData` merges it into `noise-corpus.json` (lower-cased, trimmed, de-duplicated).
 

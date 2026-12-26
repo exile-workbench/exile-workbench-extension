@@ -1,4 +1,4 @@
-// S33 R4: the parsed item text, the stat matcher's options and its answer; the query builder reads them.
+// The parsed item text, the stat matcher's options and its answer; the query builder reads them.
 import type { StoredSettings } from '@exile-workbench/contracts/browser-ext';
 import type { StatsDb } from './db.ts';
 import type { FallbackDb } from './fallback.ts';
@@ -42,7 +42,7 @@ export type MatchItem = {
   /** The base, a magic item's resolved one included. */
   readonly baseType: string | null;
   readonly name: string | null;
-  /** PoE2 (S33 R12): the base's item class from the PoE2 base table; absent on PoE1 and for an unknown base. */
+  /** PoE2: the base's item class from the PoE2 base table; absent on PoE1 and for an unknown base. */
   readonly itemClass?: string | undefined;
   /** PoE2: a unique or relic (EE2's rarity fallback of a class-gated entry). */
   readonly unique?: boolean;

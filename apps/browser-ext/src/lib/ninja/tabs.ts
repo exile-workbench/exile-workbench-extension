@@ -1,21 +1,21 @@
-// S33 R13, R14: the poe.ninja PoE1 economy tabs as the recorded page lists them (test/fixtures/ninja/PROVENANCE.md, 10.12.2026), each with its category rule: the daemon's dense block type that prices it and the bundled item-db classes that name it; the economy path and the site's league slug rule.
+// The poe.ninja PoE1 economy tabs as the recorded page lists them (test/fixtures/ninja/PROVENANCE.md, 10.12.2026), each with its category rule: the daemon's dense block type that prices it and the bundled item-db classes that name it; the economy path and the site's league slug rule.
 
 /** A tab's category rule; a tab with neither member has no rule, and its button is disabled. */
 type TabRule = {
   readonly label: string;
-  /** The `type` of the daemon's dense block (`pts: src/lib/ninja.ts:77-122`); absent: the pass never prices it. */
+  /** The `type` of the daemon's dense block; absent: the pass never prices it. */
   readonly dense?: string;
   /** Item-db classes whose every item belongs to this tab alone: the names of an unpriced tab. */
   readonly classes?: readonly string[];
 };
 
 /**
- * The 43 tabs of the recorded sidebar in its order. `dense` is the old extension's overview `type` for the 39 tabs it
- * knew, and for Corpses and Threads, new on the site, the type the live pass holds (13.12.2026, dense-coverage.md).
- * Viscera have no rule: one name is worth 20 or 168156 chaos by its modifier, most modifiers sit on several names, and
- * a paste cannot ask for a name and a modifier together. Scrying orbs have none: the pass names the map an orb shows ("Desert Spring"), and no copied orb's text is recorded
- * yet to prove the item prints it. `classes` only where one item-db class is the tab exactly
- * (`build/game-data/sources/game-items.json`: `DivinationCard` 470, `ItemisedCorpse` 114).
+ * The 43 tabs of the recorded sidebar in its order. `dense` is the type the live pass held for each tab on 13.12.2026
+ * (dense-coverage.md). Viscera have no rule: one name is worth 20 or 168156 chaos by its modifier, most modifiers sit
+ * on several names, and a paste cannot ask for a name and a modifier together. Scrying orbs have none: the pass names
+ * the map an orb shows ("Desert Spring"), and no copied orb's text is recorded yet to prove the item prints it.
+ * `classes` only where one item-db class is the tab exactly (`build/game-data/sources/game-items.json`:
+ * `DivinationCard` 470, `ItemisedCorpse` 114).
  */
 export const NINJA_TABS = {
   currency: { label: 'Currency', dense: 'Currency' },

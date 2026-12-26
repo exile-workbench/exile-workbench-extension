@@ -1,9 +1,12 @@
-// S32 R11-R13: the bank tap, the worker's webRequest handlers over the trade-API answers the user's own pages got; it reads only the url, the status and the pacing headers, and reports them through the daemon client.
+// The bank tap, the worker's webRequest handlers over the trade-API answers the user's own pages got; it reads only the url, the status and the pacing headers, and reports them through the daemon client.
 import type { Browser } from 'wxt/browser';
 import type { DaemonClient } from './daemon-client.ts';
 import { familyOf, pacingHeaders, shouldObserve } from './family.ts';
 
-/** The event filter of both listeners, the three `api` host permissions of S32 R2; the one place naming the GGG API (CR25). */
+/**
+ * The event filter of both listeners, the three `api` host permissions of the manifest; the one place naming the GGG
+ * API. Chrome grants a host permission for the whole host whatever its path, so only this filter keeps other pages out.
+ */
 export const TRADE_API_URLS = [
   'https://www.pathofexile.com/api/trade/*',
   'https://www.pathofexile.com/api/trade2/*',
@@ -27,7 +30,7 @@ type TradeAnswer = Pick<
 
 /**
  * `onHeadersReceived`: one observe per kept answer, to the stored pairing only (unpaired, the client sends nothing).
- * Never rejects; the listener does not await it, so the page's request never waits on the daemon (R12).
+ * Never rejects; the listener does not await it, so the page's request never waits on the daemon.
  */
 export const onTradeHeaders = async (
   details: TradeAnswer,

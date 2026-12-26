@@ -1,4 +1,4 @@
-// The test side's disk for the game-data step (S33 Task 3, R20): repoRoot, onDisk, readRepoBytes and buildGameDataInMemory, so tests build the real tables through makeGameData (vendor/ and the tracked recorded sources), never through a second loader.
+// The test side's disk for the game-data step: repoRoot, onDisk, readRepoBytes and buildGameDataInMemory, so tests build the real tables through makeGameData (vendor/ and the tracked recorded sources), never through a second loader.
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { appendFile, cp, mkdtemp, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';

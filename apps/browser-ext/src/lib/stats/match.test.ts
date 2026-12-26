@@ -1,4 +1,4 @@
-// @layer unit. S33 R4: matchMods over small inline tables (each matching rule, value.min from PoB's roll); the real tables are matched in db.test.ts.
+// @layer unit. matchMods over small inline tables (each matching rule, value.min from PoB's roll); the real tables are matched in db.test.ts.
 import { describe, expect, it } from 'vitest';
 import type { FallbackStats, JewelPools, StatsTable } from '../game-data/tables.ts';
 import { POE2_STAT_RULES } from '../pob/poe2.ts';

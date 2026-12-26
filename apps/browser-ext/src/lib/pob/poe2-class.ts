@@ -1,4 +1,4 @@
-// S33 R12 (review T1): Exiled Exchange 2's decision for a class-gated stat entry, reproduced: its item class sets (vendor/ee2/renderer/src/parser/meta.ts:69-117) and `_resolveTranslation`'s `select` strategy (parser/stat-translations.ts:400-432, testItemCategory :~560). Exports pickPoe2Ids.
+// Exiled Exchange 2's decision for a class-gated stat entry, reproduced: its item class sets (vendor/ee2/renderer/src/parser/meta.ts:69-117) and `_resolveTranslation`'s `select` strategy (parser/stat-translations.ts:400-432, testItemCategory :~560).
 import type { StatEntry, StatIds } from '../game-data/tables.ts';
 import type { DbQuery } from '../stats/db.ts';
 

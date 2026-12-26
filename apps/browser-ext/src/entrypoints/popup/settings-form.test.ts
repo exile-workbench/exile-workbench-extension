@@ -1,4 +1,4 @@
-// @layer unit. S33 R10, R2, AC9 (the write part), AC2 (the popup part): the popup's settings form over WXT's in-memory storage, written through popup-view's saveSetting as main.ts wires it.
+// @layer unit. The popup's settings form over WXT's in-memory storage, written through popup-view's saveSetting as main.ts wires it.
 // @vitest-environment happy-dom
 import { STORED_SETTINGS } from '@exile-workbench/contracts/browser-ext';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';

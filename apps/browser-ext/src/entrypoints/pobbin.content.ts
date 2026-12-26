@@ -1,4 +1,4 @@
-// The pobb.in content script (S33 R1, R9): wires the page's start (pages/pobbin/pobbin-page.ts) to the worker's messages, the document and the clock; an orphaned script (the extension updated under the page) answers `updated`.
+// The pobb.in content script: wires the page's start (pages/pobbin/pobbin-page.ts) to the worker's messages, the document and the clock; an orphaned script (the extension updated under the page) answers `updated`.
 import { browser } from 'wxt/browser';
 import { defineContentScript } from 'wxt/utils/define-content-script';
 import { createClock } from '../adapters/clock.ts';

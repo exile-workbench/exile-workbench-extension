@@ -1,4 +1,4 @@
-// @layer unit. S33 R6, R7, AC6: the click grant over a fake daemon client, a recording tabs.create and a hand-driven deadline clock.
+// @layer unit. The click grant over a fake daemon client, a recording tabs.create and a hand-driven deadline clock.
 import type { BankGrantRequest } from '@exile-workbench/contracts';
 import { describe, expect, it } from 'vitest';
 import { TRADE_SITE_ORIGIN } from './family.ts';
@@ -68,7 +68,7 @@ describe('grant', () => {
       hangTabs: hang.tabs,
       bound: hang.clock.requested,
     }).toEqual({
-      // Unpaired: no grant at all; down: the grant reached no daemon. Both open the tab, the second one uncounted (D5).
+      // Unpaired: no grant at all; down: the grant reached no daemon. Both open the tab, the second one uncounted.
       unpaired: { result: { kind: 'opened', counted: null }, grants: [], tabs: [opened] },
       down: {
         result: { kind: 'opened', counted: false },

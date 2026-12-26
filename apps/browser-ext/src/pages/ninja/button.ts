@@ -1,4 +1,4 @@
-// S33 R13, AC12: the poe.ninja economy page's one "Create Filter" button, kept exactly one across the site's client-side navigation by a mutation observer (no polling) that disconnects while the page is hidden; a trusted click opens the modal, a tab with no category rule shows the button disabled with its reason.
+// The poe.ninja economy page's one "Create Filter" button, kept exactly one across the site's client-side navigation by a mutation observer (no polling) that disconnects while the page is hidden; a trusted click opens the modal, a tab with no category rule shows the button disabled with its reason.
 import type { ExtMessage } from '@exile-workbench/contracts/browser-ext';
 import type { Clock } from '../../adapters/clock.ts';
 import { UNAVAILABLE_TEXT } from '../../lib/ninja/prices.ts';
@@ -126,7 +126,7 @@ class NinjaPage {
       return;
     }
     button.addEventListener('click', (event) => {
-      // A page script's synthetic click never opens it (S33 D-S33-4's rule, on this page too).
+      // A page script's synthetic click never opens it.
       if (!event.isTrusted || this.#modal !== null) {
         return;
       }

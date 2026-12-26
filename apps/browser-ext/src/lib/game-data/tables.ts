@@ -1,4 +1,4 @@
-// The bundled game-data tables' shapes (S33 R20): written by build/game-data (makeGameData) into data/, read by the extension's matcher and stash regex. Types only; the one definition both sides import.
+// The bundled game-data tables' shapes: written by build/game-data (makeGameData) into data/, read by the extension's matcher and stash regex. Types only; the one definition both sides import.
 
 /** One wording of a stat: `str` may hold several lines joined by `\n`; `neg` = "reduced" wording, `val` = the implied value. */
 export type StatMatcher = { readonly str: string; readonly neg?: 1; readonly val?: number };
@@ -27,7 +27,7 @@ export type FallbackStats = {
 export type BaseTypes = {
   readonly flask: readonly string[];
   readonly other: readonly string[];
-  /** PoE2 only (S33 R12): base name -> its item class (EE2's `craftable.category`, e.g. "Focus", "Two Hand Sword"). */
+  /** PoE2 only: base name -> its item class (EE2's `craftable.category`, e.g. "Focus", "Two Hand Sword"). */
   readonly classes?: Readonly<Record<string, string>>;
   /** PoE2 only: unique name -> its flavour lines (PoB2's Data/FlavourText.lua), dropped from its item text. */
   readonly flavour?: Readonly<Record<string, readonly string[]>>;

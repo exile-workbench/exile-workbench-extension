@@ -1,4 +1,4 @@
-// @layer unit. S32 R8 (Unpair), R16, AC7 (the popup part), AC17: the popup's view-model over WXT's in-memory storage and the real daemon client on a fake fetch.
+// @layer unit. The popup's view-model over WXT's in-memory storage and the real daemon client on a fake fetch.
 import type { Status } from '@exile-workbench/contracts';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { browser } from 'wxt/browser';
@@ -18,7 +18,6 @@ import {
   loadPopup,
   pickLeague,
   reject,
-  setAutoExpand,
   unpair,
   type PopupDeps,
   type PopupModel,
@@ -339,7 +338,7 @@ describe('popup', () => {
     expect(fact(model, 'PoE2 league')).toBe('Not set');
   });
 
-  it('a 401 on the token removes ew.pairing, and the popup says the token was refused and searches are not counted until Unpair (AC7)', async () => {
+  it('a 401 on the token removes ew.pairing, and the popup says the token was refused and searches are not counted until Unpair', async () => {
     const { deps } = setup({ status: status('Standard'), identities: 401 });
     await writePairing({ origin: ORIGIN, token: TOKEN });
 
@@ -385,29 +384,14 @@ describe('popup', () => {
     expect(model.buttons).toEqual([]);
   });
 
-  it('autoExpandFilters reads true by default and flipping it after another window wrote ew.settings keeps the other write', async () => {
-    const { deps } = setup('down');
-
-    const opened = await loadPopup(deps);
-    await browser.storage.sync.set({ 'ew.settings': { autoExpandFilters: true, other: 'kept' } });
-    const flipped = await setAutoExpand(deps, { autoExpandFilters: false });
-
-    expect(opened.autoExpandFilters).toBe(true);
-    expect(flipped.autoExpandFilters).toBe(false);
-    expect(await browser.storage.sync.get('ew.settings')).toEqual({
-      'ew.settings': { autoExpandFilters: false, other: 'kept' },
-    });
-  });
-
   it('a refused storage write is shown and changes nothing', async () => {
     const { deps } = setup('down');
-    vi.spyOn(browser.storage.sync, 'set').mockRejectedValueOnce(new Error('quota exceeded'));
+    vi.spyOn(browser.storage.local, 'set').mockRejectedValueOnce(new Error('quota exceeded'));
 
-    const model = await setAutoExpand(deps, { autoExpandFilters: false });
+    const model = await pickLeague(deps, { game: 'poe1', league: 'Standard' });
 
     expect(model.error).toBe('The browser refused to save the change. Try again.');
-    expect(model.autoExpandFilters).toBe(true);
-    expect(await browser.storage.sync.get(null)).toEqual({});
+    expect(await readLeaguePicks()).toBeNull();
   });
 
   it('the league row shows both daemon leagues read only, with no select', async () => {
@@ -417,7 +401,7 @@ describe('popup', () => {
 
     const model = await loadPopup(deps);
 
-    // Plain text facts, the daemon's value each: no stored override (the old one is not carried, S33 R11).
+    // Plain text facts, the daemon's value each: no stored override (the old one is not carried).
     expect(model.facts.filter((f) => f.label.endsWith('league'))).toEqual([
       { label: 'PoE1 league', value: 'Mercenaries' },
       { label: 'PoE2 league', value: 'Rise of the Abyssal' },
@@ -450,6 +434,6 @@ describe('popup', () => {
       "The extension's storage could not be read. Close and reopen this window.",
     );
     expect(labels(model)).toEqual([]);
-    expect(model.autoExpandFilters).toBeNull();
+    expect(model.settings).toBeNull();
   });
 });

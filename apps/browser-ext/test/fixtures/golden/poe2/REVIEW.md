@@ -1,11 +1,11 @@
-# The PoE2 golden file, reviewed by hand (S33 R12, AC11, D1)
+# The PoE2 golden file, reviewed by hand
 
 provenance: captured on 10.12.2026 by apps/browser-ext/src/lib/pob/poe2.test.ts's pipeline (this branch's code)
 
 (the test runs the pipeline over `../../pobbin/poe2/build-poe2.pob.txt`, default settings, league `Standard`), so
 `build-poe2.golden.json` is a regression pin, not an oracle: no older PoE2 behaviour exists to copy. The evidence for
-each query shape is below; what the vendored data cannot show is marked **not verified live**: the user clicks those
-in the real game.
+each query shape is below; what the vendored data cannot show is marked **not verified live**: to be clicked on the trade
+site.
 
 Data: `vendor/ee2` at `0b6b65cb` (`renderer/public/data/en/stats.ndjson`, line numbers below are 1-based lines of
 that file). Reference for the trade2 body: EE2's `createTradeRequest`
@@ -76,15 +76,14 @@ Unique jewels: Megalomaniac and Prism of Belief search by name only: their "Allo
 Skills" lines are option stats on trade2 (`trade.option` in EE2, searched as `value.option`), which this search does
 not build: they are left out of the PoE2 table and land in `unmatched`. Megalomaniac's two flavour lines are not in
 `unmatched`: PoB2's own flavour table (`vendor/pob2/src/Data/FlavourText.lua`, entry `FourUniqueJewel4`) names them,
-and the PoB2 text cut drops them (review T4). The Adorned's (0-75)% line -> `explicit.stat_3128077011` min 61.
+and the PoB2 text cut drops them. The Adorned's (0-75)% line -> `explicit.stat_3128077011` min 61.
 
 ### A skill gem: Flameblast (gem 0); a support gem: Atziri's Impatience (gem 1)
 
 Query: `type` "Flameblast", `misc_filters.gem_level` min 21, `type_filters.quality` min 20 (EE2 puts gem level in
 `misc_filters` and quality in `type_filters`, `pathofexile-trade.ts:686-743`). Support: `type` "Atziri's Impatience"
 (EE2's items.ndjson names it without " Support", namespace `GEM`, category "Support Skill Gem"), gem level min 1, no
-quality (0). Every gem entry's `itemName` is its query `type`, with no PoE1 " Support" suffix (review T3: 11 support
-gem entries changed, e.g. "Atziri's Impatience Support" -> "Atziri's Impatience"). Whether a cut skill gem at level
+quality (0). Every gem entry's `itemName` is its query `type`, with no PoE1 " Support" suffix. Whether a cut skill gem at level
 21 has listings is **not verified live**.
 
 ### A charm or flask
@@ -113,7 +112,7 @@ item slot is not supported yet: nothing was searched".
    none either; the mods already pin the item.
 8. No `category` filter: the base type is searched, as EE2's exact search does.
 
-## Not verified live (for the user)
+## Not verified live
 
 - every URL opens on the trade2 site with the filters shown (the `?q=` form is the site's, `packages/trade/src/client/paths.ts:10` is the API's);
 - `type_filters.ilvl` / `type_filters.quality` and `misc_filters.gem_level` / `misc_filters.corrupted` as the URL's `q` accepts them;

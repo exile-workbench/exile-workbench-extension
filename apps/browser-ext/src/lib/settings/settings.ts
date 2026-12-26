@@ -1,4 +1,4 @@
-// S33 R10, R2: the user-facing labels of the 14 settings and resolveSettings, the normalizer every reader of `ew.settings` applies; the stored shape (kind, options, defaults) and its schema are contracts' `STORED_SETTINGS` (`pts: src/lib/settings.ts:8-105`, written new).
+// The user-facing labels of the 14 settings and resolveSettings, the normalizer every reader of `ew.settings` applies; the stored shape (kind, options, defaults) and its schema are contracts' `STORED_SETTINGS`.
 import { parseWith } from '@exile-workbench/contracts';
 import {
   StoredSettingsSchema,

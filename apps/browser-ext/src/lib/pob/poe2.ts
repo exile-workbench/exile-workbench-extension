@@ -1,4 +1,4 @@
-// S33 R12: what a PoE2 search needs beside the PoE1 pipeline it shares (decode, XML reader, target resolver, stat matcher): PoB2's dialect, PoE2's matcher rules as data, PoB2's item text cut to the lines a trade2 search reads, and the trade2 query of an item or a gem (`vendor/ee2/renderer/src/web/price-check/trade/pathofexile-trade.ts` createTradeRequest is the reference; the differences are listed in test/fixtures/golden/poe2/REVIEW.md).
+// What a PoE2 search needs beside the PoE1 pipeline it shares (decode, XML reader, target resolver, stat matcher): PoB2's dialect, PoE2's matcher rules as data, PoB2's item text cut to the lines a trade2 search reads, and the trade2 query of an item or a gem (`vendor/ee2/renderer/src/web/price-check/trade/pathofexile-trade.ts` createTradeRequest is the reference; the differences are listed in test/fixtures/golden/poe2/REVIEW.md).
 import type { PobGem } from '@exile-workbench/contracts/browser-ext';
 import type { BaseTypes } from '../game-data/tables.ts';
 import type { Settings } from '../settings/settings.ts';
@@ -256,7 +256,7 @@ export const buildPoe2Search = (
     return refused;
   }
   const item = queryItemOf(parsed, tables.baseTypes, settings);
-  // EE2 decides a class-gated line by the base's item class (review T1); an unknown base decides none of them.
+  // EE2 decides a class-gated line by the base's item class; an unknown base decides none of them.
   const itemClass = item.baseType === null ? undefined : tables.baseTypes.classes?.[item.baseType];
   const { db, gateRefused } = recordingGate(tables.db);
   const match = matchMods(parsed.mods, {

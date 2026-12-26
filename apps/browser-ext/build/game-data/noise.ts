@@ -1,4 +1,4 @@
-// The noise corpus (R20): every line of text an item can show, which a stash regex must not match by accident, from GGG's recorded stats, APT's items and the recorded game items. Exports buildNoiseCorpus, readNoiseExtra. Output type in src/lib/game-data/tables.ts.
+// The noise corpus: every line of text an item can show, which a stash regex must not match by accident, from GGG's recorded stats, APT's items and the recorded game items.
 import type { ItemDb, NoiseCorpus } from '../../src/lib/game-data/tables.ts';
 import type { GameItems } from './items.ts';
 import {

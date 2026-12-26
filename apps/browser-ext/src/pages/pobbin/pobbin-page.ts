@@ -1,4 +1,4 @@
-// The pobb.in page's start (S33 R1, R9): one hello for the click binding, then one capturing handler that takes only a trusted press of that binding on an item, a jewel socket or a gem, sends one `search` and shows the answer as a toast; it reads no storage, cookie or form value and passes every other event to the page untouched.
+// The pobb.in page's start: one hello for the click binding, then one capturing handler that takes only a trusted press of that binding on an item, a jewel socket or a gem, sends one `search` and shows the answer as a toast; it reads no storage, cookie or form value and passes every other event to the page untouched.
 import {
   ExtMessageSchema,
   HelloAnswerSchema,
@@ -43,7 +43,7 @@ const LISTENED = [ACT_ON, ...ALSO_CANCELLED] as const;
 
 type Hello = { readonly bind: Bind; readonly waiting: Waiting };
 
-// Only the worker's exact answer with a canonical, allowed binding arms the page (R14: any other shape is not the worker's).
+// Only the worker's exact answer with a canonical, allowed binding arms the page (any other shape is not the worker's).
 const helloOf = (outcome: SendOutcome): Hello | null => {
   if (outcome.kind !== 'answered') {
     return null;
@@ -105,7 +105,7 @@ const search = async (
   }
 };
 
-/** Starts the page; resolves the handler's remover (the page itself never removes it: the old script kept it for the page's life). */
+/** Starts the page; resolves the handler's remover (the page itself never removes it). */
 export const runPobbinPage = async (deps: PobbinPageDeps): Promise<() => void> => {
   const hello = helloOf(await deps.send({ kind: 'hello', page: 'pobbin' }));
   if (hello === null) {
@@ -122,7 +122,7 @@ export const runPobbinPage = async (deps: PobbinPageDeps): Promise<() => void> =
     }
     const target = targetOf(event, deps.doc);
     if (target === null) {
-      // S33 R12: a PoE2 item the page maps to no slot is refused in words, never passed on as if nothing was clicked.
+      // A PoE2 item the page maps to no slot is refused in words, never passed on as if nothing was clicked.
       const refused = gameOf(deps.doc) === 'poe2' ? poe2Unsupported(event) : null;
       if (refused !== null) {
         event.preventDefault();

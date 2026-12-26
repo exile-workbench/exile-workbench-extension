@@ -1,4 +1,4 @@
-// @layer module. S33 Task 15 (R12, R20): the PoE2 twins of the stats table and base types, built from the vendored Exiled Exchange 2 files through the PoE1 builders. Skips by name where vendor/ee2 is absent.
+// @layer module. The PoE2 twins of the stats table and base types, built from the vendored Exiled Exchange 2 files through the PoE1 builders. Skips by name where vendor/ee2 is absent.
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import type { BaseTypes, StatEntry, StatsTable } from '../../src/lib/game-data/tables.ts';

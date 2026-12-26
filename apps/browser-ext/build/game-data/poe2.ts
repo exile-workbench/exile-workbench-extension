@@ -1,4 +1,4 @@
-// The PoE2 twins of the bundled tables (S33 R12, R20): Exiled Exchange 2's stats.ndjson and items.ndjson (APT's PoE2 fork, the same record format) through the PoE1 builders with PoE2's groups and flask categories. Exports buildPoe2Tables, POE2_GAME_DATA_FILES.
+// The PoE2 twins of the bundled tables: Exiled Exchange 2's stats.ndjson and items.ndjson (APT's PoE2 fork, the same record format) through the PoE1 builders with PoE2's groups and flask categories.
 import type { BaseTypes, StatsTable } from '../../src/lib/game-data/tables.ts';
 import { buildBaseTypes } from './base-types.ts';
 import { arrayAt, isRecord, ordinal, stringAt, type JsonRecord } from './json-shape.ts';
@@ -68,8 +68,7 @@ const searchableStats = (records: readonly JsonRecord[]): JsonRecord[] =>
   });
 
 /**
- * Each base's item class (EE2's `ITEM` records' `craftable.category`), which EE2 tests a class-gated stat against
- * (review T1): base name -> class, sorted.
+ * Each base's item class (EE2's `ITEM` records' `craftable.category`), which EE2 tests a class-gated stat against: base name -> class, sorted.
  */
 const classesOf = (items: readonly JsonRecord[]): Readonly<Record<string, string>> => {
   const classes = new Map<string, string>();
@@ -122,7 +121,7 @@ export const readFlavours = (
   return Object.fromEntries(written.toSorted(([a], [b]) => ordinal(a, b)));
 };
 
-/** Unique name -> its flavour lines, every entry of one name joined (review T4): what a copy may hold, to drop it. */
+/** Unique name -> its flavour lines, every entry of one name joined: what a copy may hold, to drop it. */
 export const readFlavourText = (lua: string): Readonly<Record<string, readonly string[]>> =>
   Object.fromEntries(
     Object.entries(readFlavours(lua)).map(([name, texts]) => [name, texts.flat()]),

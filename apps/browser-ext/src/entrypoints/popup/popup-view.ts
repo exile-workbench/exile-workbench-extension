@@ -1,4 +1,4 @@
-// The popup's view-model (S32 R8, R16, S33 R10, R11): DOM-free, it reads the stored state and a paired daemon when the popup opens (the leagues of an unpaired one: league-view.ts), and turns them into text and actions; main.ts only renders. The token is read and written here but never put in the model.
+// The popup's view-model: DOM-free, it reads the stored state and a paired daemon when the popup opens (the leagues of an unpaired one: league-view.ts), and turns them into text and actions; main.ts only renders. The token is read and written here but never put in the model.
 import { LeagueIdSchema, type Status } from '@exile-workbench/contracts';
 import type {
   StoredLeagues as Leagues,
@@ -19,7 +19,7 @@ import {
   writeLeagues,
   writePairing,
 } from '../../worker/state.ts';
-import { autoExpandOf, readSettings, writeSettings } from '../../worker/settings.ts';
+import { readSettings, writeSettings } from '../../worker/settings.ts';
 import {
   readLeagueSection,
   type LeaguePick,
@@ -36,18 +36,18 @@ export type PopupDeps = {
 };
 
 type PopupAction = 'confirm' | 'reject' | 'unpair';
-/** `name` is the accessible name: the spec's full text where the visible label is shorter (S32 R16). */
+/** `name` is the accessible name: the full text where the visible label is shorter. */
 type PopupButton = { readonly action: PopupAction; readonly label: string; readonly name: string };
 /** `title` holds the whole value when `value` shows only its start. */
 type PopupFact = { readonly label: string; readonly value: string; readonly title?: string };
 
-/** One form control's new value (S33 R10): the key of a `STORED_SETTINGS` row and what its control holds. */
+/** One form control's new value: the key of a `STORED_SETTINGS` row and what its control holds. */
 export type SettingChange = { readonly key: keyof Settings; readonly value: string | boolean };
 
 /** A refused setting write: which setting, and the words shown under its control. */
 export type RefusedSetting = { readonly key: keyof Settings; readonly text: string };
 
-/** The pair request the popup showed: Confirm stores the pending entry only while it is still this one (S32 R7, R16). */
+/** The pair request the popup showed: Confirm stores the pending entry only while it is still this one. */
 export type ShownRequest = { readonly origin: string; readonly expiresAt: number };
 
 export type PopupModel = LeagueSection & {
@@ -55,7 +55,7 @@ export type PopupModel = LeagueSection & {
   readonly headline: string;
   /** One sentence each, in order. */
   readonly notes: readonly string[];
-  /** A pair request from the Hub that has not expired (S32 R7), with Confirm and Reject. */
+  /** A pair request from the Hub that has not expired, with Confirm and Reject. */
   readonly request: {
     readonly text: string;
     readonly buttons: readonly PopupButton[];
@@ -65,9 +65,7 @@ export type PopupModel = LeagueSection & {
   readonly link: { readonly text: string; readonly href: string } | null;
   readonly facts: readonly PopupFact[];
   readonly buttons: readonly PopupButton[];
-  /** The trade page helper's switch; null when the settings could not be read. */
-  readonly autoExpandFilters: boolean | null;
-  /** The 14 settings resolved (S33 R10), what the form shows; null when they could not be read. */
+  /** The 14 settings resolved, what the form shows; null when they could not be read. */
   readonly settings: Settings | null;
   /** The setting whose save the browser just refused, shown under its control; null otherwise. */
   readonly refusedSetting: RefusedSetting | null;
@@ -79,9 +77,9 @@ const NEEDS_PROGRAM = 'Prices and stash filters on poe.ninja need the Exile Work
 const HOW_TO_PAIR = 'Have it already? Click Pair the browser extension on its About page.';
 const BANK_SENTENCE = 'Your trade-site searches are not counted by the bank.';
 const NO_LEAGUE_NAME = 'That is no league name. Type it as the trade site names it.';
-// Paired but the daemon refused the connection: the search still opens (S33 R7, D5), uncounted.
+// Paired but the daemon refused the connection: the search still opens, uncounted.
 const START_DAEMON = 'Start Exile Workbench: searches open uncounted until then.';
-// Paired but the daemon did not answer in time: the grant times out and nothing opens (S33 R7).
+// Paired but the daemon did not answer in time: the grant times out and nothing opens.
 const NOT_ANSWERING = 'Exile Workbench is not answering: searches will not open until it does.';
 const PAIR_AGAIN = "Pair again from the Hub's About screen.";
 const WRITE_REFUSED = 'The browser refused to save the change. Try again.';
@@ -99,7 +97,7 @@ const leagueText = (league: string | undefined): string => {
   return league === '' ? 'Not set' : league;
 };
 
-// Down and a timeout read the same to the user: nothing answered in time (S32 R16 names reachable or down).
+// Down and a timeout read the same to the user: nothing answered in time.
 const DAEMON_TEXT = {
   up: 'Reachable',
   'not-daemon': 'Not Exile Workbench',
@@ -162,7 +160,6 @@ const UNREADABLE = {
   link: null,
   facts: [],
   buttons: [],
-  autoExpandFilters: null,
   settings: null,
   refusedSetting: null,
   error: READ_REFUSED,
@@ -183,7 +180,7 @@ const statusLeagues = (status: Status): Leagues => ({
   poe2: status.config.poe2League,
 });
 
-// The pair request card: the address on the line above a short Confirm, whose accessible name keeps the spec's text.
+// The pair request card: the address on the line above a short Confirm, whose accessible name is the full text.
 const requestOf = (pending: ShownRequest): NonNullable<PopupModel['request']> => {
   const address = pending.origin.slice('http://'.length);
   return {
@@ -236,7 +233,7 @@ export const loadPopup = async (deps: PopupDeps): Promise<PopupModel> => {
   }
   const { pairing, pending, settings } = stored;
   const { daemon, token } = await askDaemon(deps.client, pairing);
-  // A 401 on the stored token removed the pairing inside the client (R8); any other answer leaves it as it is.
+  // A 401 on the stored token removed the pairing inside the client; any other answer leaves it as it is.
   const state = pairState({ pairing, tokenRefused: stored.tokenRefused }, token);
   let leagues = stored.leagues;
   let error: string | null = null;
@@ -266,7 +263,6 @@ export const loadPopup = async (deps: PopupDeps): Promise<PopupModel> => {
       state === 'paired' || (state === 'token-refused' && pending === null)
         ? [{ action: 'unpair', label: 'Unpair', name: 'Unpair' }]
         : [],
-    autoExpandFilters: autoExpandOf(settings),
     settings: resolveSettings(settings),
     refusedSetting: null,
     error,
@@ -277,7 +273,7 @@ export const loadPopup = async (deps: PopupDeps): Promise<PopupModel> => {
 const isShown = (pending: ShownRequest, shown: ShownRequest | null): boolean =>
   shown?.origin === pending.origin && shown.expiresAt === pending.expiresAt;
 
-// Runs one owner action, then reads the popup again; a refused write is shown on the fresh model.
+// Runs one user action, then reads the popup again; a refused write is shown on the fresh model.
 const act = async (deps: PopupDeps, step: () => Promise<string | null>): Promise<PopupModel> => {
   let error: string | null;
   try {
@@ -290,7 +286,7 @@ const act = async (deps: PopupDeps, step: () => Promise<string | null>): Promise
 };
 
 /**
- * Confirm: the pending pairing the popup showed becomes `ew.pairing` and the pending entry is removed (S32 R7, R16). A
+ * Confirm: the pending pairing the popup showed becomes `ew.pairing` and the pending entry is removed. A
  * request that expired or was replaced since it was shown writes nothing: a newer pair from another page must be read
  * by the user before it is confirmed.
  */
@@ -323,7 +319,7 @@ export const reject = async (deps: PopupDeps, shown: ShownRequest | null): Promi
     return null;
   });
 
-/** Unpair: `ew.pairing` is removed (S32 R8). */
+/** Unpair: `ew.pairing` is removed. */
 export const unpair = async (deps: PopupDeps): Promise<PopupModel> =>
   await act(deps, async () => {
     await clearPairing();
@@ -352,18 +348,8 @@ export const pickLeague = async (deps: PopupDeps, pick: LeaguePick): Promise<Pop
   });
 };
 
-/** The switch, merged onto a fresh read of `ew.settings` so another window's write between open and click is kept. */
-export const setAutoExpand = async (
-  deps: PopupDeps,
-  change: { readonly autoExpandFilters: boolean },
-): Promise<PopupModel> =>
-  await act(deps, async () => {
-    await writeSettings(change);
-    return null;
-  });
-
 /**
- * One setting of the form, merged onto a fresh read of `ew.settings` (S33 R10, AC9): two windows keep each other's
+ * One setting of the form, merged onto a fresh read of `ew.settings`: two windows keep each other's
  * change. A refused write leaves the stored value, which the re-read model shows, and names the setting, so the form
  * says it under that control instead of the top alert.
  */

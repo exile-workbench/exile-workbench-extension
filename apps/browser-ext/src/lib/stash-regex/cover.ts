@@ -1,4 +1,4 @@
-// S33 R15: the cheapest-term cover. Per wanted item every safe term its lines offer (the shortest safe substring at each position, the shortest safe line start and end, the whole line), then a greedy set cover by coverage per cost (`pts: src/lib/stash-regex.ts`, written new).
+// The cheapest-term cover. Per wanted item every safe term its lines offer (the shortest safe substring at each position, the shortest safe line start and end, the whole line), then a greedy set cover by coverage per cost.
 import { ordinal, termCost, termKey, type SpaceMode, type Term } from './terms.ts';
 
 /** A wanted item: its lower-cased name and every line it prints verbatim (the name first). */
@@ -13,7 +13,7 @@ export type Candidates = {
   readonly ambiguous: readonly string[];
 };
 
-/** The bounds of a term (`pts:` defaults): 2 to 12 characters, at least two of them letters or digits. */
+/** The bounds of a term: 2 to 12 characters, at least two of them letters or digits. */
 const MIN_TERM = 2;
 const MAX_TERM = 12;
 const MIN_ALNUM = 2;

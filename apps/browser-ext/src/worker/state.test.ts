@@ -1,4 +1,4 @@
-// @layer unit. S32 R8, data: the pairing, the pending pairing and the leagues read from WXT's in-memory browser storage through strict parsers.
+// @layer unit. The pairing, the pending pairing and the leagues read from WXT's in-memory browser storage through strict parsers.
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { browser } from 'wxt/browser';
 import { fakeBrowser } from 'wxt/testing/fake-browser';

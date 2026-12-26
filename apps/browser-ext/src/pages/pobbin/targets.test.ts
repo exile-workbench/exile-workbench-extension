@@ -1,4 +1,4 @@
-// @layer unit. S33 R1, R9, AC8: what a pobb.in click lands on, the build id, the loadout selects and the toast text, on the recorded pobb.in page in happy-dom.
+// @layer unit. What a pobb.in click lands on, the build id, the loadout selects and the toast text, on the recorded pobb.in page in happy-dom.
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { SELECT_KIND } from '../../lib/pob/targets.ts';
 import pageMarkup from '../../../test/fixtures/pobbin/page-poe1.html?raw';
@@ -12,7 +12,7 @@ const at = (selector: string, index = 0, root: ParentNode = document): Element =
 };
 
 // Not on the recorded page (its selected loadout holds no jewel, and a tooltip exists only while hovered): tree jewel
-// sockets and a tooltip's gem copy are added by hand in the old extension's shape (`pts: src/content.ts:31-61`).
+// sockets and a tooltip's gem copy are added by hand.
 const UNRECORDED_SOCKETS = `<section class="tree">${'<img class="item socket" alt="" />'.repeat(3)}</section>`;
 const UNRECORDED_TOOLTIP =
   '<div class="tooltip"><div data-gem-id="Metadata/Items/Gems/SkillGemGroundSlam">Ground Slam</div></div>';
@@ -61,7 +61,7 @@ describe('targetOf', () => {
 });
 
 describe('buildIdOf', () => {
-  it('a 5 to 90 character id of [A-Za-z0-9_-], or a user paste /u/<user>/<id>, with an optional trailing slash answers it (pts: src/lib/slots.ts:14-19)', () => {
+  it('a 5 to 90 character id of [A-Za-z0-9_-], or a user paste /u/<user>/<id>, with an optional trailing slash answers it', () => {
     expect(buildIdOf('/Y_3ewEaMyAOW')).toEqual({ buildId: 'Y_3ewEaMyAOW' });
     expect(buildIdOf('/abcde/')).toEqual({ buildId: 'abcde' });
     expect(buildIdOf(`/${'a'.repeat(90)}`)).toEqual({ buildId: 'a'.repeat(90) });

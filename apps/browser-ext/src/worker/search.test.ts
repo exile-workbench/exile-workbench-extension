@@ -1,4 +1,4 @@
-// @layer unit. S33 R3, R8, AC3, AC7: the worker's search over a hand-made PoB build, a fake pobb.in fetch, fake leagues and a spy daemon client that records every grant.
+// @layer unit. The worker's search over a hand-made PoB build, a fake pobb.in fetch, fake leagues and a spy daemon client that records every grant.
 import { parseJsonText, type BankGrantRequest, type Result } from '@exile-workbench/contracts';
 import { SearchAnswerSchema } from '@exile-workbench/contracts/browser-ext';
 import { describe, expect, it } from 'vitest';
@@ -151,7 +151,7 @@ describe('search', () => {
     ]);
   });
 
-  it("PoE2 (S33 R12): /status poe2League Dawn names it in the trade2 URL and never the PoE1 league, '' with ew.leagues poe2 Kept names Kept, both empty toasts set the PoE2 league and sends no grant, and the grant is the one search family", async () => {
+  it("PoE2: /status poe2League Dawn names it in the trade2 URL and never the PoE1 league, '' with ew.leagues poe2 Kept names Kept, both empty toasts set the PoE2 league and sends no grant, and the grant is the one search family", async () => {
     const poe2Xml =
       '<PathOfBuilding2><Build mainSocketGroup="1"/><Items activeItemSet="1">' +
       '<Item id="1">\nRarity: RARE\nDoom Veil\nAncestral Tiara\n+20 to maximum Life\n</Item>' +
@@ -380,7 +380,7 @@ describe('search', () => {
         'Death Wish is granted by an item: there is no gem to search',
         'nothing to search: this item has no base, name or matched mod',
 
-        // S33 R12: a PoE2 page whose /raw is a PoB1 build.
+        // A PoE2 page whose /raw is a PoB1 build.
         "pobb.in's answer is not a PoE2 Path of Building build",
         'pobb.in did not answer',
         "pobb.in's answer is not a Path of Building build",

@@ -1,4 +1,4 @@
-// S33 R3: the item or gem a pobb.in click landed on, resolved against the parsed build: the set from the page's selects, an equipped slot, a jewel socket in the page's deterministic order, a gem among the ones pobb.in renders.
+// The item or gem a pobb.in click landed on, resolved against the parsed build: the set from the page's selects, an equipped slot, a jewel socket in the page's deterministic order, a gem among the ones pobb.in renders.
 import type { Result } from '@exile-workbench/contracts';
 import type {
   PobBuild,
@@ -109,9 +109,9 @@ type SelectKind = (typeof SELECT_KIND)[keyof typeof SELECT_KIND];
 /**
  * The set the page selected among `titles`. A select named by its kind decides alone: option scoring cannot tell
  * the item-set, tree and skill-set selects apart when a build gives all three the same titles. Without one, the
- * old worker's rule: the select whose options cover the most titles wins (the first on a tie), if it covers at
- * least max(2, titles - 1), so a tree-spec select never picks an item set by a shared title; then its value names
- * the set. Null when no select qualifies or the value names no title.
+ * select whose options cover the most titles wins (the first on a tie), if it covers at least max(2, titles - 1),
+ * so a tree-spec select never picks an item set by a shared title; then its value names the set. Null when no select
+ * qualifies or the value names no title.
  */
 const pickedIndex = (
   kind: SelectKind,

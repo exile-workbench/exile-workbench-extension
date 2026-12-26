@@ -1,4 +1,4 @@
-// S32 R15: the trade page's filter helper, a state machine that opens the collapsed filter panel once after load by clicking only its toggle (written new after pts: src/content-trade.ts:14-17, :60-108).
+// The trade page's filter helper, a state machine that opens the collapsed filter panel once after load by clicking only its toggle.
 
 /** The one window the helper may click in, from the moment the document is visible. */
 export const FILTERS_WINDOW_MS = 15000;
@@ -56,7 +56,7 @@ type PollInput = {
   readonly since: number;
 };
 
-// What one poll does with the toggle's label. A "hide" the helper did not cause is not success (R15): it latches
+// What one poll does with the toggle's label. A "hide" the helper did not cause is not success: it latches
 // only after one of its own clicks.
 const pollStep = (label: string, input: PollInput): 'done' | 'click' | 'wait' => {
   if (LABEL_HIDE.test(label)) {

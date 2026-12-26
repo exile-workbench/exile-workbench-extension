@@ -1,4 +1,4 @@
-// The poe.ninja PoE1 economy content script (S33 R13, R18, R19): wires the page's button and modal (pages/ninja/button.ts) to the worker's messages, the document, the clock and the clipboard; it reads no storage and no cookie, and sends nothing to poe.ninja.
+// The poe.ninja PoE1 economy content script: wires the page's button and modal (pages/ninja/button.ts) to the worker's messages, the document, the clock and the clipboard; it reads no storage and no cookie, and sends nothing to poe.ninja.
 import { ExtMessageSchema } from '@exile-workbench/contracts/browser-ext';
 import { browser } from 'wxt/browser';
 import { defineContentScript } from 'wxt/utils/define-content-script';
@@ -23,7 +23,7 @@ export default defineContentScript({
         if (isOrphaned(browser.runtime)) {
           return { kind: 'updated' };
         }
-        // Every outgoing message passes the worker's own schema first (S32 R14).
+        // Every outgoing message passes the worker's own schema first.
         const checked = ExtMessageSchema.safeParse(message);
         if (!checked.success) {
           return { kind: 'unanswered' };

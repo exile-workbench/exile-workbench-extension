@@ -1,4 +1,4 @@
-// @layer unit. S32 R1, R5, AC2: the extension package's own files read as data through Vite's raw imports: its dependencies, its source imports, its WXT config and its ignore lines.
+// @layer unit. The extension package's own files read as data through Vite's raw imports: its dependencies, its source imports, its WXT config and its ignore lines.
 import { describe, expect, it } from 'vitest';
 import ignoreText from '../.gitignore?raw';
 import packageText from '../package.json?raw';
@@ -20,7 +20,6 @@ const ALLOWED = /^(?:@exile-workbench\/contracts(?:\/[\w-]+)?|wxt(?:\/.*)?|\.{1,
 
 describe('browser-ext skeleton', () => {
   it('the package imports only @exile-workbench/contracts and wxt, wxt.config.ts holds webExt disabled true, and .output and .wxt are ignored', () => {
-    // The runtime dependency block, as written: one entry per line.
     const dependencies = /"dependencies": \{([^}]*)\}/u
       .exec(packageText)?.[1]
       ?.split(',')
@@ -37,12 +36,12 @@ describe('browser-ext skeleton', () => {
     expect(ignored).toEqual(expect.arrayContaining(['.output/', '.wxt/']));
   });
 
-  it('the manifest shows the one version of the program, the root package.json (S38 R4)', () => {
+  it('the manifest shows the one version of the program, the root package.json', () => {
     expect(configText).toContain("import product from '../../package.json' with { type: 'json' };");
     expect(configText).toContain('version: product.version,');
   });
 
-  it('the daemon token header is named in one source file, the daemon client: no other file builds a daemon request (S32 R8: a 401 there removes the pairing)', () => {
+  it('the daemon token header is named in one source file, the daemon client: no other file builds a daemon request (a 401 there removes the pairing)', () => {
     const naming = Object.entries(SOURCES)
       // HTTP header names are case-insensitive: 'X-Apt-Token' builds the same request.
       .filter(([, text]) => /x-apt-token/iu.test(text))

@@ -1,4 +1,4 @@
-// @layer unit. S33 R1, R9, AC1 (the plan names entrypoints/pobbin.content.test.ts, which WXT would take for a second pobbin entrypoint): the pobb.in content script on the recorded page in happy-dom (tree jewel sockets added by hand: the recorded loadout holds none): the binding from the worker's hello answer only, trusted events only, one search message per taken click, the answer as a toast.
+// @layer unit. The pobb.in content script on the recorded page in happy-dom (tree jewel sockets added by hand: the recorded loadout holds none): the binding from the worker's hello answer only, trusted events only, one search message per taken click, the answer as a toast.
 import type { ExtMessage } from '@exile-workbench/contracts/browser-ext';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { browser } from 'wxt/browser';

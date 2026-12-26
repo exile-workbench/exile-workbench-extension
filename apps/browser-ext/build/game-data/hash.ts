@@ -1,4 +1,4 @@
-// The inputs hash of the game-data step (R20, AC18): one sha256 over the format version and every input file's path and bytes (the vendored files' own bytes, so no submodule pin is read). Exports inputsHash.
+// The inputs hash of the game-data step: one sha256 over the format version and every input file's path and bytes (the vendored files' own bytes, so no submodule pin is read).
 import { createHash } from 'node:crypto';
 
 /** Raised when an output's shape or a rule changes, so a build with unchanged inputs still rebuilds after a code change. */

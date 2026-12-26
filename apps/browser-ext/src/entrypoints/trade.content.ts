@@ -1,4 +1,4 @@
-// The trade page content script (S32 R9, R14, R15): on PoE1 /trade/ and PoE2 /trade2/ it wires the page's start (pages/trade/trade-page.ts) to the worker's messages, the document and the clock.
+// The trade page content script: on PoE1 /trade/ and PoE2 /trade2/ it wires the page's start (pages/trade/trade-page.ts) to the worker's messages, the document and the clock.
 import { browser } from 'wxt/browser';
 import { defineContentScript } from 'wxt/utils/define-content-script';
 import { createClock } from '../adapters/clock.ts';

@@ -1,4 +1,4 @@
-// The worker's client of the local daemon (S32 R7, R8, R12, S33 R6): every call bounded by a deadline, every failure a typed outcome, the token read from storage at call time and never logged.
+// The worker's client of the local daemon: every call bounded by a deadline, every failure a typed outcome, the token read from storage at call time and never logged.
 import {
   BankGrantAnswerSchema,
   DaemonOriginSchema,
@@ -16,7 +16,7 @@ import type { StoredPairing } from '@exile-workbench/contracts/browser-ext';
 import type { GrantOutcome } from './grant.ts';
 import { readPairing, refusePairing } from './state.ts';
 
-/** The bound of every daemon call (S32 timer table: observe, pairing reads, popup `/status`). */
+/** The bound of every daemon call but the grant. */
 export const DAEMON_CALL_TIMEOUT_MS = 5000;
 
 export type DaemonClientDeps = {
@@ -38,7 +38,7 @@ type StatusOutcome =
 
 type IdentitiesOutcome =
   | { readonly kind: 'ok' }
-  /** 401: the token is refused; when it was the stored one, the pairing is removed (R8). */
+  /** 401: the token is refused; when it was the stored one, the pairing is removed. */
   | { readonly kind: 'unpaired' }
   | { readonly kind: 'refused'; readonly httpStatus: number }
   | { readonly kind: 'not-daemon' }
@@ -53,7 +53,7 @@ type ObserveOutcome =
   | { readonly kind: 'store-unreadable' }
   | Unreached;
 
-/** S33 R14: the dense pass as the daemon answered it, or why there is none. */
+/** The dense pass as the daemon answered it, or why there is none. */
 export type DenseOutcome =
   | { readonly kind: 'read'; readonly dense: NinjaPoe1Dense }
   /** No pairing stored (nothing sent). */
@@ -66,14 +66,14 @@ export type DenseOutcome =
 export type DaemonClient = {
   /** `GET /status`, the open route: no token is sent. */
   readonly status: (origin: string) => Promise<StatusOutcome>;
-  /** `GET /bank/identities` with `token`: the pairing probe (R7) and a token check. */
+  /** `GET /bank/identities` with `token`: the pairing probe and a token check. */
   readonly identities: (origin: string, token: string) => Promise<IdentitiesOutcome>;
   /** `POST /bank/observe` to the stored pairing, never retried and never rejecting; the page never waits on it. */
   readonly observe: (body: BankObserveRequest) => Promise<ObserveOutcome>;
-  /** S33 R14: `GET /ninja/poe1/dense?league=<league>` to the stored pairing with its token; never rejects. */
+  /** `GET /ninja/poe1/dense?league=<league>` to the stored pairing with its token; never rejects. */
   readonly ninjaDense: (league: string) => Promise<DenseOutcome>;
   /**
-   * S33 R6: `POST /bank/grant` to `pairing` with its token, bounded by the caller's `signal` (the grant's own 35000 ms,
+   * `POST /bank/grant` to `pairing` with its token, bounded by the caller's `signal` (the grant's own 35000 ms,
    * not `DAEMON_CALL_TIMEOUT_MS`); a 401 also removes the pairing when it is the stored one. Never rejects.
    */
   readonly grant: (
@@ -93,7 +93,8 @@ const OK = 200;
 const UNAUTHORIZED = 401;
 const STORE_UNREADABLE = { kind: 'store-unreadable' } as const;
 
-// One request under `signal`: the body is read under the same signal, any failure is a value.
+// One request under `signal`: the body is read under the same signal, any failure is a value. Chrome sends a worker's
+// POST with `Origin: chrome-extension://<id>`, which the daemon allows, and its GET with no Origin.
 const sendUnder =
   ({ fetch }: Pick<DaemonClientDeps, 'fetch'>): SendUnder =>
   async (url, init, signal) => {
@@ -113,7 +114,7 @@ const boundedSend =
   async (url, init) =>
     await sendUnder(deps)(url, init, deps.deadline(DAEMON_CALL_TIMEOUT_MS));
 
-// R8: a 401 removes the pairing only when it refused the stored token, so a pairing probe or a newer pairing survives.
+// A 401 removes the pairing only when it refused the stored token, so a pairing probe or a newer pairing survives.
 // A storage failure here leaves the pairing; the next call meets the same 401 and tries again.
 const dropPairingIf = async (token: string, log: Log): Promise<void> => {
   try {
@@ -167,7 +168,7 @@ const postObserve = async (
   log: Log,
   body: BankObserveRequest,
 ): Promise<ObserveOutcome> => {
-  // S32 R12: family and status only, never a header value.
+  // Family and status only, never a header value.
   const event = `family=${body.family} status=${String(body.status)}`;
   let pairing;
   try {

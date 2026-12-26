@@ -1,4 +1,4 @@
-// makeGameData (R20, AC18): the build step that turns the vendored APT and PoB files and the recorded sources into the extension's bundled data/, skipped while the inputs hash is unchanged. Reads and writes go through the passed fs port.
+// makeGameData: the build step that turns the vendored APT and PoB files and the recorded sources into the extension's bundled data/, skipped while the inputs hash is unchanged. Reads and writes go through the passed fs port.
 import { join } from 'node:path';
 import { SUPPLEMENT_FILES, withSupplement } from '@exile-workbench/game-data/build-supplement';
 import { buildBaseTypes } from './base-types.ts';
@@ -11,7 +11,7 @@ import { buildPoe2Tables, POE2_GAME_DATA_FILES } from './poe2.ts';
 import { checkSources, sha256, type ReadBytes, type SourceHashes } from './sources-check.ts';
 import { buildFallbackStats, buildStatsTable } from './stats.ts';
 
-/** The disk as the step sees it: the build wires node:fs (Task 14), a test an in-memory map. */
+/** The disk as the step sees it: the build wires node:fs, a test an in-memory map. */
 type GameDataFs = {
   readonly read: ReadBytes;
   /** Writes the whole file, creating its folder. */
@@ -44,7 +44,7 @@ export const GAME_DATA_FILES = [
   'item-db.json',
 ] as const;
 type GameDataFile = (typeof GAME_DATA_FILES)[number];
-/** Every file the step writes: the PoE1 tables, then their PoE2 twins (S33 R12). */
+/** Every file the step writes: the PoE1 tables, then their PoE2 twins. */
 const ALL_FILES = [...GAME_DATA_FILES, ...POE2_GAME_DATA_FILES] as const;
 type AnyFile = (typeof ALL_FILES)[number];
 
@@ -69,7 +69,7 @@ export const VENDOR_FILES = {
 } as const;
 /** PoB's unique items, read as one text. */
 const uniques = (): readonly string[] => UNIQUE_FILES.map((f) => `${POB_DATA}/Uniques/${f}`);
-// Our rows under EE2's (S6 R14, amended 13.12.2026), so the extension reads the items the daemon reads, less the stats
+// Our rows under EE2's, so the extension reads the items the daemon reads, less the stats
 // its matcher cannot search (poe2.ts searchableStats). The merge itself shapes the tables, so it is an input too.
 const POE2_OURS = SUPPLEMENT_FILES;
 const POE2_MERGE = 'packages/game-data/build/supplement.ts';
@@ -224,7 +224,7 @@ const SOURCES_FIX =
   `a source re-recorded on purpose: its sha256 in ${SOURCES_LIST} and its row in ${SOURCES_DIR}/provenance.md`;
 
 /**
- * Three outcomes (R20): built and skipped pass; did-not-run fails the extension build with a message naming every file
+ * Three outcomes: built and skipped pass; did-not-run fails the extension build with a message naming every file
  * and how to get it, so no extension is ever built without its data.
  */
 export const requireGameData = (outcome: GameDataOutcome): 'built' | 'skipped' => {

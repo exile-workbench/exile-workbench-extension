@@ -1,4 +1,4 @@
-// The base types (R20): which item bases exist and which are flasks, from APT's items.ndjson, for the magic-item base lookup. Exports buildBaseTypes; the output type is in src/lib/game-data/tables.ts.
+// The base types: which item bases exist and which are flasks, from APT's items.ndjson, for the magic-item base lookup.
 import type { BaseTypes } from '../../src/lib/game-data/tables.ts';
 import { isRecord, ordinal, stringAt, type JsonRecord } from './json-shape.ts';
 

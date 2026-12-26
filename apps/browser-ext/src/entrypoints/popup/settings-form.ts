@@ -1,4 +1,4 @@
-// The popup's settings form (S33 R10, R2): one native control per `STORED_SETTINGS` row, in the table's order, inside a `details` closed by default so the pairing state stays the first thing seen; the click binding is recorded by pressing it. DOM only: it shows the resolved settings and reports each change, popup-view writes it. Exports FOCUS_KEY, element, settingsForm.
+// The popup's settings form: one native control per `STORED_SETTINGS` row, in the table's order, inside a `details` closed by default so the pairing state stays the first thing seen; the click binding is recorded by pressing it. DOM only: it shows the resolved settings and reports each change, popup-view writes it.
 import { STORED_SETTINGS } from '@exile-workbench/contracts/browser-ext';
 import {
   bindConflict,
@@ -232,7 +232,7 @@ const bindParts = (key: SettingKey, row: HTMLElement): BindParts => {
 /**
  * The click binding: the binding as text and a Change button that records the next mouse press with its modifiers;
  * Esc, Tab or Cancel (now the button's text) ends it, and a conflicting press shows its text and keeps recording, so
- * nothing conflicting is ever reported (S33 R2, AC2).
+ * nothing conflicting is ever reported.
  */
 const bindRow = (key: SettingKey, stored: string, report: Report): HTMLElement => {
   const row = element('div', null, 'setting bind-row');

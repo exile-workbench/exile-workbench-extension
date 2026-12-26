@@ -1,4 +1,4 @@
-// @layer unit. S33 Task 1 (D-S33-6, R20): the local game-data sources are checked against their recorded sha256 before a build uses them; a fake reader stands in for the disk.
+// @layer unit. The local game-data sources are checked against their recorded sha256 before a build uses them; a fake reader stands in for the disk.
 import { createHash } from 'node:crypto';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';

@@ -1,4 +1,4 @@
-// @layer unit. S33 R20: the item db out of the recorded game items, PoB's unique items and APT's names: whose class an item takes, which lines a term may come from and which it only avoids, on inline inputs.
+// @layer unit. The item db out of the recorded game items, PoB's unique items and APT's names: whose class an item takes, which lines a term may come from and which it only avoids, on inline inputs.
 import { describe, expect, it } from 'vitest';
 import { buildItemDb, readGameItems, readTattoos, readUniques, type GameItems } from './items.ts';
 

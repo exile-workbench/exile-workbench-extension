@@ -1,4 +1,4 @@
-// The extension's service worker, its composition root (S32 R7, R11-R14, S33 R3-R8, R13, R14, R18): registers every listener synchronously when the worker starts and wires the daemon client, the bundled game data, the clock and the log into the handlers; what it keeps lives only as long as the worker (S32 R8): the data promises and the tabs with a search pending.
+// The extension's service worker, its composition root: registers every listener synchronously when the worker starts and wires the daemon client, the bundled game data, the clock and the log into the handlers; what it keeps lives only as long as the worker: the data promises and the tabs with a search pending.
 import { browser } from 'wxt/browser';
 import { defineBackground } from 'wxt/utils/define-background';
 import { createDaemonClient, type DaemonClient } from '../worker/daemon-client.ts';
@@ -24,7 +24,7 @@ const fetchUnbound: typeof globalThis.fetch = async (input, init) =>
   await globalThis.fetch(input, init);
 const deadline = (ms: number): AbortSignal => AbortSignal.timeout(ms);
 
-// S33 R3-R8, R13, R14: the page handlers; the game data is read on the first message that needs it.
+// The page handlers; the game data is read on the first message that needs it.
 const createHandlers = (client: DaemonClient): ContentHandlers => {
   // The extension's own origin (`runtime.getURL('/')`, whose typing exists only in WXT's generated types).
   const dataRoot = `chrome-extension://${browser.runtime.id}/`;
@@ -75,8 +75,8 @@ export default defineBackground(() => {
   const extensionId = browser.runtime.id;
   const handlers = createHandlers(client);
 
-  // R11: the tap. Not awaited: the page's own request never waits on the daemon (R12). onErrorOccurred is not
-  // registered: a request with no HTTP answer sends nothing (R13), so a listener would only wake the worker.
+  // The tap. Not awaited: the page's own request never waits on the daemon. onErrorOccurred is not
+  // registered: a request with no HTTP answer sends nothing, so a listener would only wake the worker.
   browser.webRequest.onHeadersReceived.addListener(
     (details) => {
       onTradeHeaders(details, { client, extensionId }).catch(() => {
@@ -88,7 +88,7 @@ export default defineBackground(() => {
     ['responseHeaders'],
   );
 
-  // R7: the Hub page's pair message; the answer goes back through sendResponse, so the channel stays open.
+  // The Hub page's pair message; the answer goes back through sendResponse, so the channel stays open.
   browser.runtime.onMessageExternal.addListener((message, sender, sendResponse) => {
     handlePair(message, sender, { client, now: () => Date.now(), log: debug }).then(
       sendResponse,
@@ -99,7 +99,7 @@ export default defineBackground(() => {
     return true;
   });
 
-  // R14, S33 R18: the content scripts' messages, the sendResponse built per event.
+  // The content scripts' messages, the sendResponse built per event.
   browser.runtime.onMessage.addListener((message, sender, sendResponse) =>
     handleContentMessage(message, sender, { extensionId, log: debug, sendResponse, handlers }),
   );

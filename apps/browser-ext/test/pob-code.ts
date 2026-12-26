@@ -1,4 +1,4 @@
-// Test data of the worker's search: a hand-made PoB build and the code pobb.in's /raw serves it as. Exports buildXml, codeOf.
+// Test data of the worker's search: a hand-made PoB build and the code pobb.in's /raw serves it as.
 
 // The build a pobb.in click lands on: a rare helmet with one mod, a magic ring naming no base, an empty glove slot,
 // one allocated tree socket holding nothing, a timeless jewel, a gem, an item-granted skill and a support gem.

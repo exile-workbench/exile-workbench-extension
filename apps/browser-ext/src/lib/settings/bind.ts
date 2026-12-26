@@ -1,4 +1,4 @@
-// S33 R1, R2: the click binding, a mouse button with modifiers stored as one canonical string; pure functions over an event-like value, so page code, the popup and tests share one rule (`pts: src/lib/bind.ts`, written new).
+// The click binding, a mouse button with modifiers stored as one canonical string; pure functions over an event-like value, so page code, the popup and tests share one rule.
 
 /** DOM `MouseEvent.button`: 0 left, 1 middle, 2 right, 3 back, 4 forward. */
 type MouseButton = 0 | 1 | 2 | 3 | 4;
@@ -22,7 +22,7 @@ export type MouseEventLike = {
   readonly isTrusted: boolean;
 };
 
-// The canonical order of the stored string (S33 R2): ctrl, alt, shift, meta, then `mouse<button>`.
+// The canonical order of the stored string: ctrl, alt, shift, meta, then `mouse<button>`.
 const MODIFIERS = ['ctrl', 'alt', 'shift', 'meta'] as const;
 type Modifier = (typeof MODIFIERS)[number];
 
@@ -97,7 +97,7 @@ export const bindMatches = (bind: Bind, event: MouseEventLike): boolean =>
   event.shiftKey === bind.shift &&
   event.metaKey === bind.meta;
 
-/** Why the binding cannot be stored, or null when it is free (S33 R2). */
+/** Why the binding cannot be stored, or null when it is free. */
 export const bindConflict = (bind: Bind): string | null => {
   if (bind.button !== 0) {
     return null;

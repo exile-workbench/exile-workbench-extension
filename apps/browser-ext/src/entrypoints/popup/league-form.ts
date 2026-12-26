@@ -1,4 +1,4 @@
-// The popup's league fields of an extension with no paired program: per game a select over the trade site's list, or a text field with Save where that list is missing. DOM only: league-view decides the league, popup-view stores the pick. Exports leagueFields.
+// The popup's league fields of an extension with no paired program: per game a select over the trade site's list, or a text field with Save where that list is missing. DOM only: league-view decides the league, popup-view stores the pick.
 import type { LeagueChoice, LeaguePick, LeagueSection } from './league-view.ts';
 import { element, FOCUS_KEY } from './settings-form.ts';
 

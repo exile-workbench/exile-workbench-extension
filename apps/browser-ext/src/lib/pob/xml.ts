@@ -1,4 +1,4 @@
-// S33 R3: the PoB build XML read without DOMParser (an MV3 service worker has none): a small strict XML reader that refuses a DOCTYPE, CDATA, processing instructions past the prolog and every entity but the five predefined ones, then the PoB model pobb.in renders from, parsed by the contracts schema.
+// The PoB build XML read without DOMParser (an MV3 service worker has none): a small strict XML reader that refuses a DOCTYPE, CDATA, processing instructions past the prolog and every entity but the five predefined ones, then the PoB model pobb.in renders from, parsed by the contracts schema.
 import { parseWith, type Result } from '@exile-workbench/contracts';
 import { PobBuildSchema } from '@exile-workbench/contracts/browser-ext';
 import type {
@@ -394,7 +394,7 @@ const activeSpecOf = (root: XmlElement, count: number): number => {
 
 /**
  * The build pobb.in renders, or `not-a-pob-code` when the XML is malformed, not a build of `dialect`'s PoB (PoB1 by
- * default; S33 R12 passes PoB2's), or past the schema's bounds.
+ * default), or past the schema's bounds.
  */
 export const parsePobXml = (
   xml: string,

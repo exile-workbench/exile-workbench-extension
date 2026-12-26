@@ -1,4 +1,4 @@
-// @layer unit. S32 R15, R17, AC16: the filter helper on the trade page markup in happy-dom, on a fake clock and fake timers through its seam.
+// @layer unit. The filter helper on the trade page markup in happy-dom, on a fake clock and fake timers through its seam.
 import { afterEach, describe, expect, it } from 'vitest';
 import poe1Markup from '../../../test/fixtures/trade/toggle-poe1.html?raw';
 import poe2Markup from '../../../test/fixtures/trade/toggle-poe2.html?raw';
@@ -60,7 +60,7 @@ const loadPage = (markup: string, selector: string) => {
 const PAGES = [
   { game: 'PoE1', markup: poe1Markup, selector: TOGGLE_SELECTORS.trade },
   {
-    game: 'PoE2 (unrecorded markup, PoE1 selector, A-S32-7)',
+    game: 'PoE2 (unrecorded markup, PoE1 selector)',
     markup: poe2Markup,
     selector: TOGGLE_SELECTORS.trade2,
   },

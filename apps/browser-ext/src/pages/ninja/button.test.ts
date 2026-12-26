@@ -1,4 +1,4 @@
-// @layer unit. S33 R13, AC12: the "Create Filter" button on the recorded poe.ninja PoE1 economy page in happy-dom: exactly one, after the site's client-side navigation too, disabled with its reason on a tab with no rule, opened only by a trusted click, the observer off while the page is hidden.
+// @layer unit. The "Create Filter" button on the recorded poe.ninja PoE1 economy page in happy-dom: exactly one, after the site's client-side navigation too, disabled with its reason on a tab with no rule, opened only by a trusted click, the observer off while the page is hidden.
 import type { ExtMessage } from '@exile-workbench/contracts/browser-ext';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import pageMarkup from '../../../test/fixtures/ninja/page-poe1-economy.html?raw';

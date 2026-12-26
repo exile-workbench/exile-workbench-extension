@@ -1,4 +1,4 @@
-// @layer unit. S32 R7, AC6: the pairing handler over the real daemon client, a fake fetch, a hand-driven deadline clock and WXT's in-memory storage.
+// @layer unit. The pairing handler over the real daemon client, a fake fetch, a hand-driven deadline clock and WXT's in-memory storage.
 import type { Status } from '@exile-workbench/contracts';
 import type { PairAnswer } from '@exile-workbench/contracts/browser-ext';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';

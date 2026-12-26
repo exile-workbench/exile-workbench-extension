@@ -1,4 +1,4 @@
-// The popup's league section with no paired program, DOM-free: what is kept is shown at once, the site's lists are read behind it once per opening, and a league the site dropped is replaced for good once its note was on screen. Exports readLeagueSection, createLeagueKeeper.
+// The popup's league section with no paired program, DOM-free: what is kept is shown at once, the site's lists are read behind it once per opening, and a league the site dropped is replaced for good once its note was on screen.
 import type { Game } from '@exile-workbench/contracts';
 import { leagueListsDue, readOwnLeague, type OwnLeague } from '../../worker/own-league.ts';
 import { readLeaguePicks, writeLeaguePicks } from '../../worker/state.ts';

@@ -1,4 +1,4 @@
-// @layer unit. S33 AC3 (the pure part): decodePob turns the four copied pobb.in codes into XML and answers not-a-pob-code for anything else, the inflate cap included.
+// @layer unit. decodePob turns the four copied pobb.in codes into XML and answers not-a-pob-code for anything else, the inflate cap included.
 import { readFixture } from '@exile-workbench/config/testing';
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';

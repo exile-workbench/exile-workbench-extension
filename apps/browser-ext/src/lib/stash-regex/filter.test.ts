@@ -1,4 +1,4 @@
-// @layer module. S33 R16, AC14, AC15: buildCategoryFilter's output run through gameSearchMatches over the full Ctrl+C block of every item of the recorded oils, scarabs and divination-card tabs in both scopes (the built tables, read from disk; skipped by name where a vendor/ submodule is not filled, failed where a tracked recorded source is missing or changed), and the split at the field length on an inline tab.
+// @layer module. buildCategoryFilter's output run through gameSearchMatches over the full Ctrl+C block of every item of the recorded oils, scarabs and divination-card tabs in both scopes (the built tables, read from disk; skipped by name where a vendor/ submodule is not filled, failed where a tracked recorded source is missing or changed), and the split at the field length on an inline tab.
 import { join } from 'node:path';
 import { readFixture } from '@exile-workbench/config/testing';
 import { parseJsonText } from '@exile-workbench/contracts';
@@ -114,7 +114,7 @@ const blockOf = (db: ItemDb, tab: Tab, name: string): readonly string[] => {
   });
 };
 
-/** AC14 over one output: what it lights that it must not. Empty arrays everywhere = the check passes. */
+/** What one output lights that it must not. Empty arrays everywhere = the check passes. */
 const ac14Findings = (args: {
   readonly filter: CategoryFilter;
   readonly db: ItemDb;
@@ -336,7 +336,7 @@ const syntheticData = (): {
 };
 
 describe('buildCategoryFilter', () => {
-  it('a 12-item selection over 250 characters splits into numbered parts each within the field and each passing the AC14 check', () => {
+  it('a 12-item selection over 250 characters splits into numbered parts each within the field and each lighting nothing it must not', () => {
     const { data, names, corpus } = syntheticData();
     const selected = new Set<string>(SELECTED);
     expect(SELECTED.map((n) => `^${n}$`).join('|').length).toBeGreaterThan(FIELD_LENGTH);

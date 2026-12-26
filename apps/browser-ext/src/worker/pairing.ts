@@ -1,4 +1,4 @@
-// The Hub's pair message (S32 R7): a loopback origin and a strict message, the daemon proved by /status and the token by /bank/identities, then only a pending pairing the user confirms in the popup.
+// The Hub's pair message: a loopback origin and a strict message, the daemon proved by /status and the token by /bank/identities, then only a pending pairing the user confirms in the popup.
 import { parseWith } from '@exile-workbench/contracts';
 import { PairMessageSchema } from '@exile-workbench/contracts/browser-ext';
 import type { PairAnswer, PairRefusal } from '@exile-workbench/contracts/browser-ext';
@@ -13,13 +13,13 @@ export type PairDeps = {
   readonly log: (line: string) => void;
 };
 
-/** What the worker knows of an external message's sender: only its origin is trusted (R7). */
+/** What the worker knows of an external message's sender: only its origin is trusted. */
 export type PairSender = { readonly origin?: string | undefined };
 
 // The Hub's own pages, on either loopback name; the port is read, the host is never reused.
 const HUB_ORIGIN = /^http:\/\/(?:127\.0\.0\.1|localhost):(\d{1,5})$/u;
 
-// Both reads go to 127.0.0.1 whatever loopback name the page used (R7), so the stored origin is the one state.ts accepts.
+// Both reads go to 127.0.0.1 whatever loopback name the page used, so the stored origin is the one state.ts accepts.
 const daemonOrigin = (origin: string | undefined): string | null => {
   const port = origin === undefined ? undefined : HUB_ORIGIN.exec(origin)?.[1];
   return port === undefined ? null : `http://127.0.0.1:${port}`;
@@ -85,7 +85,7 @@ const refusalOf = async (
 
 /**
  * Answers the Hub's `pair` message from `chrome.runtime.onMessageExternal`. A refusal writes nothing; success writes
- * only `ew.pairing.pending` (a newer pair replaces it), never `ew.pairing`: the popup's Confirm does (R7, R16).
+ * only `ew.pairing.pending` (a newer pair replaces it), never `ew.pairing`: the popup's Confirm does.
  * The answer never carries the token. A storage refusal of the pending write answers `storage-failed`.
  */
 export const handlePair = async (

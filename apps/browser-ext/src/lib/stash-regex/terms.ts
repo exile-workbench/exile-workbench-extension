@@ -1,4 +1,4 @@
-// S33 R15: a stash-search term (a literal with optional line anchors), how it renders and what it costs, and the positional n-gram index (2-, 3- and 4-grams of every line) that answers "does any line outside this set contain the term" without a scan (`pts: src/lib/stash-regex.ts`, written new).
+// A stash-search term (a literal with optional line anchors), how it renders and what it costs, and the positional n-gram index (2-, 3- and 4-grams of every line) that answers "does any line outside this set contain the term" without a scan.
 import { escapeRegex } from '../stats/db.ts';
 
 /** How a term carrying a space is written: the whole query in quotes (the default), or `\s`. */

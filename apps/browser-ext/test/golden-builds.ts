@@ -1,4 +1,4 @@
-// S33 R3, R5: the old extension's frozen golden output read beside its decoded build, and each golden target turned into the click the page reports (target and selects); shared by the resolver's test and the golden parity test.
+// The golden output of the old extension (fixtures/golden/CAPTURE.md) read beside its decoded build, and each golden target turned into the click the page reports (target and selects); shared by the resolver's test and the golden parity test.
 import { readFixture } from '@exile-workbench/config/testing';
 import { parseJsonText } from '@exile-workbench/contracts';
 import { undecoratedName } from '@exile-workbench/contracts/foulborn';

@@ -1,4 +1,4 @@
-// S33 R3, R4, R8, R12: the worker's answer to a pobb.in click: the build read once from pobb.in's /raw, the clicked item or gem resolved, its PoE1 or PoE2 trade query built for the daemon's league of that game (unpaired: the user's own, own-league.ts), then the grant (grant.ts, one family limiter for both games); every failure a plain-text toast and no grant.
+// The worker's answer to a pobb.in click: the build read once from pobb.in's /raw, the clicked item or gem resolved, its PoE1 or PoE2 trade query built for the daemon's league of that game (unpaired: the user's own, own-league.ts), then the grant (grant.ts, one family limiter for both games); every failure a plain-text toast and no grant.
 import { LeagueIdSchema, type Game, type Result } from '@exile-workbench/contracts';
 import {
   CONTROL_CHARACTERS_ALL,
@@ -27,7 +27,7 @@ import type { OwnLeague } from './own-league.ts';
 
 export type SearchMessage = Extract<ExtMessage, { kind: 'search' }>;
 
-/** The members of `runtime.MessageSender` the search reads; the sender's page was checked by the router (S33 R18). */
+/** The members of `runtime.MessageSender` the search reads; the sender's page was checked by the router. */
 export type SearchSender = {
   readonly tab?:
     | {
@@ -68,7 +68,7 @@ export type SearchDeps = {
   readonly grant: GrantDeps;
 };
 
-/** R3: one read, no retry. */
+/** One read, no retry. */
 const RAW_TIMEOUT_MS = 10_000;
 const POBBIN_ORIGIN = 'https://pobb.in';
 // decodePob refuses a code over 8 Mi characters; a code is ASCII, so 1 KiB over that is only whitespace or junk.
@@ -152,7 +152,7 @@ const readCapped = async (res: Response): Promise<Raw> => {
 };
 
 /**
- * R3: one GET, no cookies, bounded by `RAW_TIMEOUT_MS` body included. `redirect: 'error'` refuses every redirect,
+ * One GET, no cookies, bounded by `RAW_TIMEOUT_MS` body included. `redirect: 'error'` refuses every redirect,
  * so no other origin is ever asked; the content type is not read, the decoder judges the text.
  */
 const fetchRaw = async (message: SearchMessage, deps: SearchDeps): Promise<Raw> => {
@@ -201,7 +201,7 @@ const ownLeague = ({ league, gone, assumed }: OwnLeague): League => {
     : { name: league };
 };
 
-// R8 (R12 for PoE2): the daemon's league of the build's game, else the last one kept.
+// The daemon's league of the build's game, else the last one kept.
 const leagueOf = async (deps: SearchDeps, game: Game): Promise<League | null> => {
   const own = await deps.ownLeague(game);
   if (own !== null) {
@@ -219,7 +219,7 @@ const noLeagueToast = (game: Game): string =>
   game === 'poe2' ? SEARCH_TOAST.noLeaguePoe2 : SEARCH_TOAST.noLeague;
 
 // Everything a search needs besides the build, each read failing closed with its own toast before pobb.in is asked.
-// A league that is not a contracts LeagueId (`..`, a slash, a control character) is no league (S33 R8, R12).
+// A league that is not a contracts LeagueId (`..`, a slash, a control character) is no league.
 const prepare = async (deps: SearchDeps, game: Game): Promise<Readiness> => {
   let league;
   try {
@@ -274,7 +274,7 @@ const buildQuery = (resolved: Resolved, data: SearchData, settings: Settings): B
   };
 };
 
-// S33 R12: the PoE2 query, or a PoE2 kind refused in words.
+// The PoE2 query, or a PoE2 kind refused in words.
 const poe2Built = (
   resolved: Resolved,
   data: SearchData,
@@ -335,7 +335,7 @@ const searchTab = async (
     return rawFailure(raw);
   }
   const xml = await decodePob(raw.text);
-  // S33 R12: a PoE2 page's build is read as PoB2's export, so a PoB1 build behind it is refused, never searched.
+  // A PoE2 page's build is read as PoB2's export, so a PoB1 build behind it is refused, never searched.
   const dialect = game === 'poe2' ? POE2_DIALECT : undefined;
   const build = xml.ok ? parsePobXml(xml.value, dialect) : xml;
   if (!build.ok) {
@@ -366,7 +366,7 @@ const searchTab = async (
 };
 
 /**
- * S33 R3-R8: the answer to one `search` from a pobb.in tab (the router checked its sender). One search per tab at a
+ * The answer to one `search` from a pobb.in tab (the router checked its sender). One search per tab at a
  * time: a click while one is pending answers `SEARCH_TOAST.busy` at once and sends nothing.
  */
 export const handleSearch = async (

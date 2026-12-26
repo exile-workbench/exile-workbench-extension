@@ -1,4 +1,4 @@
-// @layer unit. S33 R4, R12: tradeUrl, the PoE1 and PoE2 search URLs with the league and the query encoded, the length bound.
+// @layer unit. tradeUrl, the PoE1 and PoE2 search URLs with the league and the query encoded, the length bound.
 import { describe, expect, it } from 'vitest';
 import { TRADE_SITE_ORIGIN } from '../../worker/family.ts';
 import type { TradeQuery } from './query.ts';
@@ -31,7 +31,7 @@ describe('tradeUrl', () => {
     expect(parsed.searchParams.get('q')).toBe(json);
   });
 
-  it(`poe2 builds ${TRADE_SITE_ORIGIN}/trade2/search/poe2/<league>?q=<json> with the league encoded (S33 R12)`, () => {
+  it(`poe2 builds ${TRADE_SITE_ORIGIN}/trade2/search/poe2/<league>?q=<json> with the league encoded`, () => {
     const url = tradeUrl('poe2', 'Dawn of the Hunt', query('Spark'));
 
     const json =

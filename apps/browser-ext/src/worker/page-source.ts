@@ -1,4 +1,4 @@
-// S32 R14, S33 R6, R18: the one rule for "this URL is that page": the origin compared whole (scheme, host and port) and the path starting with one of the page's prefixes; the sender rule of every content-script message, the poe.ninja page and the trade URL a grant may open are built from it. Exports atPage, senderPageUrl.
+// The one rule for "this URL is that page": the origin compared whole (scheme, host and port) and the path starting with one of the page's prefixes; the sender rule of every content-script message, the poe.ninja page and the trade URL a grant may open are built from it.
 
 /**
  * True when `url` parses, its origin equals `origin` exactly and its path starts with one of `prefixes`; a host that

@@ -1,4 +1,4 @@
-// @layer unit. S33 R15: the game's search model on inline item blocks: per-line case-insensitive matching, AND-ed space terms, quote-wrapping only at both ends, and the universal header lines every item prints.
+// @layer unit. The game's search model on inline item blocks: per-line case-insensitive matching, AND-ed space terms, quote-wrapping only at both ends, and the universal header lines every item prints.
 import { describe, expect, it } from 'vitest';
 import { gameSearchMatches, renderItemBlock, UNIVERSAL_LINES } from './game-search.ts';
 

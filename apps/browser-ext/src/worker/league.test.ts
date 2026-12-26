@@ -1,4 +1,4 @@
-// @layer unit. S33 R8, R14: the worker's PoE1 league from the daemon's /status, then the kept leagues, never rejecting.
+// @layer unit. The worker's PoE1 league from the daemon's /status, then the kept leagues, never rejecting.
 import type { Status } from '@exile-workbench/contracts';
 import { describe, expect, it } from 'vitest';
 import { createLeagues, type LeagueDeps } from './league.ts';

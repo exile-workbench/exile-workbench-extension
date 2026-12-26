@@ -1,4 +1,4 @@
-// S33 R4: an item's PoE1 trade query from its matched stat filters and the settings: status, the stat group, name and type, the timeless jewel's bare name and exact seed, the magic base, links, item level, quality, corrupted, influences and rarity (`pts: src/lib/query-build.ts:52-127`, `search.ts:54-62`, `:205-238`, `:274-281`, written new).
+// An item's PoE1 trade query from its matched stat filters and the settings: status, the stat group, name and type, the timeless jewel's bare name and exact seed, the magic base, links, item level, quality, corrupted, influences and rarity.
 import type { Result } from '@exile-workbench/contracts';
 import { undecoratedName } from '@exile-workbench/contracts/foulborn';
 import type { BaseTypes } from '../game-data/tables.ts';
@@ -20,7 +20,7 @@ type StatGroup = {
   readonly value?: { readonly min: number };
 };
 
-/** The `q` of a trade search URL. Members are built in the old extension's order, so its JSON text equals the old one. */
+/** The `q` of a trade search URL. The order of the members is pinned by the golden files. */
 export type TradeQuery = {
   readonly query: {
     readonly status: { readonly option: Settings['listingMode'] };
@@ -201,7 +201,7 @@ const group = (members: readonly Member[]): FilterGroup =>
 
 const UNIQUE_RARITIES: readonly string[] = ['UNIQUE', 'RELIC'] as const;
 const isUnique = (item: QueryItem): boolean => UNIQUE_RARITIES.includes(item.rarity);
-/** PoB keeps the game's "Foulborn " before a mutated unique's name; the site reads the mutation from its own filter (S23 R14). */
+/** PoB keeps the game's "Foulborn " before a mutated unique's name; the site reads the mutation from its own filter. */
 const isFoulborn = (item: QueryItem): boolean =>
   isUnique(item) && item.name !== null && undecoratedName(item.name) !== item.name;
 

@@ -1,4 +1,4 @@
-// @layer unit. S33 Task 3 (R20): the stats table's rules on inline APT records (negation, multi-line joining, implied value, the (Local) select, curated ids, pipe option ids, area mods, wrapper order) and the fallback list's cut.
+// @layer unit. The stats table's rules on inline APT records (negation, multi-line joining, implied value, the (Local) select, curated ids, pipe option ids, area mods, wrapper order) and the fallback list's cut.
 import { describe, expect, it } from 'vitest';
 import type { JsonRecord } from './json-shape.ts';
 import { buildFallbackStats, buildStatsTable } from './stats.ts';

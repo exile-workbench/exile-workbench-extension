@@ -1,4 +1,4 @@
-// @layer unit. S33 R3: the strict XML reader (no DOMParser in an MV3 service worker) and the PoB build read from it, on hand-written XML and the four copied builds.
+// @layer unit. The strict XML reader (no DOMParser in an MV3 service worker) and the PoB build read from it, on hand-written XML and the four copied builds.
 import { readFixture } from '@exile-workbench/config/testing';
 import type { PobBuild } from '@exile-workbench/contracts/browser-ext';
 import fc from 'fast-check';

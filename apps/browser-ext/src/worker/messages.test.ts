@@ -1,4 +1,4 @@
-// @layer unit. S32 R9, R14, AC8 (the unit part), AC15, S33 R1, R18, AC16: the worker's content-script message handler over WXT's in-memory storage, its page handlers recording spies.
+// @layer unit. The worker's content-script message handler over WXT's in-memory storage, its page handlers recording spies.
 import { beforeEach, describe, expect, it } from 'vitest';
 import { fakeBrowser } from 'wxt/testing/fake-browser';
 import type { ExtMessage } from '@exile-workbench/contracts/browser-ext';

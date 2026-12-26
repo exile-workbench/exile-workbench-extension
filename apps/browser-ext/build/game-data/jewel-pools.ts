@@ -1,4 +1,4 @@
-// The jewel pools (R20): which trade stat hashes each jewel family can roll, from PoB's ModJewel.lua, ModJewelAbyss.lua and ModJewelCluster.lua. Exports buildJewelPools, JEWEL_FILES. Output type in src/lib/game-data/tables.ts.
+// The jewel pools: which trade stat hashes each jewel family can roll, from PoB's ModJewel.lua, ModJewelAbyss.lua and ModJewelCluster.lua.
 import type { JewelFamily, JewelPools } from '../../src/lib/game-data/tables.ts';
 
 /** PoB's file per family, under `vendor/pob1/src/Data/`. */

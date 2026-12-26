@@ -1,4 +1,4 @@
-// S33 R3, R9: PoB's colour codes (`^x` with six hex digits, or `^` with one digit; `pts: src/lib/pob-xml.ts:77-80`), shown in PoB and never on pobb.in or the trade site: the one pattern the XML reader, the mod-line reader and the page's toast strip or test. Exports holdsColourCode, stripColourCodes.
+// PoB's colour codes (`^x` with six hex digits, or `^` with one digit), shown in PoB and never on pobb.in or the trade site: the one pattern the XML reader, the mod-line reader and the page's toast strip or test.
 
 const COLOUR_CODE = /\^(?:x[\dA-Fa-f]{6}|\d)/gu;
 

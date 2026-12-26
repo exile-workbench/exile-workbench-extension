@@ -1,4 +1,4 @@
-// @layer unit. S33 R10, AC9 (the resolve part): the one settings table (contracts' stored rows joined with the popup's labels) and resolveSettings, which never throws and falls back per setting.
+// @layer unit. The one settings table (contracts' stored rows joined with the popup's labels) and resolveSettings, which never throws and falls back per setting.
 import { STORED_SETTINGS } from '@exile-workbench/contracts/browser-ext';
 import { describe, expect, it } from 'vitest';
 import { resolveSettings, SETTING_LABELS } from './settings.ts';
@@ -23,7 +23,7 @@ const joinedTable = (): readonly object[] => {
   });
 };
 
-// The old extension's defaults (`pts: src/lib/settings.ts:8-105`), written out.
+// The defaults, written out.
 const OLD_DEFAULTS = {
   clickBind: 'mouse1',
   listingMode: 'securable',

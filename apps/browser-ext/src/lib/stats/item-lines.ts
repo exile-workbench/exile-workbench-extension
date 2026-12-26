@@ -1,4 +1,4 @@
-// S33 R4: an item's PoB text read into its header, its mod lines with their tags and roll fractions, and the item flags the query uses (pts: src/lib/item-parse.ts, written new).
+// An item's PoB text read into its header, its mod lines with their tags and roll fractions, and the item flags the query uses.
 import { holdsColourCode } from '../pob/colour-code.ts';
 import { itemHeader } from '../pob/targets.ts';
 import type { ModLine, ParsedItem, Rarity } from './types.ts';
@@ -235,7 +235,7 @@ const modsOf = (visible: readonly Visible[]): ModLine[] => {
   return mods;
 };
 
-/** An item's PoB text (Task 4's `PobItem.text`, tags kept) read into its header, mods and flags; never throws. */
+/** An item's PoB text (`PobItem.text`, tags kept) read into its header, mods and flags; never throws. */
 export const parseItemText = (text: string): ParsedItem => {
   const lines = joinWrapped(
     text

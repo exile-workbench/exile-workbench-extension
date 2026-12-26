@@ -1,4 +1,4 @@
-// @layer unit. S33 R9, R5: the answer's item name against every entry of the four golden builds (the old extension's printed name), and the golden unmatched lines as the worker passes them on.
+// @layer unit. The answer's item name and the unmatched lines against every entry of the four golden builds.
 import { CONTROL_CHARACTERS } from '@exile-workbench/contracts/browser-ext';
 import { describe, expect, it } from 'vitest';
 import { join } from 'node:path';
@@ -13,7 +13,7 @@ import { searchItemName } from './item-name.ts';
 import { queryItemOf } from './query.ts';
 import { resolveTarget } from './targets.ts';
 
-// The magic bases the build bundles: Task 3's derivation over vendor/apt's items.ndjson.
+// The magic bases the build bundles, derived from vendor/apt's items.ndjson.
 const aptBases = (): BaseTypes => {
   const path = 'vendor/apt/renderer/public/data/en/items.ndjson';
   const bytes = readRepoBytes(join(repoRoot(), path));

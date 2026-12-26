@@ -1,4 +1,4 @@
-// S33 R12, R20: the worker's bundled game data (PoE1's, and PoE2's twins on the first PoE2 search), read from the extension's own data/ folder (made by the build's game-data step) at most once per worker lifetime and only when a message needs it; a failed load is forgotten, so the next message tries again. Exports createGameData.
+// The worker's bundled game data (PoE1's, and PoE2's twins on the first PoE2 search), read from the extension's own data/ folder (made by the build's game-data step) at most once per worker lifetime and only when a message needs it; a failed load is forgotten, so the next message tries again.
 import type {
   BaseTypes,
   FallbackStats,
@@ -115,7 +115,7 @@ const stashOnce = (deps: GameDataDeps): (() => Promise<StashRegexData>) =>
     return prepareStashRegexData({ itemDb, noiseCorpus });
   });
 
-// S33 R12: PoE2 has no jewel pools and no recorded fallback list; its rules restrict nothing by pool.
+// PoE2 has no jewel pools and no recorded fallback list; its rules restrict nothing by pool.
 const NO_POOLS = { families: { abyss: [], jewel: [], cluster: [] } } as const;
 
 /** The worker's data: nothing is read at worker start, each set on its first use. */

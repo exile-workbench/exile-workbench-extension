@@ -1,4 +1,4 @@
-// @layer unit. S33 R4 (the query rules): buildItemQuery and buildGemQuery against hand-built items and the old extension's frozen golden output (every gem entry, the non-stat part of every item entry).
+// @layer unit. buildItemQuery and buildGemQuery against hand-built items and the old extension's frozen golden output (every gem entry, the non-stat part of every item entry).
 import { readFixture } from '@exile-workbench/config/testing';
 import { parseJsonText } from '@exile-workbench/contracts';
 import type { PobBuild, PobGem } from '@exile-workbench/contracts/browser-ext';
@@ -100,7 +100,7 @@ const itemTarget = (golden: Golden, entry: GoldenEntry): ClickTarget => {
   return { socketIndex: num(field(entry.target, 'socketIndex')), socketCount: last + 1 };
 };
 
-// The golden query's stat filters as the matcher's filters: the stat part the matcher (Task 5) owns.
+// The golden query's stat filters as the matcher's filters: the stat part the matcher owns.
 const goldenFilters = (query: unknown): StatFilter[] =>
   list(field(list(field(field(query, 'query'), 'stats'))[0], 'filters')).map((f) => {
     const value = field(f, 'value');
@@ -114,7 +114,7 @@ const goldenFilters = (query: unknown): StatFilter[] =>
     };
   });
 
-// The magic bases the build bundles: Task 3's derivation over vendor/apt's items.ndjson.
+// The magic bases the build bundles, derived from vendor/apt's items.ndjson.
 const aptBases = (): BaseTypes => {
   const path = 'vendor/apt/renderer/public/data/en/items.ndjson';
   const bytes = readRepoBytes(join(repoRoot(), path));

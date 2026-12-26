@@ -1,4 +1,4 @@
-// @layer unit. S33 R12, S6 R14 (second amendment of 13.12.2026): the id a class-gated PoE2 line takes on a unique weapon, as ee2/0013 decides it for the daemon and the overlay.
+// @layer unit. The id a class-gated PoE2 line takes on a unique weapon, as ee2/0013 decides it for the daemon and the overlay.
 import { describe, expect, it } from 'vitest';
 import type { StatEntry } from '../game-data/tables.ts';
 import type { DbQuery } from '../stats/db.ts';

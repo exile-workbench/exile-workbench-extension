@@ -1,4 +1,4 @@
-// The popup's DOM glue (S32 R16, S33 R10): builds the deps, renders popup-view's model with plain DOM and text nodes only, and runs one action at a time. No logic lives here.
+// The popup's DOM glue: builds the deps, renders popup-view's model with plain DOM and text nodes only, and runs one action at a time. No logic lives here.
 import { createDaemonClient } from '../../worker/daemon-client.ts';
 import { refreshLeagueLists } from '../../worker/own-league.ts';
 import { onPendingChanged } from '../../worker/state.ts';
@@ -23,7 +23,7 @@ type Slots = {
   readonly body: HTMLElement;
 };
 
-// Confirm is bound to the request the rendered model showed (S32 R7): a replaced request is never stored unread.
+// Confirm is bound to the request the rendered model showed: a replaced request is never stored unread.
 const actionsFor = (model: PopupModel) =>
   ({
     confirm: async (deps: PopupDeps) => await confirm(deps, model.request?.pending ?? null),

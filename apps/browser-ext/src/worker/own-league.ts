@@ -1,4 +1,4 @@
-// The league of an extension with no paired program: the trade site's own lists, asked from the user's browser by the popup or a click and at most once a day, the user's pick per game, and the default by contracts' one league chooser. Exports ownLeagueOf, readOwnLeague, leagueListsDue, refreshLeagueLists, leagueForClick.
+// The league of an extension with no paired program: the trade site's own lists, asked from the user's browser by the popup or a click and at most once a day, the user's pick per game, and the default by contracts' one league chooser.
 import {
   challengeLeagueOf,
   LeagueIdSchema,

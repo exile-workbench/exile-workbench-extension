@@ -1,4 +1,4 @@
-// @layer unit. S32 R11, R12, AC11, AC13 (the unit part): the tap over the real daemon client, a fake fetch, a hand-driven deadline clock and WXT's in-memory storage.
+// @layer unit. The tap over the real daemon client, a fake fetch, a hand-driven deadline clock and WXT's in-memory storage.
 import { BankObserveRequestSchema, parseJson } from '@exile-workbench/contracts';
 import type { BankObserveRequest } from '@exile-workbench/contracts';
 import { beforeEach, describe, expect, it } from 'vitest';
@@ -172,7 +172,7 @@ describe('tap', () => {
     expect(h.lines).toEqual(['observe dropped (down): family=search status=429']);
   });
 
-  it('the event filter names exactly the three API patterns of S32 R2', () => {
+  it('the event filter names exactly the three trade API patterns', () => {
     expect(TRADE_API_URLS).toEqual([
       `${GGG}/api/trade/*`,
       `${GGG}/api/trade2/*`,

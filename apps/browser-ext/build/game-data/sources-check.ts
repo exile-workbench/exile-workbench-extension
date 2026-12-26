@@ -1,4 +1,4 @@
-// S33 Task 1 (D-S33-6, R20): checkSources, the check a game-data build runs before using the recorded sources (`sources/`, tracked in git): each listed file present and equal to its sha256 in `sources.sha256.json`.
+// checkSources, the check a game-data build runs before using the recorded sources (`sources/`, tracked in git): each listed file present and equal to its sha256 in `sources.sha256.json`.
 import { createHash } from 'node:crypto';
 import { join } from 'node:path';
 

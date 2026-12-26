@@ -1,4 +1,4 @@
-// The item db (R20): every PoE1 item name with its class, its own lines and its avoid-only lines, from the recorded game items (sources/game-items.json), PoB's unique items, flavour texts and tattoos and APT's item names. Exports buildItemDb, readGameItems, readTattoos, readUniques, UNIQUE_FILES. Output type in src/lib/game-data/tables.ts.
+// The item db: every PoE1 item name with its class, its own lines and its avoid-only lines, from the recorded game items (sources/game-items.json), PoB's unique items, flavour texts and tattoos and APT's item names.
 import type { ItemDb } from '../../src/lib/game-data/tables.ts';
 import { isRecord, isStringArray, stringAt, type JsonRecord } from './json-shape.ts';
 import { readFlavours } from './poe2.ts';

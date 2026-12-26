@@ -1,4 +1,4 @@
-// S33 R13, R14, R18, AC13: the worker's side of the poe.ninja page: the sender rule, the tab's prices read from the daemon's dense pass (`GET /ninja/poe1/dense?league=<daemon league>` with the token; nothing goes to poe.ninja), the stash regex built here over the bundled tables, and `ew.ninjaFilter` read and written on the page's behalf.
+// The worker's side of the poe.ninja page: the sender rule, the tab's prices read from the daemon's dense pass (`GET /ninja/poe1/dense?league=<daemon league>` with the token; nothing goes to poe.ninja), the stash regex built here over the bundled tables, and `ew.ninjaFilter` read and written on the page's behalf.
 import type { NinjaPoe1Dense } from '@exile-workbench/contracts';
 import {
   StoredNinjaChoicesSchema,
@@ -20,16 +20,16 @@ import { ordinal } from '../lib/stash-regex/terms.ts';
 import type { DaemonClient, DenseOutcome } from './daemon-client.ts';
 import { atPage } from './page-source.ts';
 
-/** The poe.ninja page the ninja messages may come from: this origin, compared whole, and this path prefix (S33 R18). */
+/** The poe.ninja page the ninja messages may come from: this origin, compared whole, and this path prefix. */
 const NINJA_PAGE_ORIGIN = 'https://poe.ninja';
 const NINJA_PAGE_PREFIX = '/poe1/economy/';
 
-/** S33 R18, AC16: true only for a tab on `https://poe.ninja/poe1/economy/...`. */
+/** True only for a tab on `https://poe.ninja/poe1/economy/...`. */
 export const fromNinjaPage = (url: string | undefined): boolean =>
   atPage(url, NINJA_PAGE_ORIGIN, [NINJA_PAGE_PREFIX]);
 
 export type NinjaPricesDeps = {
-  /** The daemon client's dense read (the stored pairing, its token, a 401 removing it: S32 R8). */
+  /** The daemon client's dense read (the stored pairing, its token, a 401 removing it). */
   readonly dense: DaemonClient['ninjaDense'];
   /** The daemon's PoE1 league name, `''` when none is set, null when no program is paired. */
   readonly poe1League: () => Promise<string | null>;

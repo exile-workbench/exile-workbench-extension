@@ -1,4 +1,4 @@
-// @layer module. S33 Task 3 (R20, AC18): the game-data step over an in-memory disk (built, skipped, did-not-run), the stats table and jewel pools over the vendored APT and PoB files, and a whole build over the tracked recorded sources. A missing or changed recorded source fails (never skips); the two vendor-backed blocks skip, by name in the report, where a vendor/ submodule is not filled.
+// @layer module. The game-data step over an in-memory disk (built, skipped, did-not-run), the stats table and jewel pools over the vendored APT and PoB files, and a whole build over the tracked recorded sources. A missing or changed recorded source fails (never skips); the two vendor-backed blocks skip, by name in the report, where a vendor/ submodule is not filled.
 import { createHash } from 'node:crypto';
 import { join } from 'node:path';
 import { parseJsonText } from '@exile-workbench/contracts';
@@ -71,7 +71,7 @@ const itemsText = (): string =>
   ]
     .map((r) => JSON.stringify(r))
     .join('\n');
-// EE2's floors (S33 R12): 15 flasks and charms, 1000 other bases.
+// EE2's floors: 15 flasks and charms, 1000 other bases.
 const poe2ItemsText = (): string =>
   [
     ...Array.from({ length: 16 }, (_, i) => ({

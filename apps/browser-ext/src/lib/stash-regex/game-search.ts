@@ -1,6 +1,6 @@
-// S33 R15: the model of PoE1's stash search (a case-insensitive regex per line of the whole Ctrl+C block, a space ANDs terms unless the query is quote-wrapped) and the universal lines every item prints, which every pattern must miss (`pts: src/lib/item-text.ts`, written new).
+// The model of PoE1's stash search (a case-insensitive regex per line of the whole Ctrl+C block, a space ANDs terms unless the query is quote-wrapped) and the universal lines every item prints, which every pattern must miss.
 
-/** The PoE1 search field's length (`pts:` design spec iteration 10; poe.re's RegexResultBox agrees). */
+/** The PoE1 search field's length (poe.re's RegexResultBox agrees). */
 export const FIELD_LENGTH = 250;
 
 // Labels the Ctrl+C block prints before a value, lower-cased (awakened-poe-trade's client strings, GGG's item API
@@ -61,7 +61,7 @@ const SENTENCES = [
 ] as const;
 
 // The hyphenless trade tags of poe.ninja's currency tab a price note (`~b/o 5 alch`) can name. A hyphenated tag is left
-// out: banning it made patterns up to 26 characters longer (`pts:` measured), so its fragments stay legal.
+// out: banning it made patterns up to 26 characters longer (measured), so its fragments stay legal.
 const PRICE_TAGS = [
   ...['alch', 'alt', 'annul', 'aug', 'bauble', 'blessed', 'chance', 'chaos', 'chrome', 'divine'],
   ...['exalted', 'fusing', 'gcp', 'jewellers', 'mirror', 'portal', 'regal', 'regret', 'scour'],

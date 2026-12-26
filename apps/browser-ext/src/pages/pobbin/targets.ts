@@ -1,4 +1,4 @@
-// S33 R1: what a click on a pobb.in build page landed on (an equipped item, a tree jewel socket or a gem), the PoE2 clicks the page cannot search yet, the page's build id and its loadout selects; pure reads of the page DOM, which is hostile input (`pts: src/content.ts:19-69`, `src/lib/slots.ts`, written new).
+// What a click on a pobb.in build page landed on (an equipped item, a tree jewel socket or a gem), the PoE2 clicks the page cannot search yet, the page's build id and its loadout selects; pure reads of the page DOM, which is hostile input.
 import { CONTROL_CHARACTERS_ALL, type ExtMessage } from '@exile-workbench/contracts/browser-ext';
 import { SELECT_KIND } from '../../lib/pob/targets.ts';
 import { gameOf } from './game.ts';
@@ -7,7 +7,7 @@ type SearchMessage = Extract<ExtMessage, { kind: 'search' }>;
 type SearchTarget = SearchMessage['target'];
 type PageSelect = SearchMessage['selects'][number];
 
-// pobb.in's equipment class on `img.item` -> the PoB XML slot name (`pts: src/lib/slots.ts:2-7`).
+// pobb.in's equipment class on `img.item` -> the PoB XML slot name.
 const SLOT_CLASSES = {
   weapon1: 'Weapon 1',
   weapon2: 'Weapon 2',
@@ -46,7 +46,7 @@ const ITEM = 'img.item';
 // 13.12.2026, `test/fixtures/pobbin/PROVENANCE.md`).
 const SOCKET = 'img.item.socket';
 // pobb.in's own gem tooltip hook, recorded on every gem row inside the one `.columns-2xs`; the tooltip injects copies
-// at hover time (`pts: src/content.ts:35-44`, not recorded), so gems are counted inside that wrapper only.
+// at hover time, so gems are counted inside that wrapper only.
 const GEM = '[data-gem-id]';
 const GEM_SIDEBAR = '.columns-2xs';
 
@@ -106,9 +106,8 @@ export const poe2Unsupported = (event: { readonly target: EventTarget | null }):
   return targetOf(event, element.ownerDocument) === null ? POE2_UNSUPPORTED_SLOT_TEXT : null;
 };
 
-// pobb.in's id rule is 5 to 90 of [A-Za-z0-9_-], and a user paste lives at `/u/<user>/<id>` (`pts: src/lib/slots.ts:9-19`,
-// whose worker fetched `https://pobb.in/<the whole match>/raw`). A longer id is refused, never cut; a user name past the
-// message's alphabet (1 to 64 of [A-Za-z0-9_-]) is refused too, where the old script took any text without a slash.
+// pobb.in's id rule is 5 to 90 of [A-Za-z0-9_-], and a user paste lives at `/u/<user>/<id>`. A longer id is refused,
+// never cut; a user name past the message's alphabet (1 to 64 of [A-Za-z0-9_-]) is refused too.
 const BUILD_PATH = /^\/(?:u\/([A-Za-z0-9_-]{1,64})\/)?([A-Za-z0-9_-]{5,90})\/?$/u;
 const SITE_PAGE = /^(?:login|settings|api|pob)\b/u;
 
@@ -150,17 +149,16 @@ const nameOf = (select: HTMLSelectElement, position: number): string =>
     .map((text) => oneLine(text, MAX_SELECT_NAME))
     .find((text) => text !== '') ?? `select ${String(position + 1)}`;
 
-// An option's text as the page shows it, folded to one line; an empty text is left out, as the old script did.
+// An option's text as the page shows it, folded to one line; an empty text is left out.
 const optionTexts = (select: HTMLSelectElement): string[] =>
   [...select.options]
     .map((option) => oneLine(option.textContent, MAX_OPTION_TEXT))
     .filter((text) => text !== '');
 
 /**
- * The page's loadout `<select>`s (loadout, item set, skill set, tree spec): each one's name (its kind from the page's
- * label, else `name`, else `id`, else its position), its selected option's text and every option's text in page order; the worker picks the select whose
- * options match the build's set titles (`pts: src/content.ts:19-27`, `src/lib/search.ts:131-160`). A select with
- * no selected text, or with more options than the message carries, is not sent: it cannot name a set.
+ * The page's loadout `<select>`s (loadout, item set, skill set, tree spec), their options in page order; the worker
+ * picks the select whose options match the build's set titles. A select with no selected text, or with more options
+ * than the message carries, is not sent: it cannot name a set.
  */
 export const selectsOf = (doc: Document): PageSelect[] =>
   [...doc.querySelectorAll('select')]

@@ -1,4 +1,4 @@
-// The game-data step's composition root (S33 R20, AC18): wires the real disk into makeGameData for wxt.config.ts's build:before hook, so every `wxt build` (the package build and the e2e globalSetup) writes public/data/ first; a did-not-run outcome fails the build. Exports runGameData.
+// The game-data step's composition root: wires the real disk into makeGameData for wxt.config.ts's build:before hook, so every `wxt build` (the package build and the e2e globalSetup) writes public/data/ first; a did-not-run outcome fails the build.
 import { existsSync, readFileSync } from 'node:fs';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';

@@ -1,4 +1,4 @@
-// @layer unit. S33 R14, AC13: the tab's prices from the recorded dense fixture (packages/contracts/fixtures/ninja-poe1), the "no daemon price" answer, the league mismatch named; the tab table and the slug rule against the recorded poe.ninja page.
+// @layer unit. The tab's prices from the recorded dense fixture (packages/contracts/fixtures/ninja-poe1), the "no daemon price" answer, the league mismatch named; the tab table and the slug rule against the recorded poe.ninja page.
 import { readFixture } from '@exile-workbench/config/testing';
 import { NinjaPoe1DenseSchema, parseJson, type NinjaPoe1Dense } from '@exile-workbench/contracts';
 import type { StoredNinjaChoices } from '@exile-workbench/contracts/browser-ext';

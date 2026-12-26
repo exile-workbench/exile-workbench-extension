@@ -1,4 +1,4 @@
-// @layer module. S33 R5, AC4: every click target of the four recorded builds runs the worker's pipeline (decode, resolve, match, query, URL) through the defining files over the built game data and default settings, and equals the old extension's frozen output, except the differences ACCEPTED lists (fixtures/golden/NOTES.md gives each one's evidence). Skipped, by name, where a vendor/ submodule is not filled; a missing or changed tracked recorded source fails.
+// @layer module. Every click target of the four recorded builds runs the worker's pipeline (decode, resolve, match, query, URL) through the defining files over the built game data and default settings, and equals the old extension's frozen output, except the differences ACCEPTED lists (fixtures/golden/NOTES.md gives each one's evidence). Skipped, by name, where a vendor/ submodule is not filled; a missing or changed tracked recorded source fails.
 import { parseJsonText } from '@exile-workbench/contracts';
 import { beforeAll, describe, expect, it } from 'vitest';
 import type {
@@ -32,12 +32,11 @@ import {
 } from './golden-builds.ts';
 
 /**
- * A difference from the golden query that traces to the vendored stats table (vendor/apt's stats.ndjson) being newer
- * than the old extension's copy; NOTES.md holds each one's target in words and its evidence. `id`: the stat filter at
- * `filter` (its index in the golden's one stat group) now carries `to` instead of `from`. `moved`: the filter `id` now
- * stands at index `to` (the newer table no longer words its line as PoB does, so the fallback list matches it, and
- * fallback filters follow the table's). `foulborn`: the old extension searched the decorated name, which the trade
- * site refuses (S23 R14); the search now carries the bare name and the Foulborn filter. The url is the golden url's prefix with the changed query.
+ * A difference from the golden query, its evidence in NOTES.md. `id`: the stat filter at `filter` (its index in the
+ * golden's one stat group) carries `to` instead of `from`. `moved`: the filter `id` stands at index `to` (the vendored
+ * table words its line unlike PoB, so the fallback list matches it, and fallback filters follow the table's).
+ * `foulborn`: the golden holds the decorated name, which the trade site refuses; the search carries the bare name and
+ * the Foulborn filter. The url is the golden url's prefix with the changed query.
  */
 type Accepted =
   | {

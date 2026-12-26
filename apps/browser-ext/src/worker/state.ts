@@ -1,4 +1,4 @@
-// The worker's stored state (S32 data, R7, R8): the pairing, the leagues, an unpaired user's league picks and the trade site's lists in storage.local, the pending pairing in storage.session, each read at call time through its strict contracts schema; no module state.
+// The worker's stored state: the pairing, the leagues, an unpaired user's league picks and the trade site's lists in storage.local, the pending pairing in storage.session, each read at call time through its strict contracts schema; no module state.
 import { parseWith } from '@exile-workbench/contracts';
 import {
   StoredLeagueListsSchema,
@@ -12,7 +12,7 @@ import {
 } from '@exile-workbench/contracts/browser-ext';
 import { browser } from 'wxt/browser';
 
-/** How long a pending pairing waits for the user's Confirm (S32 R7). */
+/** How long a pending pairing waits for the user's Confirm. */
 export const PENDING_PAIRING_TTL_MS = 120_000;
 
 const PAIRING_KEY = 'ew.pairing';

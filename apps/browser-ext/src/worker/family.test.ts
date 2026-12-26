@@ -1,4 +1,4 @@
-// @layer unit. S32 R11, R17, AC10, AC11: the tap's path-to-family map and its pacing header filter, pure functions over webRequest's values.
+// @layer unit. The tap's path-to-family map and its pacing header filter, pure functions over webRequest's values.
 import { describe, expect, it } from 'vitest';
 import { familyOf, pacingHeaders, shouldObserve } from './family.ts';
 
@@ -6,7 +6,7 @@ const HOST = 'www.pathofexile.com';
 const GGG = `https://${HOST}`;
 
 describe('familyOf', () => {
-  it('the ten URLs of S32 AC10 answer search, search, fetch, exchange, history, trade-data, trade-data, skipped, skipped, skipped', () => {
+  it('ten trade-site URLs answer search, search, fetch, exchange, history, trade-data, trade-data, skipped, skipped, skipped', () => {
     const urls = [
       `${GGG}/api/trade2/search/poe2/Standard`,
       `${GGG}/api/trade/search/Standard`,

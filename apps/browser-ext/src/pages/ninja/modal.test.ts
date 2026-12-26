@@ -1,4 +1,4 @@
-// @layer unit. S33 R13, R14, AC12, AC13: the "Create Filter" modal in happy-dom over a worker double that runs the real generator on empty tables (so every part is the anchored names): one build per pause, numbered parts, raise the floor to one paste, Copy with its confirmation, the inseparable names, the no-price and league-mismatch texts.
+// @layer unit. The "Create Filter" modal in happy-dom over a worker double that runs the real generator on empty tables (so every part is the anchored names): one build per pause, numbered parts, raise the floor to one paste, Copy with its confirmation, the inseparable names, the no-price and league-mismatch texts.
 import type {
   ExtMessage,
   NinjaFilterAnswer,

@@ -1,4 +1,4 @@
-// @layer unit. S33 Task 3 (R20): what the noise corpus takes from each of its sources, on inline inputs.
+// @layer unit. What the noise corpus takes from each of its sources, on inline inputs.
 import { describe, expect, it } from 'vitest';
 import type { GameItems } from './items.ts';
 import { buildNoiseCorpus, readNoiseExtra } from './noise.ts';

@@ -1,4 +1,4 @@
-// @layer unit. S33 R20: the worker's bundled data is read on first use only, once per worker lifetime, and a failed read is retried by the next caller.
+// @layer unit. The worker's bundled data is read on first use only, once per worker lifetime, and a failed read is retried by the next caller.
 import { describe, expect, it } from 'vitest';
 import { createGameData, type GameDataDeps } from './game-data.ts';
 

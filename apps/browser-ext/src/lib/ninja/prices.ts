@@ -1,4 +1,4 @@
-// S33 R14, AC13: a poe.ninja tab's prices from the daemon's PoE1 dense pass (never from poe.ninja): the tab's block by its category rule, the unit rates from the Currency block, the page's league against the daemon's, and the texts the modal shows for each outcome.
+// A poe.ninja tab's prices from the daemon's PoE1 dense pass (never from poe.ninja): the tab's block by its category rule, the unit rates from the Currency block, the page's league against the daemon's, and the texts the modal shows for each outcome.
 import type { NinjaPricesAnswer, StoredNinjaChoices } from '@exile-workbench/contracts/browser-ext';
 import type { NinjaPoe1Dense } from '@exile-workbench/contracts';
 import { ordinal } from '../stash-regex/terms.ts';
@@ -14,7 +14,7 @@ export const PROGRAM_LINK = {
   href: 'https://github.com/exile-workbench/exile-workbench',
 } as const;
 
-/** What the modal says when the worker has no answer (S33 failure matrix, Ninja prices). */
+/** What the modal says when the worker has no answer. */
 export const UNAVAILABLE_TEXT = {
   'not-yet': 'Exile Workbench has no poe.ninja prices yet: try again in a minute',
   unpaired:
@@ -25,7 +25,7 @@ export const UNAVAILABLE_TEXT = {
   refused: 'Exile Workbench refused the price read: see its log',
 } as const satisfies Readonly<Record<Unavailable, string>>;
 
-/** R14: the mismatch named, never priced. */
+/** The mismatch named, never priced. */
 export const leagueMismatchText = (pageLeague: string, daemonLeague: string): string =>
   `This page shows the league "${pageLeague}", Exile Workbench prices "${daemonLeague}": open the ${daemonLeague} page of poe.ninja`;
 
@@ -65,7 +65,7 @@ const ratesOf = (dense: NinjaPoe1Dense): Rates => {
 
 /**
  * One row per name at its most valuable variant (a gem level, a card stack: one line of item text, so a name regex is
- * only as precise as the dearest variant, `pts: src/lib/ninja.ts:207-211`), most valuable first.
+ * only as precise as the dearest variant), most valuable first.
  */
 const byName = (lines: readonly PricedItem[]): readonly PricedItem[] => {
   const best = new Map<string, number>();

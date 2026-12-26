@@ -1,4 +1,4 @@
-// @layer unit. S32 R8, R12, AC7, AC13: the daemon client over a fake fetch and a hand-driven deadline clock; the pairing lives in WXT's in-memory storage.
+// @layer unit. The daemon client over a fake fetch and a hand-driven deadline clock; the pairing lives in WXT's in-memory storage.
 import type { Status } from '@exile-workbench/contracts';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { fakeBrowser } from 'wxt/testing/fake-browser';

@@ -1,4 +1,4 @@
-// @layer unit. S33 R3 (the pure part): resolveTarget against the old extension's frozen golden output of the four copied builds (1383 targets), the socket order, the gem rule and the refusals.
+// @layer unit. resolveTarget against the old extension's frozen golden output of the four copied builds (1383 targets), the socket order, the gem rule and the refusals.
 import type { PobBuild } from '@exile-workbench/contracts/browser-ext';
 import { beforeAll, describe, expect, it } from 'vitest';
 import {

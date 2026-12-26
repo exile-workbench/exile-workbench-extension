@@ -1,4 +1,4 @@
-// The stats table (APT's stats.ndjson slimmed, R20) and the fallback list (GGG's recorded data/stats, D-S33-6): buildStatsTable, buildFallbackStats. Output types in src/lib/game-data/tables.ts.
+// The stats table (APT's stats.ndjson slimmed) and the fallback list (GGG's recorded data/stats).
 import type {
   FallbackStats,
   StatEntry,
@@ -146,7 +146,7 @@ const gggTextById = (fallback: unknown): ReadonlyMap<string, string> => {
 
 /**
  * APT's stat records and GGG's recorded list -> the stats table, deduplicated, in source order. `keep` = the trade
- * groups kept: PoE1's by default; PoE2 (S33 R12) passes its own with EE2's records and no recorded list.
+ * groups kept: PoE1's by default; PoE2 passes its own with EE2's records and no recorded list.
  */
 export const buildStatsTable = (
   records: readonly JsonRecord[],

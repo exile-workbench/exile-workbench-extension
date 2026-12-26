@@ -1,4 +1,4 @@
-// S33 R13, R14, AC12, AC13: the "Create Filter" modal (state owner): a labelled <dialog> in a closed shadow root, the tab's daemon prices in the chosen unit, per-item ticks, the avoid scope, the regex the worker builds (asked once per pause in the user's changes, never per keystroke), numbered parts with Copy, raise the floor to fit one paste, and the inseparable names.
+// The "Create Filter" modal (state owner): a labelled <dialog> in a closed shadow root, the tab's daemon prices in the chosen unit, per-item ticks, the avoid scope, the regex the worker builds (asked once per pause in the user's changes, never per keystroke), numbered parts with Copy, raise the floor to fit one paste, and the inseparable names.
 import {
   NINJA_MAX_SELECTED,
   NinjaFilterAnswerSchema,

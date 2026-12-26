@@ -1,4 +1,4 @@
-// @layer unit. S33 R12: the game of a pobb.in build page, read from the recorded PoE2 and PoE1 pages in happy-dom, and the PoE2 page's clicks the content script refuses with a toast.
+// @layer unit. The game of a pobb.in build page, read from the recorded PoE2 and PoE1 pages in happy-dom, and the PoE2 page's clicks the content script refuses with a toast.
 import type { ExtMessage } from '@exile-workbench/contracts/browser-ext';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import poe1Markup from '../../../test/fixtures/pobbin/page-poe1.html?raw';

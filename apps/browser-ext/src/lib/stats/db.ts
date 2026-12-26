@@ -1,4 +1,4 @@
-// S33 R4: the stats-table pass of the matcher (Factory: createStatsDb builds the matcher index once per table): PoB-to-trade wording aliases, negation, implied values, (Local) ids by item class, jewel pools and the live-verified id overrides (pts: src/lib/stat-db.ts, written new).
+// The stats-table pass of the matcher (Factory: createStatsDb builds the matcher index once per table): PoB-to-trade wording aliases, negation, implied values, (Local) ids by item class, jewel pools and the live-verified id overrides.
 import type {
   JewelFamily,
   JewelPools,
@@ -35,7 +35,7 @@ type Candidate = {
 };
 
 /**
- * One game's matcher rules as data (S33 R12): the group order, the live-verified id and group overrides, the
+ * One game's matcher rules as data: the group order, the live-verified id and group overrides, the
  * PoB-to-trade wording aliases, the trigger-craft cooldown pair, and the jewel pool and implicit section of a base.
  * PoE1's are this file's constants; PoE2 passes its own table, so no rule of one game fires on the other.
  */
@@ -105,8 +105,8 @@ const ID_OVERRIDES: Readonly<Record<string, string>> = {
   'explicit.stat_308396001': 'explicit.stat_1177358866',
 } as const;
 
-// The trigger-spell bench craft: stat_1582781759 indexes only the old 4 s rolls and matches only by value.max; an
-// 8 s roll is stat_3079007202, whose value is the trigger chance (live-verified in the old extension).
+// The trigger-spell bench craft: stat_1582781759 indexes only 4 s rolls and matches only by value.max; an
+// 8 s roll is stat_3079007202, whose value is the trigger chance (verified on the live site).
 const COOLDOWN_STAT = 'stat_1582781759';
 const COOLDOWN_8S_STAT = 'stat_3079007202';
 
@@ -154,7 +154,7 @@ const POE1_STAT_RULES = {
   jewelFamily: poe1JewelFamily,
   implicitSection: (baseType: string | null): string =>
     (baseType ?? '').includes('Cluster Jewel') ? 'enchant' : 'implicit',
-  // PoE1: the old extension's two gates (APT's ARMOUR and WEAPON tests by slot class); no gate = the entry's own ids.
+  // PoE1: APT's ARMOUR and WEAPON tests by slot class; no gate = the entry's own ids.
   pickIds: (entry: StatEntry, query: DbQuery): StatIds => {
     const test: string | undefined =
       query.category === 'armour' || query.category === 'weapon'
