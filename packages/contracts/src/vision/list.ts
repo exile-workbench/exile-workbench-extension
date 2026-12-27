@@ -22,18 +22,25 @@ const worthOf = ({ item }: VisionRow): number | null => {
 };
 
 /** The dearest row among those with a price, the first of equals; a row still waited for may be dearer, so the mark says it. */
-export const listAnswerOf = (read: Pick<VisionList, 'game' | 'rows' | 'isWhole'>): VisionList => {
-  const { game, rows } = read;
-  const isWhole = read.isWhole === true;
+export const listAnswerOf = (
+  read: Pick<VisionList, 'game' | 'rows' | 'isWhole' | 'missing'>,
+): VisionList => {
+  const { game, rows, missing = 0 } = read;
+  const isWhole = read.isWhole === true && missing === 0;
   const worths = rows.map(worthOf);
   const row = worths.indexOf(Math.max(...worths.filter((worth) => worth !== null)));
-  const isAllRead = rows.every(({ item }) => item !== null && item.ask === undefined);
+  // A count nobody read may make its row the dearest.
+  const isAllRead = rows.every(
+    ({ item, count, noItem }) =>
+      noItem === true || (item !== null && item.ask === undefined && count !== null),
+  );
   const mark = isWhole && isAllRead ? 'best' : 'best of the rows read';
   return {
     kind: 'list',
     game,
     rows,
     isWhole,
+    ...(missing === 0 ? {} : { missing }),
     best: row === -1 ? null : { row, mark },
     unpriced: worths.filter((worth) => worth === null).length,
   };
